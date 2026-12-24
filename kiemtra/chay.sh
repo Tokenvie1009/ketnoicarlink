@@ -2,7 +2,7 @@
 # Chạy trên máy Android ảo: cài app, chạy, chụp màn hình, ghi lỗi
 O=ketqua; mkdir -p $O; P=com.ttm.carlinkhelper
 adb install -g KetNoiCarLink.apk 2>&1 | tee $O/cai.txt; adb shell am start -W -n $P/.MainActivity >> $O/cai.txt; sleep 8; adb shell pidof $P >> $O/cai.txt; adb uninstall $P
-adb install -g kiemtra/thu.apk 2>&1 | tee -a $O/cai.txt
+adb install -g kiemtra/gia.apk; adb install -g kiemtra/thu.apk 2>&1 | tee -a $O/cai.txt
 adb shell appops set $P MANAGE_EXTERNAL_STORAGE allow || true
 adb push kiemtra/thu.mp3 /sdcard/Download/thu.mp3; adb push kiemtra/thu2.mp3 /sdcard/Music/thu2.mp3
 adb logcat -c
