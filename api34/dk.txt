@@ -1,5 +1,5 @@
 WebView KetNoiCarLink/3.0 (ung dung ca nhan, com.ttm.carlinkhelper)
-trang thai {"S":"1131","tts":1,"perm":true,"mic":true,"recog":true,"VER":"3.8","car":2,"vs":"Đang chờ lệnh. Nói \"ê em\" rồi nói lệnh."}
+trang thai {"S":"1131","tts":1,"perm":true,"mic":true,"recog":true,"VER":"3.9","car":2,"vs":"Đang chờ lệnh. Nói \"ê em\" rồi nói lệnh."}
 loi: 
 quet lai 2 
 Row: 0 _id=1000000016, title=Bai thu mot, duration=60029, is_music=1, _data=/storage/emulated/0/Download/thu.mp3
@@ -7,19 +7,19 @@ Row: 1 _id=1000000017, title=Bai thu hai, duration=50051, is_music=1, _data=/sto
 android.permission.READ_MEDIA_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
         android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
 --- bien
-[55,"Phố Thợ Nhuộm",2,"?","xem biển thật"]
+[56,"Phố Thợ Nhuộm",2,"?","xem biển thật"]
 nhap 60: True ["60","biển anh nhập"]
 --- car link
 [["com.syu.carlink","Car Link 2.0"],true]
-tren cung: topResumedActivity=ActivityRecord{f9cea u0 com.syu.carlink/com.ttm.carlinkhelper.MainActivity t10} an: True nghe: 0 micOff: True 
+tren cung: topResumedActivity=ActivityRecord{284c0c8 u0 com.syu.carlink/com.ttm.carlinkhelper.MainActivity t10} an: True nghe: 0 micOff: True 
 quay lai an: False
 --- nhac
-[true,4079,50051,"Bai thu hai"]
+[true,4822,50051,"Bai thu hai"]
 dung False
-het bai tu chuyen [true,1,53690]
+het bai tu chuyen [true,1,53509]
 --- android auto
 goc:may=Nhạc trong máy/1,may:1000000017=Bai thu hai/2,1000000016=Bai thu mot/2,
-state=PlaybackState {state=PLAYING(3), position=0, buffered position=0, speed=1.0, updated=145819, actions=3895, custom actions=[], active item id=-1, error=null}
+state=PlaybackState {state=PLAYING(3), position=0, buffered position=0, speed=1.0, updated=131740, actions=3895, custom actions=[], active item id=-1, error=null}
       metadata: size=4, description=Bai thu hai, null, null
 nut tiep: [true,1,"Bai thu mot"]
 nut dung: False
@@ -30,11 +30,11 @@ app minh con phat: False
 --- gui nhac
 Đang gửi. Địa chỉ điện thoại: 10.0.2.15 hoặc 10.0.2.16
 10.0.2.15 [{"i":"http://10.0.2.15:8765/f/1000000017/thu2.mp3","t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":"http://10.0.2.15:8765/f/1000000016/thu.mp3","t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"}]
-phat qua wifi [true,4801,50051]
-tua 42913
+phat qua wifi [true,4414,50051]
+tua 42387
 chep: total 872
--rw-rw---- 1 u0_a183 media_rw 480499 2026-12-24 17:17 thu.mp3
--rw-rw---- 1 u0_a183 media_rw 400653 2026-12-24 17:17 thu2.mp3
+-rw-rw---- 1 u0_a175 media_rw 480499 2026-12-24 17:56 thu.mp3
+-rw-rw---- 1 u0_a175 media_rw 400653 2026-12-24 17:56 thu2.mp3
 sau chep [{"i":1000000017,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":1000000022,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":1000000016,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"},{"i":1000000021,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"}]
 Row: 0 _id=1000000016, title=Bai thu mot, duration=60029, is_music=1, _data=/storage/emulated/0/Download/thu.mp3
 Row: 1 _id=1000000017, title=Bai thu hai, duration=50051, is_music=1, _data=/storage/emulated/0/Music/thu2.mp3
@@ -56,9 +56,9 @@ quet lai 3
 --- canh bao
 dang doc True
 --- ban do ca nuoc
-Đang tải 0 / 159 MB. Anh cứ dùng máy bình thường.
-Đang tải 0 / 159 MB. Anh cứ dùng máy bình thường. null Chưa có bản đồ cả nước. Tải một lần khi có Wi-Fi, sau đó dùng không cần mạng.
-[4,77.79999999998836,"Phố Thợ Nhuộm"]
+Đang tải 69 / 159 MB. Anh cứ dùng máy bình thường.
+Đang tải 69 / 159 MB. Anh cứ dùng máy bình thường. null Chưa có bản đồ cả nước. Tải một lần khi có Wi-Fi, sau đó dùng không cần mạng.
+[4,57.600000000034925,"Phố Thợ Nhuộm"]
 --- mat mang
 [4,1]
 --- tu cap nhat
