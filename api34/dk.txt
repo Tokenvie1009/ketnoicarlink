@@ -1,30 +1,34 @@
 WebView KetNoiCarLink/3.0 (ung dung ca nhan, com.ttm.carlinkhelper)
-trang thai {"S":"1131","tts":1,"perm":true,"mic":true,"recog":true,"VER":"3.4","car":0,"vs":"Đang chờ lệnh. Nói \"ê em\" rồi nói lệnh."}
-loi: MUS? | java.lang.IllegalArgumentException: Invalid token LOCALIZED
-quet lai 0 MUS? | java.lang.IllegalArgumentException: Invalid token LOCALIZED
+trang thai {"S":"1131","tts":1,"perm":true,"mic":true,"recog":true,"VER":"3.4","car":2,"vs":"Đang chờ lệnh. Nói \"ê em\" rồi nói lệnh."}
+loi: 
+quet lai 2 
 Row: 0 _id=1000000016, title=Bai thu mot, duration=60029, is_music=1, _data=/storage/emulated/0/Download/thu.mp3
 Row: 1 _id=1000000017, title=Bai thu hai, duration=50051, is_music=1, _data=/storage/emulated/0/Music/thu2.mp3
 android.permission.READ_MEDIA_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
         android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
 --- nhac
-[false,0,0,"Chọn một bài bên dưới"]
+[true,4514,50051,"Bai thu hai"]
 dung False
-het bai tu chuyen [false,-1,0]
+het bai tu chuyen [true,1,53832]
 --- gui nhac
 Đang gửi. Địa chỉ điện thoại: 10.0.2.15 hoặc 10.0.2.16
-10.0.2.15 []
-phat qua wifi [false,0,0]
-tua 0
-chep: 
-sau chep []
+10.0.2.15 [{"i":"http://10.0.2.15:8765/f/1000000017/thu2.mp3","t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":"http://10.0.2.15:8765/f/1000000016/thu.mp3","t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"}]
+phat qua wifi [true,4357,50051]
+tua 42739
+chep: total 872
+-rw-rw---- 1 u0_a188 media_rw 480499 2026-12-24 11:12 thu.mp3
+-rw-rw---- 1 u0_a188 media_rw 400653 2026-12-24 11:12 thu2.mp3
+sau chep [{"i":1000000017,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":1000000022,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":1000000016,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"},{"i":1000000021,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"}]
 Row: 0 _id=1000000016, title=Bai thu mot, duration=60029, is_music=1, _data=/storage/emulated/0/Download/thu.mp3
 Row: 1 _id=1000000017, title=Bai thu hai, duration=50051, is_music=1, _data=/storage/emulated/0/Music/thu2.mp3
+Row: 2 _id=1000000021, title=Bai thu mot, duration=60029, is_music=1, _data=/storage/emulated/0/Music/TuDienThoai/thu.mp3
+Row: 3 _id=1000000022, title=Bai thu hai, duration=50051, is_music=1, _data=/storage/emulated/0/Music/TuDienThoai/thu2.mp3
 --- canh bao
 dang doc True
 --- ban do ca nuoc
-Đang tải 0 / 159 MB. Anh cứ dùng máy bình thường.
+Đang tải 16 / 159 MB. Anh cứ dùng máy bình thường.
 Đã tải xong bản đồ cả nước. {"date":1798060887,"n":67602} Đã có bản đồ cả nước, dữ liệu ngày 23/12/2026. Không cần mạng.
-[4,6,""]
+[4,14.5,"Phố Thợ Nhuộm"]
 --- mat mang
 [4,1]
 --- tu cap nhat
