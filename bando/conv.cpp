@@ -1,0 +1,81 @@
+// vietnam-latest.osm.pbf -> vietnam.kmap (ô z14, dạng vector tile nén)
+#include <zlib.h>
+#include <cstdio>
+#include <cstdint>
+#include <cstring>
+#include <cmath>
+#include <string>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <unordered_set>
+#include <algorithm>
+#include <functional>
+using namespace std;typedef uint8_t u8;typedef uint32_t u32;typedef uint64_t u64;typedef int64_t i64;
+struct PB{const u8*p,*e;PB(const u8*a,const u8*b):p(a),e(b){}bool more(){return p<e;}u64 v(){u64 r=0;int s=0;while(p<e){u8 c=*p++;r|=(u64)(c&127)<<s;if(c<128)break;s+=7;}return r;}i64 z(){u64 x=v();return (i64)(x>>1)^-(i64)(x&1);}PB sub(){u64 n=v();if(n>(u64)(e-p))n=e-p;PB r(p,p+n);p+=n;return r;}void skip(int t){if(t==0)v();else if(t==1)p+=8;else if(t==2)sub();else if(t==5)p+=4;else{p=e;}}string str(){return string((const char*)p,e-p);}};
+typedef vector<pair<string,string>> Tags;
+static const string*get(const Tags&t,const char*k){for(auto&x:t)if(x.first==k)return&x.second;return 0;}
+static bool is(const string*s,const char*l){if(!s)return false;string a=string("|")+l+"|";return a.find("|"+*s+"|")!=string::npos;}
+const int Z=16384,EX=4096;
+struct Pt{double x,y;};typedef vector<Pt> Line;
+static Pt merc(i64 la,i64 lo){double a=la*1e-7*M_PI/180,s=sin(a);return{(lo*1e-7+180)/360*Z,(.5-log((1+s)/(1-s))/(4*M_PI))*Z};}
+static void vi(string&o,u64 n){while(n>127){o.push_back((char)(n|128));n>>=7;}o.push_back((char)n);}
+static void ld(string&o,int f,const string&b){vi(o,f<<3|2);vi(o,b.size());o+=b;}
+struct Layer{string feats;vector<string>keys,vals;unordered_map<string,int>ki,vix;int n=0;
+ int k(const string&s){auto i=ki.emplace(s,keys.size());if(i.second)keys.push_back(s);return i.first->second;}
+ int v(const string&s){auto i=vix.emplace(s,vals.size());if(i.second)vals.push_back(s);return i.first->second;}};
+struct Tile{map<string,Layer>L;};
+static unordered_map<u32,Tile>T;static map<string,u64>stat_;
+static string geom(const vector<vector<pair<int,int>>>&ls,int type){string o;int x=0,y=0;auto zz=[](int n){return(u64)(u32)((n<<1)^(n>>31));};
+ for(auto&l:ls){vi(o,1|1<<3);vi(o,zz(l[0].first-x));vi(o,zz(l[0].second-y));x=l[0].first;y=l[0].second;if(l.size()>1){vi(o,2|(l.size()-1)<<3);for(size_t i=1;i<l.size();i++){vi(o,zz(l[i].first-x));vi(o,zz(l[i].second-y));x=l[i].first;y=l[i].second;}}if(type==3)vi(o,15);}return o;}
+static string sval(const string&s){string o;ld(o,1,s);return o;}static string ival(u64 n){string o;vi(o,4<<3);vi(o,n);return o;}
+static void emit(int tx,int ty,const char*ln,int type,u64 id,const vector<pair<string,string>>&props,const vector<vector<pair<int,int>>>&g){if(g.empty())return;Layer&L=T[(u32)tx<<16|(u32)ty].L[ln];string f;if(id){vi(f,8);vi(f,id);}string t;for(auto&p:props){vi(t,L.k(p.first));vi(t,L.v(p.second));}if(!t.empty())ld(f,2,t);vi(f,3<<3);vi(f,type);ld(f,4,geom(g,type));ld(L.feats,2,f);L.n++;stat_[ln]++;}
+static vector<pair<int,int>> quant(const Line&l,int tx,int ty,int minstep){vector<pair<int,int>>o;for(auto&p:l){int x=(int)lround((p.x-tx)*EX),y=(int)lround((p.y-ty)*EX);if(!o.empty()&&abs(x-o.back().first)<=minstep&&abs(y-o.back().second)<=minstep)continue;o.push_back({x,y});}return o;}
+// đường: giữ nguyên đỉnh, chia theo các đoạn chạm ô
+static void addLine(const Line&l,const char*ln,u64 id,const vector<pair<string,string>>&pr){if(l.size()<2)return;double x0=1e9,x1=-1,y0=1e9,y1=-1;for(auto&p:l){x0=min(x0,p.x);x1=max(x1,p.x);y0=min(y0,p.y);y1=max(y1,p.y);}
+ const double B=.01;for(int tx=(int)floor(x0-B);tx<=(int)floor(x1+B);tx++)for(int ty=(int)floor(y0-B);ty<=(int)floor(y1+B);ty++){vector<vector<pair<int,int>>>out;Line cur;auto fl=[&](){if(cur.size()>1){auto q=quant(cur,tx,ty,0);if(q.size()>1)out.push_back(q);}cur.clear();};
+ for(size_t i=1;i<l.size();i++){Pt a=l[i-1],b=l[i];double t0=0,t1=1,dx=b.x-a.x,dy=b.y-a.y;bool ok=true;double P[4]={-dx,dx,-dy,dy},Q[4]={a.x-(tx-B),tx+1+B-a.x,a.y-(ty-B),ty+1+B-a.y};for(int k=0;k<4&&ok;k++){if(P[k]==0){if(Q[k]<0)ok=false;}else{double r=Q[k]/P[k];if(P[k]<0){if(r>t1)ok=false;else t0=max(t0,r);}else{if(r<t0)ok=false;else t1=min(t1,r);}}}
+  if(ok&&t0<=t1){if(cur.empty())cur.push_back(a);cur.push_back(b);}else fl();}fl();emit(tx,ty,ln,2,id,pr,out);}}
+static Line clip1(const Line&l,int ax,double v,int sg){Line o;size_t n=l.size();for(size_t i=0;i<n;i++){Pt a=l[i],b=l[(i+1)%n];double da=sg*((ax?a.y:a.x)-v),db=sg*((ax?b.y:b.x)-v);if(da>=0)o.push_back(a);if((da>=0)!=(db>=0)){double t=da/(da-db);o.push_back({a.x+t*(b.x-a.x),a.y+t*(b.y-a.y)});}}return o;}
+static double area(const Line&l){double s=0;for(size_t i=0,n=l.size();i<n;i++){auto&a=l[i];auto&b=l[(i+1)%n];s+=a.x*b.y-b.x*a.y;}return s/2;}
+static void addPoly(vector<Line>rs,const char*ln,u64 id,const vector<pair<string,string>>&pr,int step,double minA){double x0=1e9,x1=-1,y0=1e9,y1=-1;bool first=true;for(auto&r:rs){if(r.size()>1&&r.front().x==r.back().x&&r.front().y==r.back().y)r.pop_back();double a=area(r);if((first&&a<0))reverse(r.begin(),r.end());first=false;for(auto&p:r){x0=min(x0,p.x);x1=max(x1,p.x);y0=min(y0,p.y);y1=max(y1,p.y);}}
+ if((x1-x0)*(y1-y0)*4096*4096<minA)return;const double B=.004;int X0=(int)floor(x0),X1=(int)floor(x1),Y0=(int)floor(y0),Y1=(int)floor(y1);bool one=!strcmp(ln,"building");if(one){X0=X1=(int)floor((x0+x1)/2);Y0=Y1=(int)floor((y0+y1)/2);}
+ for(int tx=X0;tx<=X1;tx++){vector<Line>col;for(auto&r:rs){Line c=one?r:clip1(clip1(r,0,tx-B,1),0,tx+1+B,-1);if(c.size()>2)col.push_back(c);}if(col.empty())continue;for(int ty=Y0;ty<=Y1;ty++){vector<vector<pair<int,int>>>out;for(auto&r:col){Line c=one?r:clip1(clip1(r,1,ty-B,1),1,ty+1+B,-1);if(c.size()<3)continue;auto q=quant(c,tx,ty,step);if(q.size()>1&&q.front()==q.back())q.pop_back();if(q.size()>2)out.push_back(q);}emit(tx,ty,ln,3,id,pr,out);}}}
+// ---- dữ liệu thô
+static vector<i64>nid;static vector<pair<int,int>>nll;
+static bool node(i64 id,Pt&p){auto i=lower_bound(nid.begin(),nid.end(),id);if(i==nid.end()||*i!=id)return false;auto&q=nll[i-nid.begin()];p=merc(q.first,q.second);return true;}
+static bool readBlocks(const char*fn,function<void(PB)>f,string*when){FILE*fp=fopen(fn,"rb");if(!fp)return false;vector<u8>hb,b,o;while(1){u8 l[4];if(fread(l,1,4,fp)!=4)break;u32 n=l[0]<<24|l[1]<<16|l[2]<<8|l[3];if(n>1<<16)return false;hb.resize(n);if(fread(hb.data(),1,n,fp)!=n)return false;PB h(hb.data(),hb.data()+n);string type;u64 ds=0;while(h.more()){int t=h.v();if(t>>3==1)type=h.sub().str();else if(t>>3==3)ds=h.v();else h.skip(t&7);}if(ds>(64u<<20))return false;b.resize(ds);if(fread(b.data(),1,ds,fp)!=ds){fprintf(stderr,"file bi thieu\n");return false;}PB q(b.data(),b.data()+ds);u64 rs=0;PB z(0,0),rw(0,0);while(q.more()){int t=q.v();if(t>>3==1)rw=q.sub();else if(t>>3==2)rs=q.v();else if(t>>3==3)z=q.sub();else q.skip(t&7);}
+ PB blk=rw;if(z.p){if(rs>(64u<<20))return false;o.resize(rs);uLongf L=rs;if(uncompress(o.data(),&L,z.p,z.e-z.p)!=Z_OK)return false;blk=PB(o.data(),o.data()+L);}
+ if(type=="OSMData")f(blk);else if(when){while(blk.more()){int t=blk.v();if(t>>3==32)*when=to_string(blk.v());else blk.skip(t&7);}}}fclose(fp);return true;}
+struct Blk{vector<PB>st;vector<PB>gr;i64 gran=100,la=0,lo=0;Blk(PB b){while(b.more()){int t=b.v();switch(t>>3){case 1:{PB s=b.sub();while(s.more()){int u=s.v();if(u>>3==1)st.push_back(s.sub());else s.skip(u&7);}break;}case 2:gr.push_back(b.sub());break;case 17:gran=b.v();break;case 19:la=b.v();break;case 20:lo=b.v();break;default:b.skip(t&7);}}}string s(u64 i){return i<st.size()?st[i].str():"";}int c(i64 v,i64 off){return(int)((off+gran*v)/100);}};
+static bool ruleKey(const string&k){static const char*A[]={"oneway","junction","lanes","dual_carriageway","access","vehicle","motor_vehicle","motorcar","motorcycle","hgv","bus","motorroad","ref"};for(auto a:A)if(k==a)return true;return k.compare(0,8,"maxspeed")==0||k.compare(0,8,"minspeed")==0||(k.size()>12&&k.compare(k.size()-12,12,":conditional")==0);}
+static const char*cls(const Tags&t){auto h=get(t,"highway");if(h){string b=*h;bool lk=b.size()>5&&b.compare(b.size()-5,5,"_link")==0;if(lk)b=b.substr(0,b.size()-5);if(is(&b,"motorway"))return"motorway";if(is(&b,"trunk"))return"trunk";if(is(&b,"primary"))return"primary";if(is(&b,"secondary"))return"secondary";if(is(&b,"tertiary"))return"tertiary";if(is(&b,"unclassified|residential|living_street|road|busway"))return"minor";if(is(&b,"service"))return"service";if(is(&b,"track|pedestrian|path|footway|cycleway"))return"path";return 0;}if(is(get(t,"railway"),"rail"))return"rail";return 0;}
+static int polyKind(const Tags&t){if(is(get(t,"natural"),"water|bay")||is(get(t,"landuse"),"reservoir|basin|aquaculture|salt_pond")||is(get(t,"waterway"),"riverbank|dock"))return 1;auto b=get(t,"building");if(b&&*b!="no")return 3;if(is(get(t,"leisure"),"park|garden|golf_course")||is(get(t,"landuse"),"forest|grass|cemetery")||is(get(t,"natural"),"wood|wetland"))return 2;return 0;}
+static string nm(const Tags&t){auto a=get(t,"name:vi");if(!a)a=get(t,"name");return a?*a:"";}
+static void polyOut(vector<Line>&r,const Tags&t,int k,u64 id){if(k==1)addPoly(r,"water",id,{{"class",sval("lake")}},2,150);else if(k==2)addPoly(r,is(get(t,"leisure"),"park|garden|golf_course")?"park":"landcover",id,{{"class",sval("wood")}},10,3000);else{double h=0;auto a=get(t,"height"),l=get(t,"building:levels");if(a)h=atof(a->c_str());if(h<=0&&l)h=atof(l->c_str())*3.3;if(!(h>0))h=6;if(h>500)h=500;addPoly(r,"building",0,{{"render_height",ival((u64)max(3.0,round(h)))}},0,25);}}
+int main(int c,char**v){string when;
+ struct Rel{i64 id;Tags t;vector<pair<i64,bool>>w;};vector<Rel>rels;unordered_map<i64,vector<i64>>rw;
+ // lượt 1: điểm + quan hệ vùng
+ if(!readBlocks(v[1],[&](PB b){Blk k(b);for(auto&g0:k.gr){PB g=g0;while(g.more()){int t=g.v();int f=t>>3;if(f==2){PB d=g.sub();PB I(0,0),A(0,0),O(0,0),KV(0,0);while(d.more()){int u=d.v();switch(u>>3){case 1:I=d.sub();break;case 8:A=d.sub();break;case 9:O=d.sub();break;case 10:KV=d.sub();break;default:d.skip(u&7);}}
+  i64 id=0,la=0,lo=0;while(I.more()){id+=I.z();la+=A.z();lo+=O.z();int y=k.c(la,k.la),x=k.c(lo,k.lo);nid.push_back(id);nll.push_back({y,x});Tags tg;while(KV.more()){u64 a=KV.v();if(!a)break;u64 b2=KV.v();string ks=k.s(a);if(ks=="highway"||ks=="traffic_sign"||ks=="hazard"||ks=="traffic_calming"||ks=="railway"||ks=="place"||ks=="name"||ks=="name:vi"||ks=="maxspeed")tg.push_back({ks,k.s(b2)});}
+   if(tg.empty())continue;Pt p=merc(y,x);int tx=(int)floor(p.x),ty=(int)floor(p.y);vector<vector<pair<int,int>>>q={{{(int)((p.x-tx)*EX),(int)((p.y-ty)*EX)}}};auto pl=get(tg,"place");string n=nm(tg);if(is(pl,"city|town|village|suburb|quarter|neighbourhood|hamlet|commune")&&!n.empty())emit(tx,ty,"place",1,0,{{"name",sval(n)},{"class",sval(*pl)}},q);
+   vector<pair<string,string>>pr;if(is(get(tg,"highway"),"speed_camera|stop|give_way"))pr.push_back({"highway",sval(*get(tg,"highway"))});for(const char*z:{"traffic_sign","hazard","traffic_calming"})if(auto s=get(tg,z))pr.push_back({z,sval(*s)});if(is(get(tg,"railway"),"level_crossing"))pr.push_back({"railway",sval("level_crossing")});if(!pr.empty()){if(auto s=get(tg,"maxspeed"))pr.push_back({"maxspeed",sval(*s)});emit(tx,ty,"diem",1,id,pr,q);if(is(get(tg,"highway"),"speed_camera"))stat_["speed_camera"]++;}}
+ }else if(f==4){PB r=g.sub();Rel R;R.id=0;vector<u32>K,W;vector<i64>M;vector<int>Ro,Ty;while(r.more()){int u=r.v();PB q(0,0);switch(u>>3){case 1:R.id=r.v();break;case 2:q=r.sub();while(q.more())K.push_back(q.v());break;case 3:q=r.sub();while(q.more())W.push_back(q.v());break;case 8:q=r.sub();while(q.more())Ro.push_back(q.v());break;case 9:{q=r.sub();i64 m=0;while(q.more()){m+=q.z();M.push_back(m);}break;}case 10:q=r.sub();while(q.more())Ty.push_back(q.v());break;default:r.skip(u&7);}}
+  for(size_t i=0;i<K.size()&&i<W.size();i++)R.t.push_back({k.s(K[i]),k.s(W[i])});if(!is(get(R.t,"type"),"multipolygon")||!polyKind(R.t))continue;for(size_t i=0;i<M.size();i++)if(Ty[i]==1){R.w.push_back({M[i],k.s(Ro[i])=="inner"});rw[M[i]];}rels.push_back(R);}
+ else g.skip(t&7);}}},&when)){fprintf(stderr,"doc loi\n");return 1;}
+ bool so=is_sorted(nid.begin(),nid.end());fprintf(stderr,"diem %zu, quan he %zu, sap xep %d, ngay %s\n",nid.size(),rels.size(),so,when.c_str());if(!so)return 1;
+ u64 ways=0,ms=0;
+ readBlocks(v[1],[&](PB b){Blk k(b);for(auto&g0:k.gr){PB g=g0;while(g.more()){int t=g.v();if(t>>3!=3){g.skip(t&7);continue;}PB w=g.sub();i64 id=0;vector<u32>K,W;vector<i64>R;while(w.more()){int u=w.v();PB q(0,0);switch(u>>3){case 1:id=w.v();break;case 2:q=w.sub();while(q.more())K.push_back(q.v());break;case 3:q=w.sub();while(q.more())W.push_back(q.v());break;case 8:{q=w.sub();i64 m=0;while(q.more()){m+=q.z();R.push_back(m);}break;}default:w.skip(u&7);}}
+  auto it=rw.find(id);if(it!=rw.end())it->second=R;Tags tg;for(size_t i=0;i<K.size()&&i<W.size();i++)tg.push_back({k.s(K[i]),k.s(W[i])});if(tg.empty()||R.size()<2)continue;ways++;
+  const char*cl=cls(tg);bool closed=R.front()==R.back()&&R.size()>3;int pk=closed?polyKind(tg):0;bool wt=is(get(tg,"waterway"),"river|canal"),coast=is(get(tg,"natural"),"coastline");if(is(get(tg,"area"),"yes"))cl=0;if(!cl&&!pk&&!wt&&!coast)continue;Line l;for(i64 r:R){Pt p;if(node(r,p))l.push_back(p);}if(l.size()<2)continue;
+  if(cl){vector<pair<string,string>>pr={{"class",sval(cl)}};string n=nm(tg);if(!n.empty())pr.push_back({"name",sval(n)});auto h=get(tg,"highway");if(h&&strcmp(cl,"path")){pr.push_back({"highway",sval(*h)});if(h->size()>5&&h->compare(h->size()-5,5,"_link")==0)pr.push_back({"ramp",ival(1)});for(auto&x:tg)if(ruleKey(x.first))pr.push_back({x.first,sval(x.second)});if(get(tg,"maxspeed"))ms++;}if(auto s=get(tg,"bridge"))if(*s!="no")pr.push_back({"brunnel",sval("bridge")});addLine(l,"transportation",id,pr);}
+  else if(wt||coast)addLine(l,"waterway",0,{{"class",sval(coast?"coast":"river")}});
+  if(pk&&l.size()>3){vector<Line>r={l};polyOut(r,tg,pk,0);}}}},0);
+ // ghép vòng
+ for(auto&r:rels){vector<Line>outs,ins;for(int in=0;in<2;in++){vector<vector<i64>>ps;for(auto&m:r.w)if(m.second==(bool)in){auto&x=rw[m.first];if(x.size()>1)ps.push_back(x);}unordered_multimap<i64,int>ends;for(size_t i=0;i<ps.size();i++){ends.emplace(ps[i].front(),i);ends.emplace(ps[i].back(),i);}vector<char>us(ps.size());for(size_t i=0;i<ps.size();i++){if(us[i])continue;us[i]=1;vector<i64>q=ps[i];while(q.front()!=q.back()){int nx=-1;auto e=ends.equal_range(q.back());for(auto a=e.first;a!=e.second;++a)if(!us[a->second]){nx=a->second;break;}if(nx<0)break;us[nx]=1;auto&z=ps[nx];if(z.front()==q.back())q.insert(q.end(),z.begin()+1,z.end());else q.insert(q.end(),z.rbegin()+1,z.rend());}if(q.front()!=q.back()||q.size()<4)continue;Line l;for(i64 n:q){Pt p;if(node(n,p))l.push_back(p);}if(l.size()>3)(in?ins:outs).push_back(l);}}
+  if(outs.size()==1){vector<Line>a=outs;a.insert(a.end(),ins.begin(),ins.end());polyOut(a,r.t,polyKind(r.t),0);}else for(auto&o:outs){vector<Line>a={o};double x0=1e9,x1=-1,y0=1e9,y1=-1;for(auto&p:o){x0=min(x0,p.x);x1=max(x1,p.x);y0=min(y0,p.y);y1=max(y1,p.y);}for(auto&i:ins)if(i[0].x>=x0&&i[0].x<=x1&&i[0].y>=y0&&i[0].y<=y1)a.push_back(i);polyOut(a,r.t,polyKind(r.t),0);}}
+ nid=vector<i64>();nll.clear();nll.shrink_to_fit();
+ vector<u32>ks;for(auto&t:T)ks.push_back(t.first);sort(ks.begin(),ks.end());FILE*o=fopen(v[2],"wb");string body;vector<u32>ix;auto be=[](string&s,u32 n){for(int i=3;i>=0;i--)s.push_back((char)(n>>(8*i)));};string head="KMAP";be(head,ks.size());be(head,(u32)strtoul(when.c_str(),0,10));be(head,0);
+ string idx;vector<string>bl;u32 off=16+12*ks.size();u32 mxs=0;for(u32 k:ks){string t;for(auto&L:T[k].L){string l;vi(l,15<<3);vi(l,2);ld(l,1,L.first);l+=L.second.feats;for(auto&s:L.second.keys)ld(l,3,s);for(auto&s:L.second.vals)ld(l,4,s);vi(l,5<<3);vi(l,EX);ld(t,3,l);}T.erase(k);uLongf n=compressBound(t.size());string z(n,0);compress2((Bytef*)&z[0],&n,(const Bytef*)t.data(),t.size(),9);z.resize(n);be(idx,k);be(idx,off);be(idx,n);off+=n;mxs=max(mxs,(u32)t.size());bl.push_back(move(z));}
+ fwrite(head.data(),1,head.size(),o);fwrite(idx.data(),1,idx.size(),o);for(auto&s:bl)fwrite(s.data(),1,s.size(),o);fclose(o);
+ printf("duong co tag %llu, co maxspeed %llu, so o %zu, dung luong %.1f MB, o lon nhat %u KB\n",(unsigned long long)ways,(unsigned long long)ms,ks.size(),off/1e6,mxs/1024);for(auto&s:stat_)printf("  %s %llu\n",s.first.c_str(),(unsigned long long)s.second);}

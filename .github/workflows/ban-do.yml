@@ -1,0 +1,43 @@
+name: Bản đồ Việt Nam
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 19 * * 0'
+  push:
+    branches: [main]
+    paths: ['bando/**', '.github/workflows/ban-do.yml']
+permissions:
+  contents: write
+concurrency: ban-do
+jobs:
+  ban-do:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tải dữ liệu mới nhất
+        run: |
+          curl -fL --retry 5 -A "ketnoicarlink-map-build" -o vietnam-latest.osm.pbf https://download.geofabrik.de/asia/vietnam-latest.osm.pbf
+          curl -fL --retry 5 -A "ketnoicarlink-map-build" -o sum.md5 https://download.geofabrik.de/asia/vietnam-latest.osm.pbf.md5
+          test "$(cut -d' ' -f1 sum.md5)" = "$(md5sum vietnam-latest.osm.pbf | cut -d' ' -f1)"
+      - name: Chuyển đổi
+        run: |
+          sudo apt-get install -y zlib1g-dev
+          g++ -O2 -std=c++17 -o conv bando/conv.cpp -lz
+          ./conv vietnam-latest.osm.pbf vietnam.kmap | tee thongke.txt
+          test $(stat -c %s vietnam.kmap) -gt 20000000
+      - name: Phát hành
+        run: |
+          gh release view bando || gh release create bando --latest=false --title "Bản đồ Việt Nam cho Kết Nối Car Link" --notes "Dữ liệu © OpenStreetMap contributors, giấy phép ODbL. Nguồn: Geofabrik."
+          gh release upload bando vietnam.kmap --clobber
+          python3 - <<'P'
+          import json,struct,os
+          d=open('vietnam.kmap','rb').read(12)
+          json.dump({'date':struct.unpack('>I',d[8:12])[0],'size':os.path.getsize('vietnam.kmap'),'thongke':open('thongke.txt').read().splitlines()},open('bando.json','w'),ensure_ascii=False,indent=1)
+          P
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add bando.json
+          git commit -m "Cập nhật thông tin bản đồ" && git pull --rebase && git push || true
