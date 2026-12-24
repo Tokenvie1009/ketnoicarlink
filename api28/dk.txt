@@ -1,0 +1,39 @@
+WebView KetNoiCarLink/3.0 (ung dung ca nhan, com.ttm.carlinkhelper)
+trang thai {"S":"1110","tts":1,"perm":true,"mic":true,"recog":true,"VER":"3.5","car":0,"vs":"Nhận giọng nói đang cần mạng. Tải gói tiếng Việt ngoại tuyến để dùng khi mất mạng."}
+loi: 
+quet lai 0 
+No result found.
+android.permission.READ_EXTERNAL_STORAGE: granted=true
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=true
+        android.permission.RECORD_AUDIO: granted=true
+--- nhac
+[false,0,0,"Chọn một bài bên dưới"]
+dung False
+het bai tu chuyen [false,-1,0]
+--- gui nhac
+Đang gửi. Địa chỉ điện thoại: 192.168.232.2 hoặc 192.168.200.2
+192.168.232.2 []
+phat qua wifi [false,0,0]
+tua 0
+chep: 
+sau chep []
+No result found.
+--- xoa
+truoc /sdcard/Download/thu.mp3
+hop thoai []
+sau /sdcard/Download/:
+thu.mp3
+
+/sdcard/Music/:
+thu2.mp3 Chưa thấy bài nào trong máy này. Cho phép app đọc nhạc rồi bấm Quét lại, hoặc lấy nhạc từ điện thoại. [] 
+quet lai 0
+--- canh bao
+dang doc True
+--- ban do ca nuoc
+Đang tải 91 / 159 MB. Anh cứ dùng máy bình thường.
+Đã tải xong bản đồ cả nước. {"date":1798060887,"n":67602} Đã có bản đồ cả nước, dữ liệu ngày 23/12/2026. Không cần mạng.
+[4,64.19999999999709,"Phố Thợ Nhuộm"]
+--- mat mang
+[4,1]
+--- tu cap nhat
+Đã tải xong bản mới.
