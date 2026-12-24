@@ -4,16 +4,16 @@ Starting: Intent { cmp=com.ttm.carlinkhelper/.MainActivity }
 Status: ok
 LaunchState: COLD
 Activity: com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity
-TotalTime: 4166
-WaitTime: 4276
+TotalTime: 3645
+WaitTime: 3674
 Complete
-4042
+4372
 Performing Streamed Install
 Success
 Starting: Intent { cmp=com.ttm.carlinkhelper/.MainActivity }
 Status: ok
 LaunchState: COLD
 Activity: com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity
-TotalTime: 2403
-WaitTime: 2424
+TotalTime: 2626
+WaitTime: 2664
 Complete
