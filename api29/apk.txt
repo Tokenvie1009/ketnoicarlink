@@ -67,6 +67,6 @@ V2 Signer: key size (bits): 2048
 V2 Signer: public key SHA-256 digest: 1d4f1323d6302c22524b30d87d9a79121bf75056d5fec1c663d391acd6baf1df
 V2 Signer: public key SHA-1 digest: 94a1f31ca1185b2e04f6557bb67244f0b03e7b07
 V2 Signer: public key MD5 digest: 202df0ab79ee25c6e1038d0620151521
-  228488 assets/index.html (OK - compressed)
+  228688 assets/index.html (OK - compressed)
 Verification successful
 dex-ok

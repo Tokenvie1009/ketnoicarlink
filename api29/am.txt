@@ -1,9 +1,0 @@
-2
-12-24 10:41:30:412 player piid:15 state:started
-12-24 10:41:47:925 player piid:39 state:started
-12-24 10:41:48:599 player piid:55 state:started
-12-24 10:41:52:740 player piid:71 state:started
-12-24 10:41:57:410 player piid:87 state:started
-12-24 10:42:02:074 player piid:103 state:started
-12-24 10:42:07:251 player piid:119 state:started
-12-24 10:42:12:160 player piid:135 state:started
