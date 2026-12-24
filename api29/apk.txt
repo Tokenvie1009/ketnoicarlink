@@ -1,4 +1,4 @@
-package: name='com.ttm.carlinkhelper' versionCode='11' versionName='3.8'
+package: name='com.ttm.carlinkhelper' versionCode='12' versionName='3.9'
 minSdkVersion:'26'
 targetSdkVersion:'34'
 uses-permission: name='android.permission.INTERNET'

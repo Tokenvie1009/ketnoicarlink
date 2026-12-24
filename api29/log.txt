@@ -1,150 +1,150 @@
-12-24 17:00:34.689  2519  2731 D Launcher.IconCache: android.content.pm.PackageManager$NameNotFoundException: com.ttm.carlinkhelper
-12-24 17:00:34.971  1908  1948 I ActivityManager: Force stopping com.ttm.carlinkhelper appid=10146 user=0: pkg removed
-12-24 17:00:35.071  1908  1927 E PackageManager: failed to find package com.ttm.carlinkhelper
-12-24 17:00:35.071  1908  1927 E OverlayManager: Failed to change enabled overlays for com.ttm.carlinkhelper user 0
-12-24 17:00:35.870  1908  2010 D WifiConfigManager: Remove all networks for app ApplicationInfo{926c6b7 com.ttm.carlinkhelper}
-12-24 17:00:35.875  1908  1908 I ConditionProviders: Disallowing condition provider com.ttm.carlinkhelper
-12-24 17:00:36.041  1908  2010 E PasspointManager: No app ops listener found for com.ttm.carlinkhelper
-12-24 17:00:36.175  2049  2049 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.ttm.carlinkhelper]
-12-24 17:00:36.548  1908  1948 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.ttm.carlinkhelper (protectionLevel=66 flags=0x38083e46)
-12-24 17:00:36.831  1908  1948 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.ttm.carlinkhelper (protectionLevel=66 flags=0x38083e46)
-12-24 17:00:38.078  1908  2921 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
-12-24 17:00:38.399  1908  1937 I ActivityManager: Start proc 4311:com.ttm.carlinkhelper/u0a148 for activity {com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}
-12-24 17:00:39.026  4311  4311 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
-12-24 17:00:39.039  4311  4311 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
-12-24 17:00:39.050  4311  4311 E chromium: [ERROR:filesystem_posix.cc(89)] stat /data/user/0/com.ttm.carlinkhelper/cache/WebView/Crashpad: No such file or directory (2)
-12-24 17:00:39.050  4311  4311 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/com.ttm.carlinkhelper/cache/WebView/Crashpad: No such file or directory (2)
-12-24 17:00:39.084  1908  1937 I ActivityManager: Start proc 4350:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0i1 for  {com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0}
-12-24 17:00:38.770  4311  4311 W RenderThread: type=1400 audit(0.0:46): avc: denied { write } for name="property_service" dev="tmpfs" ino=6826 scontext=u:r:untrusted_app:s0:c148,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.ttm.carlinkhelper
-12-24 17:00:39.458  4350  4388 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
-12-24 17:00:39.701  2089  2089 V GrantPermissionsActivity: Permission grant result requestId=-422234695294244608 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_FINE_LOCATION isImplicit=false result=5
-12-24 17:00:39.707  2089  2089 V GrantPermissionsActivity: Permission grant result requestId=-422234695294244608 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_COARSE_LOCATION isImplicit=false result=5
-12-24 17:00:39.712  2089  2089 V GrantPermissionsActivity: Permission grant result requestId=-422234695294244608 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_COARSE_LOCATION isImplicit=false result=5
-12-24 17:00:39.713  2089  2089 V GrantPermissionsActivity: Permission grant result requestId=-422234695294244608 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.RECORD_AUDIO isImplicit=false result=5
-12-24 17:00:39.713  2089  2089 V GrantPermissionsActivity: Permission grant result requestId=-422234695294244608 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_MEDIA_AUDIO isImplicit=false result=1
-12-24 17:00:39.972  2089  2089 V GrantPermissionsActivity: Permission grant result requestId=-422234695294244608 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
-12-24 17:00:40.047  2089  2089 V GrantPermissionsActivity: Permission grant result requestId=-422234695294244608 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.WRITE_EXTERNAL_STORAGE isImplicit=false result=5
-12-24 17:00:40.138  2089  2089 V GrantPermissionsActivity: Permission grant result requestId=-422234695294244608 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
-12-24 17:00:40.138  2089  2089 V GrantPermissionsActivity: Permission grant result requestId=-422234695294244608 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.POST_NOTIFICATIONS isImplicit=false result=1
-12-24 17:00:41.032  4311  4384 I chatty  : uid=10148(com.ttm.carlinkhelper) Chrome_InProcGp identical 2 lines
-12-24 17:00:44.432  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
-12-24 17:00:44.432  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
-12-24 17:00:44.432  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.apps.enterprise.dmagent/.AppUpdateReceiver
-12-24 17:00:44.433  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
-12-24 17:00:44.433  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
-12-24 17:00:44.433  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
-12-24 17:00:44.433  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
-12-24 17:00:44.433  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
-12-24 17:00:46.135  2049  4526 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
-12-24 17:00:46.137  2049  4514 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
-12-24 17:00:46.396  2049  4046 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
-12-24 17:00:46.397  2049  4132 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
-12-24 17:00:46.862  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
-12-24 17:00:46.862  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.apps.enterprise.dmagent/.AppUpdateReceiver
-12-24 17:00:46.862  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
-12-24 17:00:46.863  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
-12-24 17:00:46.863  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
-12-24 17:00:46.876  1908  1937 I ActivityManager: Start proc 4577:com.android.chrome/u0a135 for broadcast {com.android.chrome/org.chromium.chrome.browser.browserservices.ClientAppBroadcastReceiver}
-12-24 17:00:47.253  3360  4619 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.ttm.carlinkhelper flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
-12-24 17:00:47.254  3360  4619 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.ttm.carlinkhelper flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
-12-24 17:00:47.596  1908  2184 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
-12-24 17:00:47.600  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
-12-24 17:00:47.621  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.apps.enterprise.dmagent/.AppUpdateReceiver
-12-24 17:00:47.625  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
-12-24 17:00:47.625  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
-12-24 17:00:47.626  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
-12-24 17:00:47.629  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
-12-24 17:00:47.629  1908  1936 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
-12-24 17:00:49.457  2228  4656 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
-12-24 17:00:49.755  2228  4657 E UninstallPackageIntentO: Package still installed com.ttm.carlinkhelper
-12-24 17:00:50.265  2228  4656 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://V_Bp1yR_lNS3LHsBEekhurUXyVanCXUM_dgBGqDIZOQlJvhS7F8GfG6Ax-e1udoBQGp23QqsKrOGFSGaitr0Vw==@com.ttm.carlinkhelper/ was not found. Marking affiliation data as stale...
-12-24 17:00:53.234  2228  4003 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
-12-24 17:00:54.122  2228  4003 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://V_Bp1yR_lNS3LHsBEekhurUXyVanCXUM_dgBGqDIZOQlJvhS7F8GfG6Ax-e1udoBQGp23QqsKrOGFSGaitr0Vw==@com.ttm.carlinkhelper/ was not found. Marking affiliation data as stale...
-12-24 17:00:59.325  5230  5230 W dex2oat : Verification of void com.ttm.carlinkhelper.B.send(com.ttm.carlinkhelper.MainActivity, java.lang.String) took 148.904ms
-12-24 17:00:59.541  5230  5267 W dex2oat : Verification of void com.ttm.carlinkhelper.MainActivity.links() took 149.497ms
-12-24 17:01:00.144  1908  5223 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.ttm.carlinkhelper-z4dBlc2q3kxv46rZWx0dsg==/base.apk pkg=com.ttm.carlinkhelper isa=x86 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/com.ttm.carlinkhelper-z4dBlc2q3kxv46rZWx0dsg==/oat classLoaderContext=PCL[]
-12-24 17:01:00.144  1759  1961 V installd: DexInv: --- BEGIN '/data/app/com.ttm.carlinkhelper-z4dBlc2q3kxv46rZWx0dsg==/base.apk' ---
-12-24 17:01:00.737  5329  5329 W dex2oat : /apex/com.android.runtime/bin/dex2oat --zip-fd=8 --zip-location=base.apk --input-vdex-fd=-1 --output-vdex-fd=10 --oat-fd=9 --oat-location=/data/app/com.ttm.carlinkhelper-z4dBlc2q3kxv46rZWx0dsg==/oat/x86/base.odex --instruction-set=x86 --instruction-set-variant=x86 --instruction-set-features=default --runtime-arg -Xbootclasspath:/apex/com.android.runtime/javalib/core-oj.jar:/apex/com.android.runtime/javalib/core-libart.jar:/apex/com.android.runtime/javalib/okhttp.jar:/apex/com.android.runtime/javalib/bouncycastle.jar:/apex/com.android.runtime/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/android.test.base.jar --runtime-arg -Xms64m --runtime-arg -Xmx512m --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --swap-fd=11 --debuggable --classpath-dir=/data/app/com.ttm.carlinkhelper-z4dBlc2q3kxv46rZWx0dsg== --class-load
-12-24 17:01:00.737  5329  5329 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --debuggable --classpath-dir=/data/app/com.ttm.carlinkhelper-z4dBlc2q3kxv46rZWx0dsg== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
-12-24 17:01:01.440  5329  5329 W dex2oat : Verification of void com.ttm.carlinkhelper.MainActivity.heard(android.os.Bundle, int) took 155.002ms
-12-24 17:01:01.809  1759  1961 V installd: DexInv: --- END '/data/app/com.ttm.carlinkhelper-z4dBlc2q3kxv46rZWx0dsg==/base.apk' (success) ---
-12-24 17:01:04.728  1908  5223 I BackgroundDexOptService: Pinning optimized code {com.syu.carlink, com.ttm.carlinkhelper}
-12-24 17:01:07.720  1908  1937 I ActivityManager: Start proc 5696:com.android.chrome/u0a135 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
-12-24 17:01:18.375  2228  2337 I Icing   : doRemovePackageData com.ttm.carlinkhelper
-12-24 17:01:23.815  6367  6367 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-24 17:01:23.817  6367  6367 I AndroidRuntime: Using default boot image
-12-24 17:01:23.817  6367  6367 I AndroidRuntime: Leaving lock profiling enabled
-12-24 17:01:24.009  6367  6367 D AndroidRuntime: Calling main entry com.android.commands.content.Content
-12-24 17:01:24.042  6367  6367 D AndroidRuntime: Shutting down VM
-12-24 17:01:24.220  2896  6385 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
-12-24 17:01:24.247  1908  1937 I ActivityManager: Start proc 6393:com.google.android.webview:webview_service/u0a125 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
-12-24 17:01:28.556  2049  3497 I aopq    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
-12-24 17:01:41.662  1908  2195 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.syu.carlink cmp=com.syu.carlink/com.ttm.carlinkhelper.MainActivity} from uid 10148
-12-24 17:01:41.929  1908  1937 I ActivityManager: Start proc 6694:com.syu.carlink/u0a147 for activity {com.syu.carlink/com.ttm.carlinkhelper.MainActivity}
-12-24 17:01:42.431  6694  6694 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
-12-24 17:01:42.454  6694  6694 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
-12-24 17:01:42.493  1908  1937 I ActivityManager: Start proc 6748:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0i2 for  {com.syu.carlink/org.chromium.content.app.SandboxedProcessService0}
-12-24 17:01:42.503  6694  6694 E chromium: [ERROR:filesystem_posix.cc(89)] stat /data/user/0/com.syu.carlink/cache/WebView/Crashpad: No such file or directory (2)
-12-24 17:01:42.503  6694  6694 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/com.syu.carlink/cache/WebView/Crashpad: No such file or directory (2)
-12-24 17:01:42.826  6748  6771 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
-12-24 17:01:47.064  1908  2195 W ActivityManager: Scheduling restart of crashed service com.syu.carlink/com.ttm.carlinkhelper.S in 1000ms
-12-24 17:01:47.065  1908  2195 W ActivityTaskManager: Force removing ActivityRecord{d01095d u0 com.syu.carlink/com.ttm.carlinkhelper.MainActivity t8 f}: app died, no saved state
-12-24 17:01:47.092  6748  6748 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-24 17:01:47.107  1908  2195 I ActivityManager: Killing 6748:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0a147i2 (adj 0): isolated not needed
-12-24 17:01:47.532  1908  1923 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
-12-24 17:01:51.572  1908  3078 I MediaFocusControl: requestAudioFocus() from uid/pid 10148/4311 clientId=android.media.AudioManager@fd67cc3com.ttm.carlinkhelper.B@a28b940 callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
-12-24 17:01:51.777  1908  1908 D MediaSessionService: Media button session is changed to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
-12-24 17:01:59.114  1908  2356 I MediaFocusControl: requestAudioFocus() from uid/pid 10148/4311 clientId=android.media.AudioManager@fd67cc3com.ttm.carlinkhelper.B@a28b940 callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
-12-24 17:02:12.196  1908  2097 I MediaFocusControl: requestAudioFocus() from uid/pid 10148/4311 clientId=android.media.AudioManager@fd67cc3com.ttm.carlinkhelper.B@a28b940 callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
-12-24 17:02:15.389  7125  7125 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-24 17:02:15.403  7125  7125 I AndroidRuntime: Using default boot image
-12-24 17:02:15.403  7125  7125 I AndroidRuntime: Leaving lock profiling enabled
-12-24 17:02:15.558  7125  7125 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-24 17:02:15.566  1908  3076 D MediaSessionService: Sending KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MEDIA_NEXT, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=152034, downTime=152034, deviceId=-1, source=0x0, displayId=-1 } to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
-12-24 17:02:15.577  1908  2728 I MediaFocusControl: requestAudioFocus() from uid/pid 10148/4311 clientId=android.media.AudioManager@fd67cc3com.ttm.carlinkhelper.B@a28b940 callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
-12-24 17:02:15.595  1908  2728 D MediaSessionService: Sending KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MEDIA_NEXT, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=152034, downTime=152034, deviceId=-1, source=0x0, displayId=-1 } to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
-12-24 17:02:15.596  7125  7125 D AndroidRuntime: Shutting down VM
-12-24 17:02:18.750  7147  7147 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-24 17:02:18.751  7147  7147 I AndroidRuntime: Using default boot image
-12-24 17:02:18.751  7147  7147 I AndroidRuntime: Leaving lock profiling enabled
-12-24 17:02:18.808  7147  7147 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-24 17:02:18.811  1908  2097 D MediaSessionService: Sending KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MEDIA_PAUSE, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=155283, downTime=155283, deviceId=-1, source=0x0, displayId=-1 } to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
-12-24 17:02:18.815  1908  2728 D MediaSessionService: Sending KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MEDIA_PAUSE, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=155283, downTime=155283, deviceId=-1, source=0x0, displayId=-1 } to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
-12-24 17:02:18.816  7147  7147 D AndroidRuntime: Shutting down VM
-12-24 17:02:19.757  4311  4311 D AudioManager: dispatching onAudioFocusChange(-2) to android.media.AudioManager@fd67cc3com.ttm.carlinkhelper.B@a28b940
-12-24 17:02:19.765  4311  4311 D AudioManager: dispatching onAudioFocusChange(1) to android.media.AudioManager@fd67cc3com.ttm.carlinkhelper.B@a28b940
-12-24 17:02:20.937  7180  7180 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-24 17:02:20.939  7180  7180 I AndroidRuntime: Using default boot image
-12-24 17:02:20.939  7180  7180 I AndroidRuntime: Leaving lock profiling enabled
-12-24 17:02:21.000  7180  7180 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-24 17:02:21.004  1908  2733 D MediaSessionService: Sending KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MEDIA_PLAY, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=157476, downTime=157476, deviceId=-1, source=0x0, displayId=-1 } to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
-12-24 17:02:21.005  1908  2097 I MediaFocusControl: requestAudioFocus() from uid/pid 10148/4311 clientId=android.media.AudioManager@fd67cc3com.ttm.carlinkhelper.B@a28b940 callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
-12-24 17:02:21.013  1908  2097 D MediaSessionService: Sending KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MEDIA_PLAY, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=157476, downTime=157476, deviceId=-1, source=0x0, displayId=-1 } to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
-12-24 17:02:21.017  7180  7180 D AndroidRuntime: Shutting down VM
-12-24 17:02:23.051  1908  2097 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.syu.carlink/com.ttm.carlinkhelper.MainActivity} from uid 2000
-12-24 17:02:23.163  1908  2733 I ActivityManager: Start proc 7197:com.syu.carlink/u0a147 for activity {com.syu.carlink/com.ttm.carlinkhelper.MainActivity}
-12-24 17:02:23.444  7197  7197 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
-12-24 17:02:23.479  7197  7197 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
-12-24 17:02:23.584  1908  1937 I ActivityManager: Start proc 7233:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0i3 for  {com.syu.carlink/org.chromium.content.app.SandboxedProcessService0}
-12-24 17:02:23.935  7233  7254 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
-12-24 17:02:25.500  4311  4311 D AudioManager: dispatching onAudioFocusChange(-2) to android.media.AudioManager@fd67cc3com.ttm.carlinkhelper.B@a28b940
-12-24 17:02:25.503  4311  4311 D AudioManager: dispatching onAudioFocusChange(1) to android.media.AudioManager@fd67cc3com.ttm.carlinkhelper.B@a28b940
-12-24 17:02:30.414  4311  4311 D AudioManager: dispatching onAudioFocusChange(-2) to android.media.AudioManager@fd67cc3com.ttm.carlinkhelper.B@a28b940
-12-24 17:02:30.418  4311  4311 D AudioManager: dispatching onAudioFocusChange(1) to android.media.AudioManager@fd67cc3com.ttm.carlinkhelper.B@a28b940
-12-24 17:02:35.119  1908  2918 I MediaFocusControl: requestAudioFocus() from uid/pid 10147/7197 clientId=android.media.AudioManager@1478d21com.ttm.carlinkhelper.B@fd5546 callingPack=com.syu.carlink req=1 flags=0x0 sdk=34
-12-24 17:02:35.120  4311  4311 D AudioManager: dispatching onAudioFocusChange(-1) to android.media.AudioManager@fd67cc3com.ttm.carlinkhelper.B@a28b940
-12-24 17:02:36.926  7197  7197 D AudioManager: dispatching onAudioFocusChange(-2) to android.media.AudioManager@1478d21com.ttm.carlinkhelper.B@fd5546
-12-24 17:02:36.928  7197  7197 D AudioManager: dispatching onAudioFocusChange(1) to android.media.AudioManager@1478d21com.ttm.carlinkhelper.B@fd5546
-12-24 17:02:39.188  7233  7233 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-24 17:02:39.189  1908  3099 W ActivityManager: Scheduling restart of crashed service com.syu.carlink/com.ttm.carlinkhelper.B in 1000ms
-12-24 17:02:39.194  1908  3099 W ActivityManager: Scheduling restart of crashed service com.syu.carlink/com.ttm.carlinkhelper.S in 1000ms
-12-24 17:02:39.196  1908  3099 W ActivityTaskManager: Force removing ActivityRecord{d4d3415 u0 com.syu.carlink/com.ttm.carlinkhelper.MainActivity t9 f}: app died, no saved state
-12-24 17:02:39.229  1908  3099 I ActivityManager: Killing 7233:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0a147i3 (adj 0): isolated not needed
-12-24 17:02:39.451  1908  2921 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
-12-24 17:02:52.573  1908  3079 I MediaFocusControl: requestAudioFocus() from uid/pid 10148/4311 clientId=android.media.AudioManager@fd67cc3com.ttm.carlinkhelper.B@a28b940 callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
-12-24 17:02:52.578  4311  4311 W MediaPlayer: 	at com.ttm.carlinkhelper.B.play(Unknown Source:179)
-12-24 17:02:52.578  4311  4311 W MediaPlayer: 	at com.ttm.carlinkhelper.B.cmd(Unknown Source:23)
-12-24 17:02:52.578  4311  4311 W MediaPlayer: 	at com.ttm.carlinkhelper.B.send(Unknown Source:8)
-12-24 17:02:52.578  4311  4311 W MediaPlayer: 	at com.ttm.carlinkhelper.MainActivity.cmd(Unknown Source:408)
-12-24 17:02:52.578  4311  4311 W MediaPlayer: 	at com.ttm.carlinkhelper.H.onConsoleMessage(Unknown Source:33)
-12-24 17:02:52.831  1908  1908 D MediaSessionService: Media button session is changed to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
+12-24 17:41:09.507  4053  4079 I ActivityManager: Force stopping com.ttm.carlinkhelper appid=10146 user=-1: deletePackageX
+12-24 17:41:10.105  4053  4092 I ActivityManager: Force stopping com.ttm.carlinkhelper appid=10146 user=0: pkg removed
+12-24 17:41:10.120  4053  4070 E PackageManager: failed to find package com.ttm.carlinkhelper
+12-24 17:41:10.120  4053  4070 E OverlayManager: Failed to change enabled overlays for com.ttm.carlinkhelper user 0
+12-24 17:41:10.186  4053  4053 I ConditionProviders: Disallowing condition provider com.ttm.carlinkhelper
+12-24 17:41:10.187  4053  4163 D WifiConfigManager: Remove all networks for app ApplicationInfo{35dfccf com.ttm.carlinkhelper}
+12-24 17:41:10.246  4053  4163 E PasspointManager: No app ops listener found for com.ttm.carlinkhelper
+12-24 17:41:10.318  4586  4586 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.ttm.carlinkhelper]
+12-24 17:41:10.692  4053  4092 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.ttm.carlinkhelper (protectionLevel=66 flags=0x38083e46)
+12-24 17:41:10.766  4053  4092 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.ttm.carlinkhelper (protectionLevel=66 flags=0x38083e46)
+12-24 17:41:11.250  4742  5698 E UninstallPackageIntentO: Package still installed com.ttm.carlinkhelper
+12-24 17:41:11.261  4053  5118 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
+12-24 17:41:11.379  4053  4080 I ActivityManager: Start proc 5769:com.ttm.carlinkhelper/u0a148 for activity {com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}
+12-24 17:41:11.669  4586  5533 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-24 17:41:11.670  4586  5439 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-24 17:41:11.728  5769  5769 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 17:41:11.745  5769  5769 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-24 17:41:11.748  5769  5769 E chromium: [ERROR:filesystem_posix.cc(89)] stat /data/user/0/com.ttm.carlinkhelper/cache/WebView/Crashpad: No such file or directory (2)
+12-24 17:41:11.748  5769  5769 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/com.ttm.carlinkhelper/cache/WebView/Crashpad: No such file or directory (2)
+12-24 17:41:11.755  4053  4080 I ActivityManager: Start proc 5811:com.google.android.webview:webview_service/u0a125 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-24 17:41:11.767  4053  4080 I ActivityManager: Start proc 5821:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0ai9000 for  {com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0}
+12-24 17:41:11.909  5821  5844 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 17:41:12.023  4053  4079 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-24 17:41:12.023  4053  4079 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.apps.enterprise.dmagent/.AppUpdateReceiver
+12-24 17:41:12.023  4053  4079 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-24 17:41:12.023  4053  4079 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-24 17:41:12.023  4053  4079 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-24 17:41:12.035  4053  4080 I ActivityManager: Start proc 5894:com.android.chrome/u0a137 for broadcast {com.android.chrome/org.chromium.chrome.browser.browserservices.ClientAppBroadcastReceiver}
+12-24 17:41:12.067  4325  4325 V GrantPermissionsActivity: Permission grant result requestId=5774001703760149567 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_FINE_LOCATION isImplicit=false result=5
+12-24 17:41:12.068  4325  4325 V GrantPermissionsActivity: Permission grant result requestId=5774001703760149567 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_COARSE_LOCATION isImplicit=false result=5
+12-24 17:41:12.071  4325  4325 V GrantPermissionsActivity: Permission grant result requestId=5774001703760149567 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_COARSE_LOCATION isImplicit=false result=5
+12-24 17:41:12.071  4325  4325 V GrantPermissionsActivity: Permission grant result requestId=5774001703760149567 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.RECORD_AUDIO isImplicit=false result=5
+12-24 17:41:12.071  4325  4325 V GrantPermissionsActivity: Permission grant result requestId=5774001703760149567 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_MEDIA_AUDIO isImplicit=false result=1
+12-24 17:41:12.191  4325  4325 V GrantPermissionsActivity: Permission grant result requestId=5774001703760149567 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
+12-24 17:41:12.392  4325  4325 V GrantPermissionsActivity: Permission grant result requestId=5774001703760149567 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.WRITE_EXTERNAL_STORAGE isImplicit=false result=5
+12-24 17:41:12.501  4325  4325 V GrantPermissionsActivity: Permission grant result requestId=5774001703760149567 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
+12-24 17:41:12.502  4325  4325 V GrantPermissionsActivity: Permission grant result requestId=5774001703760149567 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.POST_NOTIFICATIONS isImplicit=false result=1
+12-24 17:41:11.561  5769  5769 W RenderThread: type=1400 audit(0.0:56): avc: denied { write } for name="property_service" dev="tmpfs" ino=6844 scontext=u:r:untrusted_app:s0:c148,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.ttm.carlinkhelper
+12-24 17:41:12.756  5215  5960 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.ttm.carlinkhelper flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-24 17:41:12.757  5215  5960 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:com.ttm.carlinkhelper flg=0x5000010 cmp=com.android.providers.media/.MediaService (has extras) }
+12-24 17:41:12.889  4742  5708 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-24 17:41:13.064  4742  5708 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://V_Bp1yR_lNS3LHsBEekhurUXyVanCXUM_dgBGqDIZOQlJvhS7F8GfG6Ax-e1udoBQGp23QqsKrOGFSGaitr0Vw==@com.ttm.carlinkhelper/ was not found. Marking affiliation data as stale...
+12-24 17:41:13.173  5769  5865 I chatty  : uid=10148(com.ttm.carlinkhelper) Chrome_InProcGp identical 2 lines
+12-24 17:41:13.377  4053  4410 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-24 17:41:13.377  4053  4079 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-24 17:41:13.377  4053  4079 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.apps.enterprise.dmagent/.AppUpdateReceiver
+12-24 17:41:13.377  4053  4079 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-24 17:41:13.377  4053  4079 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-24 17:41:13.377  4053  4079 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-24 17:41:13.377  4053  4079 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-24 17:41:13.377  4053  4079 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-24 17:41:19.098  4742  5571 I Icing   : doRemovePackageData com.ttm.carlinkhelper
+12-24 17:41:20.690  4053  4080 I ActivityManager: Start proc 7137:com.android.chrome/u0a137 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
+12-24 17:41:21.752  4586  5208 I aopq    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-24 17:41:50.523  8141  8141 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:41:50.526  8141  8141 I AndroidRuntime: Using default boot image
+12-24 17:41:50.526  8141  8141 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:41:50.612  8141  8141 D AndroidRuntime: Calling main entry com.android.commands.content.Content
+12-24 17:41:50.619  8141  8141 D AndroidRuntime: Shutting down VM
+12-24 17:42:02.795  4053  8203 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.ttm.carlinkhelper-n6p_ePF2NlIaoiR79LtjqQ==/base.apk pkg=com.ttm.carlinkhelper isa=x86 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/com.ttm.carlinkhelper-n6p_ePF2NlIaoiR79LtjqQ==/oat classLoaderContext=PCL[]
+12-24 17:42:02.795  1780  1989 V installd: DexInv: --- BEGIN '/data/app/com.ttm.carlinkhelper-n6p_ePF2NlIaoiR79LtjqQ==/base.apk' ---
+12-24 17:42:02.801  8208  8208 W dex2oat : /apex/com.android.runtime/bin/dex2oat --zip-fd=8 --zip-location=base.apk --input-vdex-fd=-1 --output-vdex-fd=10 --oat-fd=9 --oat-location=/data/app/com.ttm.carlinkhelper-n6p_ePF2NlIaoiR79LtjqQ==/oat/x86/base.odex --instruction-set=x86 --instruction-set-variant=x86 --instruction-set-features=default --runtime-arg -Xbootclasspath:/apex/com.android.runtime/javalib/core-oj.jar:/apex/com.android.runtime/javalib/core-libart.jar:/apex/com.android.runtime/javalib/okhttp.jar:/apex/com.android.runtime/javalib/bouncycastle.jar:/apex/com.android.runtime/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/android.test.base.jar --runtime-arg -Xms64m --runtime-arg -Xmx512m --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --swap-fd=11 --debuggable --classpath-dir=/data/app/com.ttm.carlinkhelper-n6p_ePF2NlIaoiR79LtjqQ== --class-load
+12-24 17:42:02.801  8208  8208 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --debuggable --classpath-dir=/data/app/com.ttm.carlinkhelper-n6p_ePF2NlIaoiR79LtjqQ== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-24 17:42:02.816  1780  1989 V installd: DexInv: --- END '/data/app/com.ttm.carlinkhelper-n6p_ePF2NlIaoiR79LtjqQ==/base.apk' (success) ---
+12-24 17:42:03.155  4053  8203 I BackgroundDexOptService: Pinning optimized code {com.syu.carlink, com.ttm.carlinkhelper}
+12-24 17:42:07.163  4053  4394 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.syu.carlink cmp=com.syu.carlink/com.ttm.carlinkhelper.MainActivity} from uid 10148
+12-24 17:42:07.211  4053  4080 I ActivityManager: Start proc 8223:com.syu.carlink/u0a147 for activity {com.syu.carlink/com.ttm.carlinkhelper.MainActivity}
+12-24 17:42:07.399  8223  8223 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 17:42:07.431  8223  8223 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-24 17:42:07.437  4053  4080 I ActivityManager: Start proc 8253:com.google.android.webview:webview_service/u0a125 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-24 17:42:07.451  4053  4080 I ActivityManager: Start proc 8260:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0i1 for  {com.syu.carlink/org.chromium.content.app.SandboxedProcessService0}
+12-24 17:42:07.455  8223  8223 E chromium: [ERROR:filesystem_posix.cc(89)] stat /data/user/0/com.syu.carlink/cache/WebView/Crashpad: No such file or directory (2)
+12-24 17:42:07.455  8223  8223 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/com.syu.carlink/cache/WebView/Crashpad: No such file or directory (2)
+12-24 17:42:07.622  8260  8289 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 17:42:12.210  4053  4394 W ActivityManager: Scheduling restart of crashed service com.syu.carlink/com.ttm.carlinkhelper.S in 1000ms
+12-24 17:42:12.212  4053  4394 W ActivityTaskManager: Force removing ActivityRecord{1e91c54 u0 com.syu.carlink/com.ttm.carlinkhelper.MainActivity t4 f}: app died, no saved state
+12-24 17:42:12.224  8260  8260 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 17:42:12.229  4053  4394 I ActivityManager: Killing 8260:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0a147i1 (adj 0): isolated not needed
+12-24 17:42:12.278  4053  4394 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
+12-24 17:42:16.296  4053  4068 I MediaFocusControl: requestAudioFocus() from uid/pid 10148/5769 clientId=android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
+12-24 17:42:16.342  4053  4053 D MediaSessionService: Media button session is changed to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
+12-24 17:42:22.146  4968  8414 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 17:42:23.047  4053  4068 I MediaFocusControl: requestAudioFocus() from uid/pid 10148/5769 clientId=android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
+12-24 17:42:36.110  4053  4854 I MediaFocusControl: requestAudioFocus() from uid/pid 10148/5769 clientId=android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
+12-24 17:42:39.181  8535  8535 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:42:39.188  8535  8535 I AndroidRuntime: Using default boot image
+12-24 17:42:39.189  8535  8535 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:42:39.241  8535  8535 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 17:42:39.243  4053  4394 D MediaSessionService: Sending KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MEDIA_NEXT, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=123490, downTime=123490, deviceId=-1, source=0x0, displayId=-1 } to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
+12-24 17:42:39.249  4053  5114 I MediaFocusControl: requestAudioFocus() from uid/pid 10148/5769 clientId=android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
+12-24 17:42:39.257  4053  4394 D MediaSessionService: Sending KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MEDIA_NEXT, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=123490, downTime=123490, deviceId=-1, source=0x0, displayId=-1 } to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
+12-24 17:42:39.258  8535  8535 D AndroidRuntime: Shutting down VM
+12-24 17:42:42.329  8558  8558 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:42:42.330  8558  8558 I AndroidRuntime: Using default boot image
+12-24 17:42:42.330  8558  8558 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:42:42.373  8558  8558 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 17:42:42.375  4053  4394 D MediaSessionService: Sending KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MEDIA_PAUSE, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=126622, downTime=126622, deviceId=-1, source=0x0, displayId=-1 } to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
+12-24 17:42:42.377  4053  4394 D MediaSessionService: Sending KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MEDIA_PAUSE, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=126622, downTime=126622, deviceId=-1, source=0x0, displayId=-1 } to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
+12-24 17:42:42.380  8558  8558 D AndroidRuntime: Shutting down VM
+12-24 17:42:44.453  8570  8570 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:42:44.454  8570  8570 I AndroidRuntime: Using default boot image
+12-24 17:42:44.454  8570  8570 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:42:44.519  8570  8570 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 17:42:44.523  4053  5114 D MediaSessionService: Sending KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MEDIA_PLAY, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=128769, downTime=128769, deviceId=-1, source=0x0, displayId=-1 } to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
+12-24 17:42:44.524  4053  4731 I MediaFocusControl: requestAudioFocus() from uid/pid 10148/5769 clientId=android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
+12-24 17:42:44.527  4053  4847 D MediaSessionService: Sending KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MEDIA_PLAY, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=128769, downTime=128769, deviceId=-1, source=0x0, displayId=-1 } to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
+12-24 17:42:44.528  8570  8570 D AndroidRuntime: Shutting down VM
+12-24 17:42:46.561  4053  4860 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.syu.carlink/com.ttm.carlinkhelper.MainActivity} from uid 2000
+12-24 17:42:46.640  4053  4860 I ActivityManager: Start proc 8590:com.syu.carlink/u0a147 for activity {com.syu.carlink/com.ttm.carlinkhelper.MainActivity}
+12-24 17:42:46.725  8590  8590 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 17:42:46.741  8590  8590 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-24 17:42:46.770  4053  4080 I ActivityManager: Start proc 8619:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0i2 for  {com.syu.carlink/org.chromium.content.app.SandboxedProcessService0}
+12-24 17:42:46.891  8619  8636 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 17:42:48.075  5769  5769 D AudioManager: dispatching onAudioFocusChange(-2) to android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f
+12-24 17:42:48.085  5769  5769 D AudioManager: dispatching onAudioFocusChange(1) to android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f
+12-24 17:42:51.494  5769  5769 D AudioManager: dispatching onAudioFocusChange(-2) to android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f
+12-24 17:42:51.508  5769  5769 D AudioManager: dispatching onAudioFocusChange(1) to android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f
+12-24 17:42:58.013  5769  5769 D AudioManager: dispatching onAudioFocusChange(-2) to android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f
+12-24 17:42:58.020  5769  5769 D AudioManager: dispatching onAudioFocusChange(1) to android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f
+12-24 17:42:58.610  4053  4068 I MediaFocusControl: requestAudioFocus() from uid/pid 10147/8590 clientId=android.media.AudioManager@d3a68dccom.ttm.carlinkhelper.B@3f9dde5 callingPack=com.syu.carlink req=1 flags=0x0 sdk=34
+12-24 17:42:58.612  5769  5769 D AudioManager: dispatching onAudioFocusChange(-1) to android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f
+12-24 17:43:02.625  4053  5114 W ActivityManager: Scheduling restart of crashed service com.syu.carlink/com.ttm.carlinkhelper.S in 1000ms
+12-24 17:43:02.625  4053  5114 W ActivityManager: Scheduling restart of crashed service com.syu.carlink/com.ttm.carlinkhelper.B in 1000ms
+12-24 17:43:02.625  4053  5114 W ActivityTaskManager: Force removing ActivityRecord{99fa56c u0 com.syu.carlink/com.ttm.carlinkhelper.MainActivity t5 f}: app died, no saved state
+12-24 17:43:02.630  4053  5114 I ActivityManager: Killing 8619:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0a147i2 (adj 0): isolated not needed
+12-24 17:43:02.747  4053  8756 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
+12-24 17:43:15.808  4053  5119 I MediaFocusControl: requestAudioFocus() from uid/pid 10148/5769 clientId=android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
+12-24 17:43:15.811  5769  5769 W MediaPlayer: 	at com.ttm.carlinkhelper.B.play(Unknown Source:179)
+12-24 17:43:15.811  5769  5769 W MediaPlayer: 	at com.ttm.carlinkhelper.B.cmd(Unknown Source:23)
+12-24 17:43:15.811  5769  5769 W MediaPlayer: 	at com.ttm.carlinkhelper.B.send(Unknown Source:8)
+12-24 17:43:15.811  5769  5769 W MediaPlayer: 	at com.ttm.carlinkhelper.MainActivity.cmd(Unknown Source:408)
+12-24 17:43:15.811  5769  5769 W MediaPlayer: 	at com.ttm.carlinkhelper.H.onConsoleMessage(Unknown Source:33)
+12-24 17:43:15.934  4053  4053 D MediaSessionService: Media button session is changed to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
+12-24 17:43:24.338  4053  4053 I NotificationService: Cannot find enqueued record for key: 0|com.android.providers.downloads|0|1:com.ttm.carlinkhelper|10058
+12-24 17:43:24.371  4053  4053 I NotificationService: Cannot find enqueued record for key: 0|com.android.providers.downloads|0|1:com.ttm.carlinkhelper|10058
+12-24 17:43:44.113  8877  8877 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:43:44.114  8877  8877 I AndroidRuntime: Using default boot image
+12-24 17:43:44.114  8877  8877 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:43:44.159  8877  8877 D AndroidRuntime: Calling main entry com.android.commands.content.Content
+12-24 17:43:44.173  8877  8877 D AndroidRuntime: Shutting down VM
+12-24 17:43:49.580  8902  8902 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:43:49.581  8902  8902 I AndroidRuntime: Using default boot image
+12-24 17:43:49.581  8902  8902 I AndroidRuntime: Leaving lock profiling enabled
+12-24 17:43:49.622  8902  8902 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 17:43:50.685  8902  8902 D AndroidRuntime: Shutting down VM
+12-24 17:44:00.202  5769  5769 D AudioManager: dispatching onAudioFocusChange(-2) to android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f
+12-24 17:44:00.203  5769  5769 D AudioManager: dispatching onAudioFocusChange(1) to android.media.AudioManager@34362fecom.ttm.carlinkhelper.B@a4eba5f
+12-24 17:44:11.590  8972  8972 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 17:44:11.599  8972  8972 I AndroidRuntime: Using default boot image
+12-24 17:44:11.599  8972  8972 I AndroidRuntime: Leaving lock profiling enabled

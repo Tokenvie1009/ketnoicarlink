@@ -1,19 +1,13 @@
 Performing Streamed Install
 Success
 Starting: Intent { cmp=com.ttm.carlinkhelper/.MainActivity }
-Status: ok
-LaunchState: COLD
-Activity: com.ttm.carlinkhelper/.MainActivity
-TotalTime: 4146
-WaitTime: 4149
-Complete
-3556
+cmd: Failure calling service activity: Broken pipe (32)
 Performing Streamed Install
 Success
 Starting: Intent { cmp=com.ttm.carlinkhelper/.MainActivity }
 Status: ok
 LaunchState: COLD
 Activity: com.ttm.carlinkhelper/.MainActivity
-TotalTime: 2534
-WaitTime: 2537
+TotalTime: 1400
+WaitTime: 1402
 Complete
