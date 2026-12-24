@@ -6,7 +6,9 @@ on:
     paths: ['KetNoiCarLink.apk', 'kiemtra/**', '.github/workflows/kiem-tra.yml']
 permissions:
   contents: write
-concurrency: kiem-tra
+concurrency:
+  group: kiem-tra
+  cancel-in-progress: true
 jobs:
   thu:
     runs-on: ubuntu-latest

@@ -1,8 +1,11 @@
 import json,subprocess,sys,time,urllib.request,websocket
 def sh(c):return subprocess.run(c,shell=True,capture_output=True,text=True).stdout.strip()
 P='com.ttm.carlinkhelper';O='ketqua/'
-pid=sh('adb shell pidof '+P).split()[0];sh('adb forward tcp:9333 localabstract:webview_devtools_remote_'+pid)
-u=[x for x in json.load(urllib.request.urlopen('http://127.0.0.1:9333/json')) if 'index.html' in x['url']][0]['webSocketDebuggerUrl']
+for i in range(30):
+    try:
+        pid=sh('adb shell pidof '+P).split()[0];sh('adb forward tcp:9333 localabstract:webview_devtools_remote_'+pid)
+        u=[x for x in json.load(urllib.request.urlopen('http://127.0.0.1:9333/json',timeout=10)) if 'index.html' in x['url']][0]['webSocketDebuggerUrl'];break
+    except Exception as e:print('cho',type(e).__name__);time.sleep(4)
 w=websocket.create_connection(u,suppress_origin=True,timeout=30);n=0
 def js(e):
     global n;n+=1;w.send(json.dumps({'id':n,'method':'Runtime.evaluate','params':{'expression':e,'returnByValue':True}}))
