@@ -1,5 +1,5 @@
 WebView KetNoiCarLink/3.0 (ung dung ca nhan, com.ttm.carlinkhelper)
-trang thai {"S":"1131","tts":1,"perm":true,"mic":true,"recog":true,"VER":"3.4","car":2,"vs":"Nhận giọng nói đang cần mạng. Tải gói tiếng Việt ngoại tuyến để dùng khi mất mạng."}
+trang thai {"S":"1131","tts":1,"perm":true,"mic":true,"recog":true,"VER":"3.5","car":2,"vs":"Nhận giọng nói đang cần mạng. Tải gói tiếng Việt ngoại tuyến để dùng khi mất mạng."}
 loi: 
 quet lai 2 
 Row: 0 _id=12, title=Bai thu mot, duration=60029, is_music=1, _data=/storage/emulated/0/Download/thu.mp3
@@ -7,29 +7,42 @@ Row: 1 _id=13, title=Bai thu hai, duration=50051, is_music=1, _data=/storage/emu
 android.permission.READ_EXTERNAL_STORAGE: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
         android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
 --- nhac
-[true,4521,50051,"Bai thu hai"]
+[true,4698,50051,"Bai thu hai"]
 dung False
-het bai tu chuyen [true,1,53600]
+het bai tu chuyen [true,1,53618]
 --- gui nhac
 Đang gửi. Địa chỉ điện thoại: 10.0.2.16 hoặc 10.0.2.15
 10.0.2.16 [{"i":"http://10.0.2.16:8765/f/13/thu2.mp3","t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":"http://10.0.2.16:8765/f/12/thu.mp3","t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"}]
-phat qua wifi [true,4385,50051]
-tua 42606
+phat qua wifi [true,4478,50051]
+tua 42624
 chep: total 872
--rw-rw---- 1 root sdcard_rw 480499 2026-12-24 11:18 thu.mp3
--rw-rw---- 1 root sdcard_rw 400653 2026-12-24 11:18 thu2.mp3
-sau chep [{"i":13,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":15,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":12,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"},{"i":16,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"}]
+-rw-rw---- 1 root sdcard_rw 480499 2026-12-24 11:46 thu.mp3
+-rw-rw---- 1 root sdcard_rw 400653 2026-12-24 11:46 thu2.mp3
+sau chep [{"i":13,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":12,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"},{"i":16,"t":"thu","a":"","d":0,"f":"thu.mp3"},{"i":15,"t":"thu2","a":"","d":0,"f":"thu2.mp3"}]
 Row: 0 _id=12, title=Bai thu mot, duration=60029, is_music=1, _data=/storage/emulated/0/Download/thu.mp3
 Row: 1 _id=13, title=Bai thu hai, duration=50051, is_music=1, _data=/storage/emulated/0/Music/thu2.mp3
-Row: 2 _id=15, title=Bai thu hai, duration=50051, is_music=1, _data=/storage/emulated/0/Music/TuDienThoai/thu2.mp3
-Row: 3 _id=16, title=Bai thu mot, duration=60029, is_music=1, _data=/storage/emulated/0/Music/TuDienThoai/thu.mp3
+Row: 2 _id=15, title=thu2, duration=NULL, is_music=NULL, _data=/storage/emulated/0/Music/TuDienThoai/thu2.mp3
+Row: 3 _id=16, title=thu, duration=NULL, is_music=NULL, _data=/storage/emulated/0/Music/TuDienThoai/thu.mp3
+--- xoa
+truoc /sdcard/Download/thu.mp3
+hop thoai ['Allow Kết Nối Car Link to modify or delete this music?', 'thu.mp3', 'Deny', 'Allow']
+sau /sdcard/Download/:
+thu.mp3
+
+/sdcard/Music/:
+TuDienThoai
+thu2.mp3
+
+/sdcard/Music/TuDienThoai:
+thu.mp3
+thu2.mp3 Đã xóa Bai thu mot. Còn 3 bài. ["13thu2.mp3","16thu.mp3","15thu2.mp3"] 
+quet lai 4
 --- canh bao
 dang doc True
 --- ban do ca nuoc
-Đang tải 19 / 159 MB. Anh cứ dùng máy bình thường.
+Đang tải 102 / 159 MB. Anh cứ dùng máy bình thường.
 Đã tải xong bản đồ cả nước. {"date":1798060887,"n":67602} Đã có bản đồ cả nước, dữ liệu ngày 23/12/2026. Không cần mạng.
-[4,159.89999999997963,""]
+[4,24.20000000001164,""]
 --- mat mang
 [4,1]
 --- tu cap nhat
-Đã tải xong bản mới.
