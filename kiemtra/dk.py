@@ -25,7 +25,7 @@ js("cmd('PAUSE')");time.sleep(1.5);log('dung',js('playing'));js('playx(mi+1)');t
 js("cmd('PAUSE')")
 log('--- android auto');js("window.AA='';cmd('THU')");time.sleep(4);log(js('AA'))
 def ms():return sh("adb shell dumpsys media_session | grep -A14 'KetNoiCarLink ' | grep -E 'state=PlaybackState|metadata|description' | cut -c1-220")
-js("playx(0)");time.sleep(3);log(ms());sh('adb shell cmd media_session dispatch next || adb shell media dispatch next');time.sleep(3);log('nut tiep:',js("JSON.stringify([playing,mi,$('mnw').textContent])"));sh('adb shell input keyevent 127');time.sleep(2);log('nut dung:',js('playing'));sh('adb shell input keyevent 126');time.sleep(2);log('nut phat:',js('playing'))
+js("playx(0)");time.sleep(3);log(ms());sh('adb shell input keyevent 87');time.sleep(3);log('nut tiep:',js("JSON.stringify([playing,mi,$('mnw').textContent])"));sh('adb shell input keyevent 127');time.sleep(2);log('nut dung:',js('playing'));sh('adb shell input keyevent 126');time.sleep(2);log('nut phat:',js('playing'))
 log('--- nhuong loa');sh('adb shell am start -n com.syu.carlink/com.ttm.carlinkhelper.MainActivity');time.sleep(9);GP=sh('adb shell pidof com.syu.carlink').split()[0];sh('adb forward tcp:9334 localabstract:webview_devtools_remote_'+GP)
 try:
     u2=[x for x in json.load(urllib.request.urlopen('http://127.0.0.1:9334/json',timeout=10)) if 'index.html' in x['url']][0]['webSocketDebuggerUrl'];w1=w;w=websocket.create_connection(u2,suppress_origin=True,timeout=30);js("cmd('MUS?')");time.sleep(3);js('playx(0)');time.sleep(4);log('app kia dang phat:',js('playing'));w2=w;w=w1;log('app minh con phat:',js('playing'))
@@ -48,7 +48,7 @@ log('sau',sh('adb shell "ls /sdcard/Download/ /sdcard/Music/ /sdcard/Music/TuDie
 js('rescan()');time.sleep(8);log('quet lai',js('ALL.car.length'));shot('13-xoaxong.png')
 log('--- canh bao');js("page(0);say('Xin chào',1)");time.sleep(1);log('dang doc',js('speaking'))
 log('--- ban do ca nuoc');js('mapGet()') if len(sys.argv)<2 else 0
-for i in range(60):
+for i in range(1):
     time.sleep(5);t=js("$('mps').textContent")
     if i%6==0:log(t)
     if 'xong' in t or 'chưa' in t or 'lỗi' in t:break
