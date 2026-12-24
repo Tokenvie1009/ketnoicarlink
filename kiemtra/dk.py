@@ -17,6 +17,9 @@ def shot(f):open(O+f,'wb').write(subprocess.run('adb exec-out screencap -p',shel
 def log(*a):print(*a,flush=True)
 log('WebView',js('navigator.userAgent'));log('trang thai',js("JSON.stringify({S:S,tts:tts,perm:perm,mic:mic,recog:recog,VER:VER,car:ALL.car.length,vs:$('vs').textContent})"))
 log('loi:',js('lastErr'));js("rescan()");time.sleep(9);log('quet lai',js('ALL.car.length'),js('lastErr'));log(sh('adb shell content query --uri content://media/external/audio/media --projection _id:title:duration:is_music:_data')[:900]);log(sh('adb shell dumpsys package '+P+' | grep -E "(MEDIA_AUDIO|EXTERNAL_STORAGE|RECORD_AUDIO).*granted"'))
+log('--- bien');js("page(0);P=null");
+for i in range(14):sh('adb emu geo fix 105.8450 %f'%(21.0245+i*0.00014));time.sleep(1)
+log(js("JSON.stringify([P&&P.v,cur&&rn(cur.w.t),sure,$('mx').textContent,$('mt').textContent])"));log('nhap 60:',js("setSign(60)"),js("JSON.stringify([$('mx').textContent,$('mt').textContent])"));shot('15-bien.png');js("setSign(0)")
 log('--- car link');js("cmd('LINKS')");time.sleep(2);log(js("JSON.stringify([LK,isCar()])"));shot('14-carlink.png')
 js("openLink()");time.sleep(5);log('tren cung:',sh("adb shell dumpsys activity activities | grep -E 'mResumedActivity|topResumedActivity' | head -2"),'an:',js('document.hidden'),'nghe:',js('L_on'),'micOff:',js('!!micOff()'),js('lastErr'))
 sh('adb shell am force-stop com.syu.carlink');sh('adb shell am start -n '+P+'/.MainActivity');time.sleep(4);log('quay lai an:',js('document.hidden'))
