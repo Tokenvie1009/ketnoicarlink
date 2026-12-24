@@ -24,6 +24,17 @@ log('--- gui nhac');js("$('shb').checked=true;share_(1)");time.sleep(5);log(js("
 ip=sh("adb shell ip -4 addr | grep -oE 'inet (10|192|172)[0-9.]+' | head -1").split()[-1];js("phoneAt('%s','Tu minh')"%ip);time.sleep(4)
 log(ip,js("JSON.stringify(ALL.phone)"));js("src('phone');playx(0)");time.sleep(5);log('phat qua wifi',js("JSON.stringify([playing,mpos,mdur])"));js("cmd('SEEK:40000')");time.sleep(3);log('tua',js('mpos'));shot('8-dienthoai.png')
 js("cmd('PAUSE');copyAll()");js("ALL.car=[];copyAll()");time.sleep(12);log('chep:',sh('adb shell ls -l /sdcard/Music/TuDienThoai'));js("share_(0);rescan()");time.sleep(8);log('sau chep',js('JSON.stringify(ALL.car)'));log(sh('adb shell content query --uri content://media/external/audio/media --projection _id:title:duration:is_music:_data')[:900])
+log('--- xoa')
+import re
+js("page(2);src('car')");F='/sdcard/Download/thu.mp3';log('truoc',sh('adb shell ls '+F))
+js("delx(ML.findIndex(function(s){return s.f=='thu.mp3'}))");time.sleep(1)
+if js('SDK')<30:shot('11-hoixoa.png');js("delx(ML.findIndex(function(s){return s.f=='thu.mp3'}))")
+time.sleep(4);shot('12-hoixoa.png');sh('adb shell uiautomator dump /sdcard/u.xml');x=sh('adb shell cat /sdcard/u.xml')
+log('hop thoai',[t for t in re.findall(r'text="([^"]+)"',x)][:8])
+m=re.search(r'text="(?:Allow|ALLOW)"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+if m:a=list(map(int,m.groups()));sh('adb shell input tap %d %d'%((a[0]+a[2])//2,(a[1]+a[3])//2));time.sleep(4)
+log('sau',sh('adb shell "ls /sdcard/Download/ /sdcard/Music/ /sdcard/Music/TuDienThoai"'),js("$('mlc').textContent"),js('JSON.stringify(ALL.car.map(function(s){return s.i+s.f}))'),js('lastErr'))
+js('rescan()');time.sleep(8);log('quet lai',js('ALL.car.length'));shot('13-xoaxong.png')
 log('--- canh bao');js("page(0);say('Xin chào',1)");time.sleep(1);log('dang doc',js('speaking'))
 log('--- ban do ca nuoc');js('mapGet()') if len(sys.argv)<2 else 0
 for i in range(60):
