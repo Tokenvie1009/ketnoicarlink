@@ -3,17 +3,17 @@ Success
 Starting: Intent { cmp=com.ttm.carlinkhelper/.MainActivity }
 Status: ok
 Activity: com.ttm.carlinkhelper/.MainActivity
-ThisTime: 2264
-TotalTime: 2264
-WaitTime: 2656
+ThisTime: 2029
+TotalTime: 2029
+WaitTime: 2248
 Complete
-3466
+3419
 Performing Streamed Install
 Success
 Starting: Intent { cmp=com.ttm.carlinkhelper/.MainActivity }
 Status: ok
 Activity: com.ttm.carlinkhelper/.MainActivity
-ThisTime: 2158
-TotalTime: 2158
-WaitTime: 2278
+ThisTime: 2085
+TotalTime: 2085
+WaitTime: 2319
 Complete
