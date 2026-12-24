@@ -8,19 +8,19 @@ android.permission.READ_EXTERNAL_STORAGE: granted=true, flags=[ USER_SENSITIVE_W
         android.permission.WRITE_EXTERNAL_STORAGE: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
         android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
 --- bien
-[56,"Phố Thợ Nhuộm",0,"?","xem biển thật"]
+[56,"Phố Thợ Nhuộm",3,"?","xem biển thật"]
 nhap 60: True ["60","biển anh nhập"]
 --- car link
 [["com.syu.carlink","Car Link 2.0"],true]
-tren cung: mResumedActivity: ActivityRecord{3571c1f u0 com.syu.carlink/com.ttm.carlinkhelper.MainActivity t8} an: True nghe: 0 micOff: True 
+tren cung: mResumedActivity: ActivityRecord{d01095d u0 com.syu.carlink/com.ttm.carlinkhelper.MainActivity t8} an: True nghe: 0 micOff: True 
 quay lai an: False
 --- nhac
-[true,4545,50051,"Bai thu hai"]
+[true,4435,50051,"Bai thu hai"]
 dung False
-het bai tu chuyen [true,1,53466]
+het bai tu chuyen [true,1,53807]
 --- android auto
 goc:may=Nhạc trong máy/1,may:12=Bai thu hai/2,13=Bai thu mot/2,
-state=PlaybackState {state=3, position=0, buffered position=0, speed=1.0, updated=128468, actions=3895, custom actions=[], active item id=-1, error=null}
+state=PlaybackState {state=3, position=0, buffered position=0, speed=1.0, updated=148772, actions=3895, custom actions=[], active item id=-1, error=null}
       metadata: size=4, description=Bai thu hai, null, null
 nut tiep: [true,1,"Bai thu mot"]
 nut dung: False
@@ -31,11 +31,11 @@ app minh con phat: False
 --- gui nhac
 Đang gửi. Địa chỉ điện thoại: 10.0.2.16 hoặc 10.0.2.15
 10.0.2.16 [{"i":"http://10.0.2.16:8765/f/12/thu2.mp3","t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":"http://10.0.2.16:8765/f/13/thu.mp3","t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"}]
-phat qua wifi [true,4596,50051]
-tua 42771
+phat qua wifi [true,4339,50051]
+tua 42633
 chep: total 872
--rw-rw---- 1 root sdcard_rw 480499 2026-12-24 16:55 thu.mp3
--rw-rw---- 1 root sdcard_rw 400653 2026-12-24 16:55 thu2.mp3
+-rw-rw---- 1 root sdcard_rw 480499 2026-12-24 17:03 thu.mp3
+-rw-rw---- 1 root sdcard_rw 400653 2026-12-24 17:03 thu2.mp3
 sau chep [{"i":12,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":13,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"},{"i":16,"t":"thu","a":"","d":0,"f":"thu.mp3"},{"i":15,"t":"thu2","a":"","d":0,"f":"thu2.mp3"}]
 Row: 0 _id=12, title=Bai thu hai, duration=50051, is_music=1, _data=/storage/emulated/0/Music/thu2.mp3
 Row: 1 _id=13, title=Bai thu mot, duration=60029, is_music=1, _data=/storage/emulated/0/Download/thu.mp3
@@ -43,7 +43,7 @@ Row: 2 _id=15, title=thu2, duration=NULL, is_music=NULL, _data=/storage/emulated
 Row: 3 _id=16, title=thu, duration=NULL, is_music=NULL, _data=/storage/emulated/0/Music/TuDienThoai/thu.mp3
 --- xoa
 truoc /sdcard/Download/thu.mp3
-hop thoai ['Kết Nối Car Link', 'Lái xe', 'Bản đồ', 'Nhạc', 'Biển báo', 'Cài đặt', 'Máy này (3)', 'Tu minh (2)']
+hop thoai []
 sau /sdcard/Download/:
 
 /sdcard/Music/:
@@ -57,10 +57,10 @@ quet lai 3
 --- canh bao
 dang doc True
 --- ban do ca nuoc
-Đang tải 74 / 159 MB. Anh cứ dùng máy bình thường.
-Đang tải 74 / 159 MB. Anh cứ dùng máy bình thường. null Chưa có bản đồ cả nước. Tải một lần khi có Wi-Fi, sau đó dùng không cần mạng.
-[4,40.29999999998836,"Phố Thợ Nhuộm"]
+Đang tải 24 / 159 MB. Anh cứ dùng máy bình thường.
+Đang tải 24 / 159 MB. Anh cứ dùng máy bình thường. null Chưa có bản đồ cả nước. Tải một lần khi có Wi-Fi, sau đó dùng không cần mạng.
+[4,356.3999999999942,"Phố Thợ Nhuộm"]
 --- mat mang
-[4,1]
+[2,2]
 --- tu cap nhat
 Đã tải xong bản mới.
