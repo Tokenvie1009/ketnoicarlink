@@ -13,15 +13,16 @@ def js(e):
 def shot(f):open(O+f,'wb').write(subprocess.run('adb exec-out screencap -p',shell=True,capture_output=True).stdout)
 def log(*a):print(*a,flush=True)
 log('WebView',js('navigator.userAgent'));log('trang thai',js("JSON.stringify({S:S,tts:tts,perm:perm,mic:mic,recog:recog,VER:VER,car:ALL.car.length,vs:$('vs').textContent})"))
+log('loi:',js('lastErr'));js("rescan()");time.sleep(9);log('quet lai',js('ALL.car.length'),js('lastErr'));log(sh('adb shell content query --uri content://media/external/audio/media --projection _id:title:duration:is_music:_data')[:900]);log(sh('adb shell dumpsys package '+P+' | grep -E "(MEDIA_AUDIO|EXTERNAL_STORAGE|RECORD_AUDIO).*granted"'))
 log('--- nhac');js('page(2);playx(0)');time.sleep(5);log(js("JSON.stringify([playing,mpos,mdur,$('mnw').textContent])"));shot('4-phat.png')
 js("cmd('PAUSE')");time.sleep(1.5);log('dung',js('playing'));js('playx(mi+1)');time.sleep(3);js("cmd('SEEK:48000')");time.sleep(6);log('het bai tu chuyen',js("JSON.stringify([playing,mi,mpos])"))
 js("cmd('PAUSE')")
 log('--- gui nhac');js("$('shb').checked=true;share_(1)");time.sleep(5);log(js("$('sip').textContent"))
 ip=sh("adb shell ip -4 addr | grep -oE 'inet (10|192|172)[0-9.]+' | head -1").split()[-1];js("phoneAt('%s','Tu minh')"%ip);time.sleep(4)
 log(ip,js("JSON.stringify(ALL.phone)"));js("src('phone');playx(0)");time.sleep(5);log('phat qua wifi',js("JSON.stringify([playing,mpos,mdur])"));js("cmd('SEEK:40000')");time.sleep(3);log('tua',js('mpos'));shot('8-dienthoai.png')
-js("cmd('PAUSE');copyAll()");js("ALL.car=[];copyAll()");time.sleep(12);log('chep:',sh('adb shell ls -l /sdcard/Music/TuDienThoai'));js("share_(0);rescan()");time.sleep(8);log('sau chep',js('ALL.car.length'))
+js("cmd('PAUSE');copyAll()");js("ALL.car=[];copyAll()");time.sleep(12);log('chep:',sh('adb shell ls -l /sdcard/Music/TuDienThoai'));js("share_(0);rescan()");time.sleep(8);log('sau chep',js('JSON.stringify(ALL.car)'));log(sh('adb shell content query --uri content://media/external/audio/media --projection _id:title:duration:is_music:_data')[:900])
 log('--- canh bao');js("page(0);say('Xin chào',1)");time.sleep(1);log('dang doc',js('speaking'))
-log('--- ban do ca nuoc');js('mapGet()')
+log('--- ban do ca nuoc');js('mapGet()') if len(sys.argv)<2 else 0
 for i in range(60):
     time.sleep(5);t=js("$('mps').textContent")
     if i%6==0:log(t)
