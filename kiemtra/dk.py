@@ -1,0 +1,31 @@
+import json,subprocess,sys,time,urllib.request,websocket
+def sh(c):return subprocess.run(c,shell=True,capture_output=True,text=True).stdout.strip()
+P='com.ttm.carlinkhelper';O='ketqua/'
+pid=sh('adb shell pidof '+P).split()[0];sh('adb forward tcp:9333 localabstract:webview_devtools_remote_'+pid)
+u=[x for x in json.load(urllib.request.urlopen('http://127.0.0.1:9333/json')) if 'index.html' in x['url']][0]['webSocketDebuggerUrl']
+w=websocket.create_connection(u,suppress_origin=True,timeout=30);n=0
+def js(e):
+    global n;n+=1;w.send(json.dumps({'id':n,'method':'Runtime.evaluate','params':{'expression':e,'returnByValue':True}}))
+    while 1:
+        m=json.loads(w.recv())
+        if m.get('id')==n:
+            r=m['result'];return r['result'].get('value') if 'exceptionDetails' not in r else 'LOI '+str(r['exceptionDetails'])[:300]
+def shot(f):open(O+f,'wb').write(subprocess.run('adb exec-out screencap -p',shell=True,capture_output=True).stdout)
+def log(*a):print(*a,flush=True)
+log('WebView',js('navigator.userAgent'));log('trang thai',js("JSON.stringify({S:S,tts:tts,perm:perm,mic:mic,recog:recog,VER:VER,car:ALL.car.length,vs:$('vs').textContent})"))
+log('--- nhac');js('page(2);playx(0)');time.sleep(5);log(js("JSON.stringify([playing,mpos,mdur,$('mnw').textContent])"));shot('4-phat.png')
+js("cmd('PAUSE')");time.sleep(1.5);log('dung',js('playing'));js('playx(mi+1)');time.sleep(3);js("cmd('SEEK:48000')");time.sleep(6);log('het bai tu chuyen',js("JSON.stringify([playing,mi,mpos])"))
+js("cmd('PAUSE')")
+log('--- gui nhac');js("$('shb').checked=true;share_(1)");time.sleep(5);log(js("$('sip').textContent"))
+ip=sh("adb shell ip -4 addr | grep -oE 'inet (10|192|172)[0-9.]+' | head -1").split()[-1];js("phoneAt('%s','Tu minh')"%ip);time.sleep(4)
+log(ip,js("JSON.stringify(ALL.phone)"));js("src('phone');playx(0)");time.sleep(5);log('phat qua wifi',js("JSON.stringify([playing,mpos,mdur])"));js("cmd('SEEK:40000')");time.sleep(3);log('tua',js('mpos'));shot('8-dienthoai.png')
+js("cmd('PAUSE');copyAll()");js("ALL.car=[];copyAll()");time.sleep(12);log('chep:',sh('adb shell ls -l /sdcard/Music/TuDienThoai'));js("share_(0);rescan()");time.sleep(8);log('sau chep',js('ALL.car.length'))
+log('--- canh bao');js("page(0);say('Xin chào',1)");time.sleep(1);log('dang doc',js('speaking'))
+log('--- ban do ca nuoc');js('mapGet()')
+for i in range(60):
+    time.sleep(5);t=js("$('mps').textContent")
+    if i%6==0:log(t)
+    if 'xong' in t or 'chưa' in t or 'lỗi' in t:break
+log(t,js("JSON.stringify(PACK)"),js("$('mp').textContent"));js('page(1)');time.sleep(6);log(js("JSON.stringify([Object.keys(MT).length,mt_,$('mr').textContent])"));shot('9-ganoi.png')
+log('--- mat mang');sh('adb shell svc wifi disable; adb shell svc data disable');js("MT={};mo=[];mq={};tiles={};order=[]");time.sleep(5);log(js("JSON.stringify([Object.keys(MT).length,Object.keys(tiles).length])"));sh('adb shell svc wifi enable; adb shell svc data enable');time.sleep(10)
+log('--- tu cap nhat');js("VER='1.0';urdy=0;chkUpd(1)");time.sleep(25);log(js("$('us').textContent"));js("page(4);cmd('INST')");time.sleep(5);shot('10-capnhat.png')

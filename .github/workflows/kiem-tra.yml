@@ -10,7 +10,7 @@ concurrency: kiem-tra
 jobs:
   thu:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     strategy:
       max-parallel: 1
       fail-fast: false
