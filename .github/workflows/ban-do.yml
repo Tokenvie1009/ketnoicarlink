@@ -16,28 +16,37 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Tải dữ liệu mới nhất
         run: |
-          curl -fL --retry 5 -A "ketnoicarlink-map-build" -o vietnam-latest.osm.pbf https://download.geofabrik.de/asia/vietnam-latest.osm.pbf
-          curl -fL --retry 5 -A "ketnoicarlink-map-build" -o sum.md5 https://download.geofabrik.de/asia/vietnam-latest.osm.pbf.md5
-          test "$(cut -d' ' -f1 sum.md5)" = "$(md5sum vietnam-latest.osm.pbf | cut -d' ' -f1)"
+          G="curl -fL -4 --connect-timeout 20 --retry 4 --retry-delay 20 --retry-connrefused -A ketnoicarlink-map-build"
+          U=https://download.geofabrik.de/asia/vietnam-latest.osm.pbf
+          if $G -o v.pbf $U && $G -o sum.md5 $U.md5 && test "$(cut -d' ' -f1 sum.md5)" = "$(md5sum v.pbf | cut -d' ' -f1)"; then N=Geofabrik
+          elif $G -R -o v.pbf https://download.openstreetmap.fr/extracts/asia/vietnam-latest.osm.pbf; then N="OpenStreetMap France"
+          else echo "::error::Không tải được dữ liệu từ cả hai nguồn"; exit 1; fi
+          echo "$N" > nguon.txt
+          echo "::notice::Nguồn $N, $(stat -c %s v.pbf) byte"
       - name: Chuyển đổi
         run: |
           sudo apt-get install -y zlib1g-dev
           g++ -O2 -std=c++17 -o conv bando/conv.cpp -lz
-          ./conv vietnam-latest.osm.pbf vietnam.kmap | tee thongke.txt
+          set -o pipefail
+          ./conv v.pbf vietnam.kmap 2>loi.txt | tee thongke.txt || { echo "::error::$(tail -1 loi.txt)"; exit 1; }
+          python3 -c "import os;f=open('vietnam.kmap','r+b');f.seek(8);d=f.read(4);d==bytes(4) and (f.seek(8),f.write(int(os.path.getmtime('v.pbf')).to_bytes(4,'big')))"
+          echo "::notice::$(head -1 thongke.txt)"
           test $(stat -c %s vietnam.kmap) -gt 20000000
       - name: Phát hành
         run: |
-          gh release view bando || gh release create bando --latest=false --title "Bản đồ Việt Nam cho Kết Nối Car Link" --notes "Dữ liệu © OpenStreetMap contributors, giấy phép ODbL. Nguồn: Geofabrik."
+          gh release view bando || gh release create bando --latest=false --title "Bản đồ Việt Nam cho Kết Nối Car Link" --notes "Dữ liệu © OpenStreetMap contributors, giấy phép ODbL. Nguồn: Geofabrik hoặc OpenStreetMap France."
           gh release upload bando vietnam.kmap --clobber
           python3 - <<'P'
           import json,struct,os
           d=open('vietnam.kmap','rb').read(12)
-          json.dump({'date':struct.unpack('>I',d[8:12])[0],'size':os.path.getsize('vietnam.kmap'),'thongke':open('thongke.txt').read().splitlines()},open('bando.json','w'),ensure_ascii=False,indent=1)
+          json.dump({'date':struct.unpack('>I',d[8:12])[0],'size':os.path.getsize('vietnam.kmap'),'nguon':open('nguon.txt').read().strip(),'thongke':open('thongke.txt').read().splitlines()},open('bando.json','w'),ensure_ascii=False,indent=1)
           P
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
           git add bando.json
-          git commit -m "Cập nhật thông tin bản đồ" && git pull --rebase && git push || true
+          git commit -m "Cập nhật thông tin bản đồ" 
+          git pull --rebase
+          git push
