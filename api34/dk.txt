@@ -1,16 +1,35 @@
-WebView KetNoiCarLink/3.0 (ung dung ca nhan, com.ttm.carlinkhelper)
-trang thai {"S":"1131","tts":1,"perm":true,"mic":true,"recog":true,"VER":"3.10","car":2,"vs":"Đang chờ lệnh. Nói \"ê em\" rồi nói lệnh."}
-loi: 
-quet lai 2 
-Row: 0 _id=1000000016, title=Bai thu mot, duration=60029, is_music=1, _data=/storage/emulated/0/Download/thu.mp3
-Row: 1 _id=1000000017, title=Bai thu hai, duration=50051, is_music=1, _data=/storage/emulated/0/Music/thu2.mp3
-android.permission.READ_MEDIA_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
-        android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
---- bien
-[65,null,0,"?","chưa rõ"]
-nhap 60: False ["?","chưa rõ"]
---- car link
-[["com.syu.carlink","Car Link 2.0"],true]
-tren cung: topResumedActivity=ActivityRecord{6077193 u0 com.syu.carlink/com.ttm.carlinkhelper.MainActivity t10} an: True nghe: 0 micOff: True 
-quay lai an: False
---- nhac
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+cho RemoteDisconnected
+Traceback (most recent call last):
+  File "/home/runner/work/ketnoicarlink/ketnoicarlink/kiemtra/dk.py", line 9, in <module>
+    w=websocket.create_connection(u,suppress_origin=True,timeout=30);n=0
+                                  ^
+NameError: name 'u' is not defined
