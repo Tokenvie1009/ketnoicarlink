@@ -11,35 +11,46 @@ dat 3: 3 khoa False - STREAM_MUSIC:
    Devices: speaker
 cong 1: 4
 --- nhac
-[true,4347,50051]
+[true,4579,50051]
 --- canh bao
-Traceback (most recent call last):
-  File "/home/runner/work/ketnoicarlink/ketnoicarlink/kiemtra/dk4.py", line 29, in <module>
-    if js('LOGA.length'):break
-       ~~^^^^^^^^^^^^^^^
-  File "/home/runner/work/ketnoicarlink/ketnoicarlink/kiemtra/dk4.py", line 13, in js
-    m=json.loads(w.recv())
-                 ~~~~~~^^
-  File "/home/runner/.local/lib/python3.14/site-packages/websocket/_core.py", line 429, in recv
-    opcode, data = self.recv_data()
-                   ~~~~~~~~~~~~~~^^
-  File "/home/runner/.local/lib/python3.14/site-packages/websocket/_core.py", line 457, in recv_data
-    opcode, frame = self.recv_data_frame(control_frame)
-                    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
-  File "/home/runner/.local/lib/python3.14/site-packages/websocket/_core.py", line 478, in recv_data_frame
-    frame = self.recv_frame()
-  File "/home/runner/.local/lib/python3.14/site-packages/websocket/_core.py", line 515, in recv_frame
-    return self.frame_buffer.recv_frame()
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/home/runner/.local/lib/python3.14/site-packages/websocket/_abnf.py", line 377, in recv_frame
-    self.recv_header()
-    ~~~~~~~~~~~~~~~~^^
-  File "/home/runner/.local/lib/python3.14/site-packages/websocket/_abnf.py", line 331, in recv_header
-    header = self.recv_strict(2)
-  File "/home/runner/.local/lib/python3.14/site-packages/websocket/_abnf.py", line 420, in recv_strict
-    bytes_ = self.recv(min(16384, shortage))
-  File "/home/runner/.local/lib/python3.14/site-packages/websocket/_core.py", line 645, in _recv
-    return recv(self.sock, bufsize)
-  File "/home/runner/.local/lib/python3.14/site-packages/websocket/_socket.py", line 143, in recv
-    raise WebSocketConnectionClosedException("Connection to remote host was lost.")
-websocket._exceptions.WebSocketConnectionClosedException: Connection to remote host was lost.
+["Còn 500 mét tới Lê Lợi - Lê Hoàn, nút hay bị phạt lỗi vượt đèn đỏ.","Còn 300 mét tới Ngã tư Bưu điện, nút hay bị phạt lỗi không thắt dây an toàn và vượt đèn đỏ.","Còn 500 mét tới Hạc Thành - Lê Lợi, nút hay bị phạt lỗi vượt đèn đỏ."] dang doc False km/h 45 Không ở tuyến hay bị phạt
+--- gui sang xe
+Đang gửi. Địa chỉ điện thoại: 10.0.2.16 hoặc 10.0.2.15
+tu tim [{"ip":"10.0.2.16","n":"Android SDK built for x86"},{"n":"Android SDK built for x86","map":0,"date":0,"ip":"10.0.2.16"}] nhac 2 
+total 0
+phat qua wifi [true,4394,50051]
+tua 42577
+bai tren dien thoai 27 400653,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,1000,480499
+chep: ["Đang chép 0 / 26 bài","Đang chép 1 / 26 bài","Đang chép 25 / 26 bài · 69,2 MB/giây · còn dưới 1 phút","Đang chép 26 / 26 bài · 67,5 MB/giây","XONG 26/26 3204 ms"]  total 206984
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon1.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon10.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon11.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon12.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon13.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon14.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon15.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon16.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon17.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon18.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon19.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon2.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon20.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon21.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon22.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon23.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon24.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon3.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon4.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon5.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon6.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon7.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon8.mp3
+-rw-rw---- 1 root sdcard_rw 8789261 2026-12-25 03:55 lon9.mp3
+-rw-rw---- 1 root sdcard_rw  480499 2026-12-25 03:55 thu.mp3
+-rw-rw---- 1 root sdcard_rw  400653 2026-12-25 03:55 thu2.mp3 con do: 
+dut song, lay tiep: ["Đang chép 2 / 2 bài · 0,3 MB/giây","XONG 1/2 26900 ms"] 2a5cf69e0e2162f9404e72d0271aefcb  /sdcard/Music/lon/lon7.mp3
+2a5cf69e0e2162f9404e72d0271aefcb  /sdcard/Music/TuDienThoai/lon7.mp3
+sau chep [{"i":12,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3","z":400653},{"i":15,"t":"Bai thu hai","a":"","d":50051,"f":"lon1.mp3","z":8789261},{"i":16,"t":"Bai thu hai","a":"","d":50051,"f":"lon2.mp3","z":8789261},{"i":17,"t":"Bai thu hai","a":"","d":50051,"f":"lon3.mp3","z":8789261},{"i":18,"t":"Bai thu hai","a":"","d":50051,"f":"lon4.mp3","z":8789261},{"i":19,"t":"Bai thu hai","a":"","d":50051,"f":"lon5.mp3","z":8789261},{"i":20,"t":"Bai thu hai","a":"","d":50051,"f":"lon6.mp3","z":8789261},{"i":21,"t":"Bai thu hai","a":"","d":50051,"f":"lon7.mp3","z":8789261},{"i":22,"t":"Bai thu hai","a":"","d":50051,"f":"lon8.mp3","z":8789261},{"i":23,"t":"Bai thu hai","a":"","d":50051,"f":"lon9.mp3","z":8789261},{"i":24,"t":"Bai thu hai","a":"","d":50051,"f":"lon10.mp3","z":8789261},{"i":25,"t":"Bai thu hai","a":"","d":50051,"f":"lon11.mp3","z":8789261},{"i":26,"t":"Bai thu hai","a":"","d":50051,"f":"lon12.mp3","z":8789261},{"i":27,"t":"Bai thu hai","a":"","d":50051,"f":"lon13.mp3","z":8789261},{"i":28,"t":"Bai thu hai","a":"","d":50051,"f":"lon14.mp3","z":8789261},{"i":29,"t":"Bai thu hai","a":"","d":50051,"f":"lon15.mp3","z":8789261},{"i":30,"t":"Bai thu hai","a":"","d":50051,"f":"lon16.mp3","z":8789261},{"i":31,"t":"Bai thu hai","a":"","d":50051,"f":"lon17.mp3","z":8789261},{"i":32,"t":"Bai thu hai","a":"","d":50051,"f":"lon18.mp3","z":8789261},{"i":33,"t":"Bai thu hai","a":"","d":50051,"f":"lon19.mp3","z":8789261},{"i":34,"t":"Bai thu hai","a":"","d":50051,"f":"lon20.mp3","z":8789261},{"i":35,"t":"Bai thu hai","a":"","d":50051,"f":"lon21.mp3","z":8789261},{"i":36,"t":"Bai thu hai","a":"","d":50051,"f":"lon22.mp3","z":8789261},{"i":37,"t":"Bai thu hai","a":"","d":50051,"f":"lon23.mp3","z":8789261},{"i":38,"t":"Bai thu hai","a":"","d":50051,"f":"lon24.mp3","z":8789261},{"i":40,"t":"Bai thu hai","a":"","d":50051,"f":"lon5.mp3","z":8789261},{"i":41,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3","z":400653},{"i":42,"t":"Bai thu hai","a":"","d":50051,"f":"lon2.mp3","z":8789261},{"i":43,"t":"Bai thu hai","a":"","d":50051,"f":"lon3.mp3","z":8789261},{"i":44,"t":"Bai thu hai","a":"","d":50051,"f":"lon1.mp3","z":8789261},{"i":45,"t":"Bai thu hai","a":"","d":50051,"f":"lon6.mp3","z":8789261},{"i":46,"t":"Bai thu hai","a":"","d":50051,"f":"lon4.mp3","z":8789261},{"i":47,"t":"Bai thu hai","a":"","d":50051,"f":"lon8.mp3","z":8789261},{"i":48,"t":"Bai thu hai","a":"","d":50051,"f":"lon9.mp3","z":8789261},{"i":49,"t":"Bai thu hai","a":"","d":50051,"f":"lon10.mp3","z":8789261},{"i":50,"t":"Bai thu hai","a":"","d":50051,"f":"lon7.mp3","z":8789261},{"i":51,"t":"Bai thu hai","a":"","d":50051,"f":"lon11.mp3","z":8789261},{"i":52,"t":"Bai thu hai","a":"","d":50051,"f":"lon12.mp3","z":8789261},{"i":53,"t":"Bai thu hai","a":"","d":50051,"f":"lon13.mp3","z":8789261},{"i":54,"t":"Bai thu hai","a":"","d":50051,"f":"lon14.mp3","z":8789261},{"i":55,"t":"Bai thu hai","a":"","d":50051,"f":"lon15.mp3","z":8789261},{"i":56,"t":"Bai thu hai","a":"","d":50051,"f":"lon16.mp3","z":8789261},{"i":57,"t":"Bai thu hai","a":"","d":50051,"f":"lon17.mp3","z":8789261},{"i":58,"t":"Bai thu hai","a":"","d":50051,"f":"lon18.mp3","z":8789261},{"i":59,"t":"Bai thu hai","a":"","d":50051,"f":"lon19.mp3","z":8789261},{"i":60,"t":"Bai thu hai","a":"","d":50051,"f":"lon20.mp3","z":8789261},{"i":61,"t":"Bai thu hai","a":"","d":50051,"f":"lon21.mp3","z":8789261},{"i":62,"t":"Bai thu hai","a":"","d":50051,"f":"lon22.mp3","z":8789261},{"i":64,"t":"Bai thu hai","a":"","d":50051,"f":"lon23.mp3","z":8789261},{"i":65,"t":"Bai thu hai","a":"","d":50051,"f":"lon24.mp3","z":8789261},{"i":13,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3","z":480499},{"i":63,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3","z":480499}]
+usb: Chưa thấy điện thoại ở chế độ Truyền tệp. Trên điện thoại kéo thanh thông báo xuống, bấm dòng Sạc qua USB, chọn Truyền tệp, rồi bấm lại.
+--- tu cap nhat
+Đã tải xong bản mới.
