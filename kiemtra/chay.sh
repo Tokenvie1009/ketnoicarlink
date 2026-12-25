@@ -8,6 +8,7 @@ adb push kiemtra/thu.mp3 /sdcard/Download/thu.mp3; adb push kiemtra/thu2.mp3 /sd
 adb logcat -c
 adb emu geo fix 105.8450 21.0245
 adb shell am start -W -n $P/.MainActivity | tee -a $O/cai.txt; sleep 12
+if [ -f kiemtra/nhanh ]; then pip install -q websocket-client; bash kiemtra/ghep.sh; exit 0; fi
 adb exec-out screencap -p > $O/1-laixe.png
 W=$(adb shell wm size | grep -oE '[0-9]+x[0-9]+' | tail -1 | cut -dx -f1)
 tap(){ adb shell input tap $((W*(2*$1+1)/10)) ${2:-190}; sleep ${3:-4}; }
@@ -22,3 +23,4 @@ adb shell input keyevent HOME; sleep 2; adb shell input swipe $((W/2)) 1500 $((W
 adb logcat -d > $O/log-day-du.txt
 grep -E "AndroidRuntime|VerifyError|carlinkhelper|chromium|FATAL|Rejecting|ResourceType" $O/log-day-du.txt | head -150 > $O/log.txt; rm $O/log-day-du.txt
 true
+
