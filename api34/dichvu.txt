@@ -1,0 +1,26 @@
+  * ServiceRecord{563c9ee u0 com.ttm.carlinkhelper/.S}
+    intent={cmp=com.ttm.carlinkhelper/.S}
+    packageName=com.ttm.carlinkhelper
+    processName=com.ttm.carlinkhelper
+    baseDir=/data/app/~~o3gNfepIYJWXLAPUmB43Rw==/com.ttm.carlinkhelper-2LbjkX2Uqg3S8A9_8X7rcQ==/base.apk
+    dataDir=/data/user/0/com.ttm.carlinkhelper
+    app=ProcessRecord{5fb4117 4063:com.ttm.carlinkhelper/u0a194}
+    mAllowWhileInUsePermissionInFgsReason=PROC_STATE_TOP
+    allowUiJobScheduling=true
+    recentCallingPackage=com.ttm.carlinkhelper
+    recentCallingUid=10194
+    allowStartForeground=PROC_STATE_TOP
+    startForegroundCount=1
+    infoAllowStartForeground=[callingPackage: com.ttm.carlinkhelper; callingUid: 10194; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { cmp=com.ttm.carlinkhelper/.S }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+    isForeground=true foregroundId=1 types=0000008A foregroundNoti=Notification(channel=gps shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x60 color=0x00000000 vis=PRIVATE)
+    createTime=-5m10s973ms startingBgTimeout=--
+    lastActivity=-19s488ms restartTime=-5m10s969ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=8
+ startCommandResult=2
+
+  Connection bindings to services:
+  * ConnectionRecord{9fed74e u0 CR IMP com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0:0:@9053249 flags=0x80000041}
+    binding=AppBindRecord{b607119 com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0:0:com.ttm.carlinkhelper}
+    conn=android.os.BinderProxy@9053249 flags=0x80000041
+  * ConnectionRecord{3003e51 u0 CR WPRI com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0:0:@b4d9778 flags=0x80000021}
+    binding=AppBindRecord{b607119 com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0:0:com.ttm.carlinkhelper}
