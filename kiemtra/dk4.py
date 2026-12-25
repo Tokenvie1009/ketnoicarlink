@@ -32,6 +32,15 @@ log('--- gui sang xe');js("ROLE=0;linkUi();share_(1)");time.sleep(5);log(js("$('
 js("ROLE=1;linkUi();PH=null;ALL.phone=[];phOn=0;cmd('FIND')");time.sleep(12);log('tu tim',js('JSON.stringify([PH,PHI])'),'nhac',js('ALL.phone.length'),js('lastErr'))
 log(sh('adb shell ls -l '+D))
 js("src('phone');playx(0)");time.sleep(5);log('phat qua wifi',js("JSON.stringify([playing,mpos,mdur])"));js("cmd('SEEK:40000')");time.sleep(3);log('tua',js('mpos'));shot('8-dienthoai.png')
-js("cmd('PAUSE');ALL.car=[];copyAll()");time.sleep(12);log('chep:',js("$('gst').textContent"),js('lastErr'),sh('adb shell ls -l /sdcard/Music/TuDienThoai'));js("rescan()");time.sleep(8);log('sau chep',js('JSON.stringify(ALL.car)'))
+js("cmd('PAUSE')")
+# 24 bài 8 MB: đo tốc độ; một file cụt có sẵn phải được chép lại
+sh("adb shell 'mkdir -p /sdcard/Music/lon /sdcard/Music/TuDienThoai; for i in $(seq 1 24); do cat /sdcard/Music/thu2.mp3 > /sdcard/Music/lon/lon$i.mp3; dd if=/dev/zero bs=1048576 count=8 >> /sdcard/Music/lon/lon$i.mp3 2>/dev/null; done; head -c 1000 /sdcard/Music/thu2.mp3 > /sdcard/Music/TuDienThoai/lon5.mp3'")
+js("cmd('SCAN')");sh("adb shell 'for i in $(seq 1 24); do am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file:///sdcard/Music/lon/lon$i.mp3 >/dev/null; done'");time.sleep(12)
+js("ALL.phone=[];cmd('PHONE:'+PH.ip)");time.sleep(4);log('bai tren dien thoai',js('ALL.phone.length'),js('ALL.phone.map(function(s){return s.z}).join()'))
+js("window.TX=[];var pa=pullAt,pe=pullEnd;pullAt=function(a,b,c){pa(a,b,c);TX.push($('pgs').textContent)};pullEnd=function(a,b){TX.push('XONG '+a+'/'+b+' '+(now()-T00)+' ms');pe(a,b)};ALL.car=[];var T00=now();copyAll()")
+for i in range(60):
+    time.sleep(1)
+    if js("TX.length&&/XONG/.test(TX[TX.length-1])"):break
+log('chep:',js("JSON.stringify(TX.slice(0,2).concat(TX.slice(-3)))"),js('lastErr'),sh('adb shell ls -l /sdcard/Music/TuDienThoai | head -40'),'con do:',sh('adb shell ls '+D));js("rescan()");time.sleep(8);log('sau chep',js('JSON.stringify(ALL.car)'))
 js("getm();cmd('USB')");time.sleep(3);log('usb:',js("$('gsu').textContent"));shot('17-laynhac.png');js("$('gp').hidden=true;share_(0);src('car');page(0)");time.sleep(1);shot('18-chinh.png')
 log('--- tu cap nhat');js("VER='1.0';urdy=0;chkUpd(1)");time.sleep(25);log(js("$('us').textContent"));js("page(4);cmd('INST')");time.sleep(5);shot('10-capnhat.png')
