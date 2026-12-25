@@ -46,7 +46,7 @@ js("ROLE=1;linkUi();PACK=null;PMG=0;PH=null;ALL.phone=[];phOn=0;cmd('FIND')");ti
 log(sh('adb shell ls -l '+D))
 js("src('phone');playx(0)");time.sleep(5);log('phat qua wifi',js("JSON.stringify([playing,mpos,mdur])"));js("cmd('SEEK:40000')");time.sleep(3);log('tua',js('mpos'));shot('8-dienthoai.png')
 js("cmd('PAUSE');ALL.car=[];copyAll()");time.sleep(12);log('chep:',js("$('gst').textContent"),js('lastErr'),sh('adb shell ls -l /sdcard/Music/TuDienThoai'));js("rescan()");time.sleep(8);log('sau chep',js('JSON.stringify(ALL.car)'))
-js("getm();cmd('USB')");time.sleep(3);log('usb:',js("$('gst').textContent"));shot('17-laynhac.png');js("$('gp').hidden=true;share_(0);src('car');page(0)");time.sleep(1);shot('18-chinh.png')
+js("getm();cmd('USB')");time.sleep(3);log('usb:',js("$('gsu').textContent"));shot('17-laynhac.png');js("$('gp').hidden=true;share_(0);src('car');page(0)");time.sleep(1);shot('18-chinh.png')
 log('--- xoa')
 import re
 js("page(0);src('car')");F='/sdcard/Download/thu.mp3';log('truoc',sh('adb shell ls '+F))
