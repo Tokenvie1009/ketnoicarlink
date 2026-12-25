@@ -26,7 +26,7 @@ def look(k):
 js("vmA=1;links([['com.android.settings','VIETMAP S2'],['com.syu.carlink','Car Link 2.0']]);page(0);window.WK='';var w0=win;win=function(k){WK+=k;w0(k)}");time.sleep(1);shot('ghep-'+T+'-0.png')
 js("openVm()");time.sleep(10)
 if T=='noi':
-    w.close();u=[x for x in json.load(urllib.request.urlopen('http://127.0.0.1:9333/json',timeout=10)) if 'index.html' in x['url']];log('trang',len(u));w=websocket.create_connection(u[0]['webSocketDebuggerUrl'],suppress_origin=True,timeout=30)
+    w.close();u=[x for x in json.load(urllib.request.urlopen('http://127.0.0.1:9333/json',timeout=10)) if 'index.html' in x['url']];log('trang',len(u),sh("adb shell dumpsys activity activities | grep -E 'ActivityRecord|mResumed' | head -8"));w=websocket.create_connection(u[0]['webSocketDebuggerUrl'],suppress_origin=True,timeout=30)
 time.sleep(1);log('cach',js('window.WK'));look('mo')
 W=js('innerWidth');H=js('innerHeight')
 if T=='noi':
