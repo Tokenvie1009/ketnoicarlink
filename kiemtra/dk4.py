@@ -41,6 +41,17 @@ js("window.TX=[];var pa=pullAt,pe=pullEnd;pullAt=function(a,b,c){pa(a,b,c);TX.pu
 for i in range(60):
     time.sleep(1)
     if js("TX.length&&/XONG/.test(TX[TX.length-1])"):break
-log('chep:',js("JSON.stringify(TX.slice(0,2).concat(TX.slice(-3)))"),js('lastErr'),sh('adb shell ls -l /sdcard/Music/TuDienThoai | head -40'),'con do:',sh('adb shell ls '+D));js("rescan()");time.sleep(8);log('sau chep',js('JSON.stringify(ALL.car)'))
+log('chep:',js("JSON.stringify(TX.slice(0,2).concat(TX.slice(-3)))"),js('lastErr'),sh('adb shell ls -l /sdcard/Music/TuDienThoai | head -40'),'con do:',sh('adb shell ls '+D));
+def jh(s):
+    h=0
+    for c in s:h=(h*31+ord(c))&0xffffffff
+    return '%x'%h
+U_=js("(ALL.phone.filter(function(s){return s.f=='lon7.mp3'})[0]||{}).i");sh("adb shell 'rm /sdcard/Music/TuDienThoai/lon7.mp3; head -c 3000000 /sdcard/Music/lon/lon7.mp3 > "+D+"dang-chep-"+jh(U_)+"'");js("TX=[];PL=0")
+js("cmd('PULL:'+JSON.stringify([['http://10.255.255.1:9/f/1/x.mp3','hong.mp3',5],["+json.dumps(U_)+",'lon7.mp3',8789261]]))")
+for i in range(60):
+    time.sleep(1)
+    if js("TX.length&&/XONG/.test(TX[TX.length-1])"):break
+log('dut song, lay tiep:',js("JSON.stringify(TX.slice(-2))"),sh('adb shell md5sum /sdcard/Music/lon/lon7.mp3 /sdcard/Music/TuDienThoai/lon7.mp3; adb shell ls /sdcard/Music/TuDienThoai | grep hong; adb shell ls '+D))
+js("rescan()");time.sleep(8);log('sau chep',js('JSON.stringify(ALL.car)'))
 js("getm();cmd('USB')");time.sleep(3);log('usb:',js("$('gsu').textContent"));shot('17-laynhac.png');js("$('gp').hidden=true;share_(0);src('car');page(0)");time.sleep(1);shot('18-chinh.png')
 log('--- tu cap nhat');js("VER='1.0';urdy=0;chkUpd(1)");time.sleep(25);log(js("$('us').textContent"));js("page(4);cmd('INST')");time.sleep(5);shot('10-capnhat.png')
