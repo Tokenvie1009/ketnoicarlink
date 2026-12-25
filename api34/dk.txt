@@ -11,47 +11,47 @@ dat 3: 3 khoa False - STREAM_MUSIC:
    Current: 2 (speaker): 3, 40000000 (default): 5
 cong 1: 4
 --- nhac
-[true,4162,50051]
+[true,4626,50051]
 --- canh bao
-["Còn 500 mét tới Lê Lợi - Lê Hoàn, nút hay bị phạt lỗi vượt đèn đỏ.","Còn 300 mét tới Ngã tư Bưu điện, nút hay bị phạt lỗi không thắt dây an toàn và vượt đèn đỏ.","Còn 500 mét tới Hạc Thành - Lê Lợi, nút hay bị phạt lỗi vượt đèn đỏ."] dang doc False km/h 47 Không ở tuyến hay bị phạt
+["Còn 450 mét tới Lê Lợi - Lê Hoàn, nút hay bị phạt lỗi vượt đèn đỏ.","Còn 300 mét tới Ngã tư Bưu điện, nút hay bị phạt lỗi không thắt dây an toàn và vượt đèn đỏ.","Còn 500 mét tới Hạc Thành - Lê Lợi, nút hay bị phạt lỗi vượt đèn đỏ."] dang doc False km/h 52 Không ở tuyến hay bị phạt
 --- gui sang xe
 Đang gửi. Địa chỉ điện thoại: 10.0.2.15 hoặc 10.0.2.16
-tu tim [{"ip":"10.0.2.15","n":"sdk_gphone64_x86_64"},{"n":"sdk_gphone64_x86_64","map":0,"date":0,"ip":"10.0.2.15"}] nhac 2 
+tu tim [{"ip":"10.0.2.16","n":"sdk_gphone64_x86_64"},{"n":"sdk_gphone64_x86_64","map":0,"date":0,"ip":"10.0.2.16"}] nhac 2 
 total 0
-phat qua wifi [true,4479,50051]
-tua 42433
+phat qua wifi [true,4715,50051]
+tua 42792
 bai tren dien thoai 27 400653,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,8789261,1000,480499
-chep: ["Đang chép 0 / 26 bài","Đang chép 1 / 26 bài","Đang chép 25 / 26 bài · 71,1 MB/giây","Đang chép 26 / 26 bài · 71,0 MB/giây","XONG 26/26 3022 ms"]  total 206992
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon1.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon10.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon11.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon12.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon13.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon14.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon15.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon16.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon17.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon18.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon19.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon2.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon20.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon21.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon22.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon23.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon24.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon3.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon4.mp3
--rw-rw---- 1 u0_a179 media_rw    1000 2026-12-25 03:27 lon5.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon6.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon7.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon8.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 lon9.mp3
--rw-rw---- 1 u0_a179 media_rw 8789261 2026-12-25 03:28 moi-lon5.mp3
--rw-rw---- 1 u0_a179 media_rw  480499 2026-12-25 03:28 thu.mp3
--rw-rw---- 1 u0_a179 media_rw  400653 2026-12-25 03:28 thu2.mp3 con do: 
-dut song, lay tiep: ["Đang chép 2 / 2 bài","XONG 1/2 26017 ms"] 2a5cf69e0e2162f9404e72d0271aefcb  /sdcard/Music/lon/lon7.mp3
+chep: ["Đang chép 0 / 26 bài","Đang chép 1 / 26 bài","Đang chép 25 / 26 bài · 63,3 MB/giây · còn dưới 1 phút","Đang chép 26 / 26 bài · 61,9 MB/giây","XONG 26/26 3477 ms"]  total 206992
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon1.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon10.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon11.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon12.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon13.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon14.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon15.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon16.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon17.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon18.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon19.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon2.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon20.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon21.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon22.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon23.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon24.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon3.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon4.mp3
+-rw-rw---- 1 u0_a178 media_rw    1000 2026-12-25 04:14 lon5.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon6.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon7.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon8.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 lon9.mp3
+-rw-rw---- 1 u0_a178 media_rw 8789261 2026-12-25 04:14 moi-lon5.mp3
+-rw-rw---- 1 u0_a178 media_rw  480499 2026-12-25 04:14 thu.mp3
+-rw-rw---- 1 u0_a178 media_rw  400653 2026-12-25 04:14 thu2.mp3 con do: 
+dut song, lay tiep: ["Đang chép 2 / 2 bài · 0,3 MB/giây","XONG 1/2 27049 ms"] 2a5cf69e0e2162f9404e72d0271aefcb  /sdcard/Music/lon/lon7.mp3
 2a5cf69e0e2162f9404e72d0271aefcb  /sdcard/Music/TuDienThoai/lon7.mp3
-sau chep [{"i":1000000017,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3","z":400653},{"i":1000000021,"t":"Bai thu hai","a":"","d":50051,"f":"lon1.mp3","z":8789261},{"i":1000000022,"t":"Bai thu hai","a":"","d":50051,"f":"lon2.mp3","z":8789261},{"i":1000000023,"t":"Bai thu hai","a":"","d":50051,"f":"lon3.mp3","z":8789261},{"i":1000000024,"t":"Bai thu hai","a":"","d":50051,"f":"lon4.mp3","z":8789261},{"i":1000000025,"t":"Bai thu hai","a":"","d":50051,"f":"lon5.mp3","z":8789261},{"i":1000000026,"t":"Bai thu hai","a":"","d":50051,"f":"lon6.mp3","z":8789261},{"i":1000000027,"t":"Bai thu hai","a":"","d":50051,"f":"lon7.mp3","z":8789261},{"i":1000000028,"t":"Bai thu hai","a":"","d":50051,"f":"lon8.mp3","z":8789261},{"i":1000000029,"t":"Bai thu hai","a":"","d":50051,"f":"lon9.mp3","z":8789261},{"i":1000000030,"t":"Bai thu hai","a":"","d":50051,"f":"lon10.mp3","z":8789261},{"i":1000000031,"t":"Bai thu hai","a":"","d":50051,"f":"lon11.mp3","z":8789261},{"i":1000000032,"t":"Bai thu hai","a":"","d":50051,"f":"lon12.mp3","z":8789261},{"i":1000000033,"t":"Bai thu hai","a":"","d":50051,"f":"lon13.mp3","z":8789261},{"i":1000000034,"t":"Bai thu hai","a":"","d":50051,"f":"lon14.mp3","z":8789261},{"i":1000000035,"t":"Bai thu hai","a":"","d":50051,"f":"lon15.mp3","z":8789261},{"i":1000000036,"t":"Bai thu hai","a":"","d":50051,"f":"lon16.mp3","z":8789261},{"i":1000000037,"t":"Bai thu hai","a":"","d":50051,"f":"lon17.mp3","z":8789261},{"i":1000000038,"t":"Bai thu hai","a":"","d":50051,"f":"lon18.mp3","z":8789261},{"i":1000000039,"t":"Bai thu hai","a":"","d":50051,"f":"lon19.mp3","z":8789261},{"i":1000000040,"t":"Bai thu hai","a":"","d":50051,"f":"lon20.mp3","z":8789261},{"i":1000000041,"t":"Bai thu hai","a":"","d":50051,"f":"lon21.mp3","z":8789261},{"i":1000000042,"t":"Bai thu hai","a":"","d":50051,"f":"lon22.mp3","z":8789261},{"i":1000000043,"t":"Bai thu hai","a":"","d":50051,"f":"lon23.mp3","z":8789261},{"i":1000000044,"t":"Bai thu hai","a":"","d":50051,"f":"lon24.mp3","z":8789261},{"i":1000000046,"t":"Bai thu hai","a":"","d":50051,"f":"lon5.mp3","z":1000},{"i":1000000047,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3","z":400653},{"i":1000000048,"t":"Bai thu hai","a":"","d":50051,"f":"lon1.mp3","z":8789261},{"i":1000000049,"t":"Bai thu hai","a":"","d":50051,"f":"lon2.mp3","z":8789261},{"i":1000000050,"t":"Bai thu hai","a":"","d":50051,"f":"lon3.mp3","z":8789261},{"i":1000000051,"t":"Bai thu hai","a":"","d":50051,"f":"lon4.mp3","z":8789261},{"i":1000000052,"t":"Bai thu hai","a":"","d":50051,"f":"moi-lon5.mp3","z":8789261},{"i":1000000053,"t":"Bai thu hai","a":"","d":50051,"f":"lon6.mp3","z":8789261},{"i":1000000054,"t":"Bai thu hai","a":"","d":50051,"f":"lon8.mp3","z":8789261},{"i":1000000056,"t":"Bai thu hai","a":"","d":50051,"f":"lon9.mp3","z":8789261},{"i":1000000057,"t":"Bai thu hai","a":"","d":50051,"f":"lon12.mp3","z":8789261},{"i":1000000058,"t":"Bai thu hai","a":"","d":50051,"f":"lon10.mp3","z":8789261},{"i":1000000059,"t":"Bai thu hai","a":"","d":50051,"f":"lon11.mp3","z":8789261},{"i":1000000060,"t":"Bai thu hai","a":"","d":50051,"f":"lon13.mp3","z":8789261},{"i":1000000061,"t":"Bai thu hai","a":"","d":50051,"f":"lon14.mp3","z":8789261},{"i":1000000062,"t":"Bai thu hai","a":"","d":50051,"f":"lon15.mp3","z":8789261},{"i":1000000063,"t":"Bai thu hai","a":"","d":50051,"f":"lon18.mp3","z":8789261},{"i":1000000064,"t":"Bai thu hai","a":"","d":50051,"f":"lon16.mp3","z":8789261},{"i":1000000065,"t":"Bai thu hai","a":"","d":50051,"f":"lon17.mp3","z":8789261},{"i":1000000066,"t":"Bai thu hai","a":"","d":50051,"f":"lon20.mp3","z":8789261},{"i":1000000067,"t":"Bai thu hai","a":"","d":50051,"f":"lon19.mp3","z":8789261},{"i":1000000068,"t":"Bai thu hai","a":"","d":50051,"f":"lon21.mp3","z":8789261},{"i":1000000069,"t":"Bai thu hai","a":"","d":50051,"f":"lon22.mp3","z":8789261},{"i":1000000070,"t":"Bai thu hai","a":"","d":50051,"f":"lon23.mp3","z":8789261},{"i":1000000071,"t":"Bai thu hai","a":"","d":50051,"f":"lon24.mp3","z":8789261},{"i":1000000073,"t":"Bai thu hai","a":"","d":50051,"f":"lon7.mp3","z":8789261},{"i":1000000016,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3","z":480499},{"i":1000000072,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3","z":480499}]
+sau chep [{"i":1000000017,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3","z":400653},{"i":1000000021,"t":"Bai thu hai","a":"","d":50051,"f":"lon1.mp3","z":8789261},{"i":1000000022,"t":"Bai thu hai","a":"","d":50051,"f":"lon2.mp3","z":8789261},{"i":1000000023,"t":"Bai thu hai","a":"","d":50051,"f":"lon3.mp3","z":8789261},{"i":1000000024,"t":"Bai thu hai","a":"","d":50051,"f":"lon4.mp3","z":8789261},{"i":1000000025,"t":"Bai thu hai","a":"","d":50051,"f":"lon5.mp3","z":8789261},{"i":1000000026,"t":"Bai thu hai","a":"","d":50051,"f":"lon6.mp3","z":8789261},{"i":1000000027,"t":"Bai thu hai","a":"","d":50051,"f":"lon7.mp3","z":8789261},{"i":1000000028,"t":"Bai thu hai","a":"","d":50051,"f":"lon8.mp3","z":8789261},{"i":1000000029,"t":"Bai thu hai","a":"","d":50051,"f":"lon9.mp3","z":8789261},{"i":1000000030,"t":"Bai thu hai","a":"","d":50051,"f":"lon10.mp3","z":8789261},{"i":1000000031,"t":"Bai thu hai","a":"","d":50051,"f":"lon11.mp3","z":8789261},{"i":1000000032,"t":"Bai thu hai","a":"","d":50051,"f":"lon12.mp3","z":8789261},{"i":1000000033,"t":"Bai thu hai","a":"","d":50051,"f":"lon13.mp3","z":8789261},{"i":1000000034,"t":"Bai thu hai","a":"","d":50051,"f":"lon14.mp3","z":8789261},{"i":1000000035,"t":"Bai thu hai","a":"","d":50051,"f":"lon15.mp3","z":8789261},{"i":1000000036,"t":"Bai thu hai","a":"","d":50051,"f":"lon16.mp3","z":8789261},{"i":1000000037,"t":"Bai thu hai","a":"","d":50051,"f":"lon17.mp3","z":8789261},{"i":1000000038,"t":"Bai thu hai","a":"","d":50051,"f":"lon18.mp3","z":8789261},{"i":1000000039,"t":"Bai thu hai","a":"","d":50051,"f":"lon19.mp3","z":8789261},{"i":1000000040,"t":"Bai thu hai","a":"","d":50051,"f":"lon20.mp3","z":8789261},{"i":1000000041,"t":"Bai thu hai","a":"","d":50051,"f":"lon21.mp3","z":8789261},{"i":1000000042,"t":"Bai thu hai","a":"","d":50051,"f":"lon22.mp3","z":8789261},{"i":1000000043,"t":"Bai thu hai","a":"","d":50051,"f":"lon23.mp3","z":8789261},{"i":1000000044,"t":"Bai thu hai","a":"","d":50051,"f":"lon24.mp3","z":8789261},{"i":1000000046,"t":"Bai thu hai","a":"","d":50051,"f":"lon5.mp3","z":1000},{"i":1000000047,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3","z":400653},{"i":1000000048,"t":"Bai thu hai","a":"","d":50051,"f":"lon2.mp3","z":8789261},{"i":1000000049,"t":"Bai thu hai","a":"","d":50051,"f":"lon3.mp3","z":8789261},{"i":1000000050,"t":"Bai thu hai","a":"","d":50051,"f":"lon1.mp3","z":8789261},{"i":1000000051,"t":"Bai thu hai","a":"","d":50051,"f":"lon4.mp3","z":8789261},{"i":1000000052,"t":"Bai thu hai","a":"","d":50051,"f":"moi-lon5.mp3","z":8789261},{"i":1000000053,"t":"Bai thu hai","a":"","d":50051,"f":"lon6.mp3","z":8789261},{"i":1000000055,"t":"Bai thu hai","a":"","d":50051,"f":"lon9.mp3","z":8789261},{"i":1000000056,"t":"Bai thu hai","a":"","d":50051,"f":"lon8.mp3","z":8789261},{"i":1000000057,"t":"Bai thu hai","a":"","d":50051,"f":"lon10.mp3","z":8789261},{"i":1000000058,"t":"Bai thu hai","a":"","d":50051,"f":"lon11.mp3","z":8789261},{"i":1000000059,"t":"Bai thu hai","a":"","d":50051,"f":"lon12.mp3","z":8789261},{"i":1000000060,"t":"Bai thu hai","a":"","d":50051,"f":"lon14.mp3","z":8789261},{"i":1000000061,"t":"Bai thu hai","a":"","d":50051,"f":"lon13.mp3","z":8789261},{"i":1000000062,"t":"Bai thu hai","a":"","d":50051,"f":"lon15.mp3","z":8789261},{"i":1000000063,"t":"Bai thu hai","a":"","d":50051,"f":"lon16.mp3","z":8789261},{"i":1000000064,"t":"Bai thu hai","a":"","d":50051,"f":"lon17.mp3","z":8789261},{"i":1000000065,"t":"Bai thu hai","a":"","d":50051,"f":"lon18.mp3","z":8789261},{"i":1000000066,"t":"Bai thu hai","a":"","d":50051,"f":"lon19.mp3","z":8789261},{"i":1000000067,"t":"Bai thu hai","a":"","d":50051,"f":"lon21.mp3","z":8789261},{"i":1000000068,"t":"Bai thu hai","a":"","d":50051,"f":"lon22.mp3","z":8789261},{"i":1000000069,"t":"Bai thu hai","a":"","d":50051,"f":"lon20.mp3","z":8789261},{"i":1000000071,"t":"Bai thu hai","a":"","d":50051,"f":"lon24.mp3","z":8789261},{"i":1000000072,"t":"Bai thu hai","a":"","d":50051,"f":"lon23.mp3","z":8789261},{"i":1000000073,"t":"Bai thu hai","a":"","d":50051,"f":"lon7.mp3","z":8789261},{"i":1000000016,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3","z":480499},{"i":1000000070,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3","z":480499}]
 usb: Chưa thấy điện thoại ở chế độ Truyền tệp. Trên điện thoại kéo thanh thông báo xuống, bấm dòng Sạc qua USB, chọn Truyền tệp, rồi bấm lại.
 --- tu cap nhat
 Đã tải xong bản mới.
