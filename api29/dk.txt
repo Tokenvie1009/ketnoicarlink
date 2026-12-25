@@ -1,0 +1,23 @@
+trang thai {"S":"1131","tts":1,"VER":"4.0","car":2,"bd":0} 393x751
+ban do cu: vietnam.kmap -> sau khi don: 
+--- am luong
+5,15
+dat 3: 3 khoa False - STREAM_MUSIC:
+   Muted: false
+   Min: 0
+   Max: 15
+   streamVolume:3
+   Current: 2 (speaker): 3, 40000000 (default): 5
+   Devices: speaker
+cong 1: 4
+--- nhac
+[true,4512,50051]
+--- canh bao
+Traceback (most recent call last):
+  File "/home/runner/work/ketnoicarlink/ketnoicarlink/kiemtra/dk4.py", line 24, in <module>
+    R=js("JSON.stringify(TY.nut[3].concat(TY.nut[8]).filter(function(g){return g.length>3}).sort(function(a,b){return b.length-a.length})[0])");R=json.loads(R);js("window.LOGA=[];var s0=say;say=function(t,f){LOGA.push(t);s0(t,f)}")
+                                                                                                                                                  ~~~~~~~~~~^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 345, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+                    f'not {s.__class__.__name__}')
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
