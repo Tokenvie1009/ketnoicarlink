@@ -11,18 +11,18 @@ dat 3: 3 khoa False - STREAM_MUSIC:
    Devices: speaker
 cong 1: 4
 --- nhac
-[true,4618,50051]
+[true,4460,50051]
 --- canh bao
 ["Còn 500 mét tới Lê Lợi - Lê Hoàn, nút hay bị phạt lỗi vượt đèn đỏ.","Còn 300 mét tới Ngã tư Bưu điện, nút hay bị phạt lỗi không thắt dây an toàn và vượt đèn đỏ.","Còn 500 mét tới Hạc Thành - Lê Lợi, nút hay bị phạt lỗi vượt đèn đỏ."] dang doc False km/h 52 Không ở tuyến hay bị phạt
 --- gui sang xe
 Đang gửi. Địa chỉ điện thoại: 10.0.2.16 hoặc 10.0.2.15
-tu tim [{"ip":"10.0.2.16","n":"Android SDK built for x86"},{"n":"Android SDK built for x86","map":0,"date":0,"ip":"10.0.2.16"}] nhac 2 
+tu tim [{"ip":"10.0.2.15","n":"Android SDK built for x86"},{"n":"Android SDK built for x86","map":0,"date":0,"ip":"10.0.2.15"}] nhac 2 
 total 0
-phat qua wifi [true,4408,50051]
-tua 42631
+phat qua wifi [true,4613,50051]
+tua 42817
 chep: Đã chép 2 / 2 bài vào xe.  total 872
--rw-rw---- 1 root sdcard_rw 480499 2026-12-25 02:01 thu.mp3
--rw-rw---- 1 root sdcard_rw 400653 2026-12-25 02:01 thu2.mp3
+-rw-rw---- 1 root sdcard_rw 480499 2026-12-25 02:10 thu.mp3
+-rw-rw---- 1 root sdcard_rw 400653 2026-12-25 02:10 thu2.mp3
 sau chep [{"i":12,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":15,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":13,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"},{"i":16,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"}]
 usb: Chưa thấy điện thoại ở chế độ Truyền tệp. Trên điện thoại kéo thanh thông báo xuống, bấm dòng Sạc qua USB, chọn Truyền tệp, rồi bấm lại.
 --- tu cap nhat
