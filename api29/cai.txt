@@ -2,11 +2,18 @@ Performing Streamed Install
 Success
 Starting: Intent { cmp=com.ttm.carlinkhelper/.MainActivity }
 Status: ok
-LaunchState: WARM
+LaunchState: COLD
 Activity: com.ttm.carlinkhelper/.MainActivity
-TotalTime: 7871
-WaitTime: 6258
+TotalTime: 5540
+WaitTime: 5549
 Complete
+3502
 Performing Streamed Install
-adb: failed to install kiemtra/thu.apk: cmd: Can't find service: package
-
+Success
+Starting: Intent { cmp=com.ttm.carlinkhelper/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.ttm.carlinkhelper/.MainActivity
+TotalTime: 2597
+WaitTime: 2599
+Complete
