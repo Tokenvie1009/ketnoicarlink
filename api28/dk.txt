@@ -2,31 +2,31 @@ WebView KetNoiCarLink/3.0 (ung dung ca nhan, com.ttm.carlinkhelper)
 trang thai {"S":"1110","tts":1,"perm":true,"mic":true,"recog":true,"VER":"3.13","car":0,"vs":""}
 loi: 
 quet lai 2 
-Row: 0 _id=20, title=Bai thu hai, duration=50051, is_music=1, _data=/storage/emulated/0/Music/thu2.mp3
-Row: 1 _id=21, title=Bai thu mot, duration=60029, is_music=1, _data=/storage/emulated/0/Download/thu.mp3
+Row: 0 _id=15, title=Bai thu hai, duration=50051, is_music=1, _data=/storage/emulated/0/Music/thu2.mp3
+Row: 1 _id=20, title=Bai thu mot, duration=60029, is_music=1, _data=/storage/emulated/0/Download/thu.mp3
 android.permission.READ_EXTERNAL_STORAGE: granted=true
         android.permission.WRITE_EXTERNAL_STORAGE: granted=true
         android.permission.RECORD_AUDIO: granted=true
 --- bien
-[56,"Phố Thợ Nhuộm",3,"?","xem biển thật"]
-nhap 60: True ["60","biển anh nhập"]
+[56,null,0,"?","chưa rõ"]
+nhap 60: False ["?","chưa rõ"]
 --- car link
 [["com.syu.carlink","Car Link 2.0"],true]
-tren cung: mResumedActivity: ActivityRecord{1fcc5ef u0 com.syu.carlink/com.ttm.carlinkhelper.MainActivity t8} an: True nghe: 0 micOff: True 
+tren cung: mResumedActivity: ActivityRecord{9943896 u0 com.syu.carlink/com.ttm.carlinkhelper.MainActivity t8} an: True nghe: 0 micOff: True 
 quay lai an: False
 --- vietmap chay kem
-tren cung: mResumedActivity: ActivityRecord{6535de2 u0 com.android.settings/.Settings t9} an: True VMON 1 
-gps khi bi che: 25005 ms, toc do 56 tre 864
+tren cung: mResumedActivity: ActivityRecord{30dc4ee u0 com.android.settings/.Settings t9} an: True VMON 1 
+gps khi bi che: 25004 ms, toc do 56 tre 794
 nhuong toc do, dang doc: False
 nut phat, dang doc: True
 quay lai an: False
 --- nhac
-[true,4649,50051,"Bai thu hai"]
+[true,4791,50051,"Bai thu hai"]
 dung False
-het bai tu chuyen [true,1,53790]
+het bai tu chuyen [true,1,53487]
 --- android auto
-goc:may=Nhạc trong máy/1,may:20=Bai thu hai/2,21=Bai thu mot/2,
-state=PlaybackState {state=3, position=0, buffered position=0, speed=1.0, updated=210754, actions=3895, custom actions=[], active item id=-1, error=null}
+goc:may=Nhạc trong máy/1,may:15=Bai thu hai/2,20=Bai thu mot/2,
+state=PlaybackState {state=3, position=0, buffered position=0, speed=1.0, updated=200739, actions=3895, custom actions=[], active item id=-1, error=null}
       metadata:size=4, description=Bai thu hai, null, null
 nut tiep: [true,1,"Bai thu mot"]
 nut dung: False
@@ -37,16 +37,16 @@ app minh con phat: False
 --- gui sang xe
 Đang gửi. Địa chỉ điện thoại: 192.168.232.2 hoặc 192.168.200.2
 ban do nho {"date":1798060887,"n":9}
-tu tim [{"ip":"192.168.232.2","n":"AOSP on IA Emulator"},{"n":"AOSP on IA Emulator","map":1017405,"date":1798060887,"ip":"192.168.232.2"}] nhac 2 ban do Đã lấy xong bản đồ cả nước từ điện thoại. {"date":1798060887,"n":9} 
+tu tim [{"ip":"192.168.200.2","n":"AOSP on IA Emulator"},{"n":"AOSP on IA Emulator","map":1017405,"date":1798060887,"ip":"192.168.200.2"}] nhac 2 ban do Đã lấy xong bản đồ cả nước từ điện thoại. {"date":1798060887,"n":9} 
 total 996
--rw-rw---- 1 u0_a87 sdcard_rw 1017405 2026-12-25 00:21 vietnam.kmap
-phat qua wifi [true,4341,50051]
-tua 42594
+-rw-rw---- 1 u0_a87 sdcard_rw 1017405 2026-12-25 00:38 vietnam.kmap
+phat qua wifi [true,4603,50051]
+tua 42740
 chep: Đã chép 2 / 2 bài vào xe.  total 864
--rw-rw---- 1 root sdcard_rw 480499 2026-12-25 00:21 thu.mp3
--rw-rw---- 1 root sdcard_rw 400653 2026-12-25 00:21 thu2.mp3
-sau chep [{"i":20,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":32,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":21,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"},{"i":33,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"}]
-usb: Đã thấy AOSP on IA Emulator.
+-rw-rw---- 1 root sdcard_rw 480499 2026-12-25 00:39 thu.mp3
+-rw-rw---- 1 root sdcard_rw 400653 2026-12-25 00:39 thu2.mp3
+sau chep [{"i":15,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":28,"t":"Bai thu hai","a":"","d":50051,"f":"thu2.mp3"},{"i":20,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"},{"i":29,"t":"Bai thu mot","a":"Thu","d":60029,"f":"thu.mp3"}]
+usb: Chưa thấy điện thoại ở chế độ Truyền tệp. Trên điện thoại kéo thanh thông báo xuống, bấm dòng Sạc qua USB, chọn Truyền tệp, rồi bấm lại.
 --- xoa
 truoc /sdcard/Download/thu.mp3
 hop thoai []
@@ -58,14 +58,14 @@ thu2.mp3
 
 /sdcard/Music/TuDienThoai:
 thu.mp3
-thu2.mp3 Đã xóa Bai thu mot. Còn 3 bài. ["20thu2.mp3","32thu2.mp3","33thu.mp3"] 
+thu2.mp3 Đã xóa Bai thu mot. Còn 3 bài. ["15thu2.mp3","28thu2.mp3","29thu.mp3"] 
 quet lai 3
 --- canh bao
 dang doc True
 --- ban do ca nuoc
-Đang tải 7 / 159 MB. Anh cứ dùng máy bình thường.
-Đang tải 7 / 159 MB. Anh cứ dùng máy bình thường. {"date":1798060887,"n":9} Đã có bản đồ cả nước, dữ liệu ngày 23/12/2026. Không cần mạng.
-[4,41.29999999998836,"Ngõ Hội Vũ"]
+Đang tải 9 / 159 MB. Anh cứ dùng máy bình thường.
+Đang tải 9 / 159 MB. Anh cứ dùng máy bình thường. {"date":1798060887,"n":9} Đã có bản đồ cả nước, dữ liệu ngày 23/12/2026. Không cần mạng.
+[4,40.5,""]
 --- mat mang
 [4,1]
 --- tu cap nhat
