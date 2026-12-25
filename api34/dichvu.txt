@@ -1,10 +1,10 @@
-  * ServiceRecord{f50543e u0 com.ttm.carlinkhelper/.S}
+  * ServiceRecord{d472bad u0 com.ttm.carlinkhelper/.S}
     intent={cmp=com.ttm.carlinkhelper/.S}
     packageName=com.ttm.carlinkhelper
     processName=com.ttm.carlinkhelper
-    baseDir=/data/app/~~2n558SAXVNdOOdlOPqu8Nw==/com.ttm.carlinkhelper-v2dvoEcAdSMwN5ZhAJWorA==/base.apk
+    baseDir=/data/app/~~Dx6DQ_V3C988GVegbF1tnA==/com.ttm.carlinkhelper-C46SBmbeEku53AYZ_WzmGA==/base.apk
     dataDir=/data/user/0/com.ttm.carlinkhelper
-    app=ProcessRecord{1b4f196 4202:com.ttm.carlinkhelper/u0a194}
+    app=ProcessRecord{5a05287 4179:com.ttm.carlinkhelper/u0a194}
     mAllowWhileInUsePermissionInFgsReason=PROC_STATE_TOP
     allowUiJobScheduling=true
     recentCallingPackage=com.ttm.carlinkhelper
@@ -13,14 +13,14 @@
     startForegroundCount=1
     infoAllowStartForeground=[callingPackage: com.ttm.carlinkhelper; callingUid: 10194; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { cmp=com.ttm.carlinkhelper/.S }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null: isBindService:false]
     isForeground=true foregroundId=1 types=0000008A foregroundNoti=Notification(channel=gps shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x60 color=0x00000000 vis=PRIVATE)
-    createTime=-3m47s613ms startingBgTimeout=--
-    lastActivity=-5s7ms restartTime=-3m47s611ms createdFromFg=true
+    createTime=-3m45s953ms startingBgTimeout=--
+    lastActivity=-5s12ms restartTime=-3m45s953ms createdFromFg=true
     startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=5
  startCommandResult=2
 
   Connection bindings to services:
-  * ConnectionRecord{d7f8bea u0 CR IMP com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0:0:@d53a7d5 flags=0x80000041}
-    binding=AppBindRecord{b0e2abf com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0:0:com.ttm.carlinkhelper}
-    conn=android.os.BinderProxy@d53a7d5 flags=0x80000041
-  * ConnectionRecord{ed706fd u0 CR WPRI com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0:0:@d8ca754 flags=0x80000021}
-    binding=AppBindRecord{b0e2abf com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0:0:com.ttm.carlinkhelper}
+  * ConnectionRecord{612cde9 u0 CR WPRI com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0:0:@48c670 flags=0x80000021}
+    binding=AppBindRecord{8a57a1d com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0:0:com.ttm.carlinkhelper}
+    conn=android.os.BinderProxy@48c670 flags=0x80000021
+  * ConnectionRecord{127b2ca u0 CR IMP com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0:0:@23a9e35 flags=0x80000041}
+    binding=AppBindRecord{8a57a1d com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0:0:com.ttm.carlinkhelper}
