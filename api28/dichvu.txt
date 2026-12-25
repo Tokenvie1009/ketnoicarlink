@@ -1,0 +1,14 @@
+  * ServiceRecord{9973c84 u0 com.ttm.carlinkhelper/.S}
+    intent={cmp=com.ttm.carlinkhelper/.S}
+    packageName=com.ttm.carlinkhelper
+    processName=com.ttm.carlinkhelper
+    baseDir=/data/app/com.ttm.carlinkhelper-jZ0WsJat2aBn54onGx0nRw==/base.apk
+    dataDir=/data/user/0/com.ttm.carlinkhelper
+    app=ProcessRecord{3c4fb39 4256:com.ttm.carlinkhelper/u0a87}
+    isForeground=true foregroundId=1 foregroundNoti=Notification(channel=gps pri=0 contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0x00000000 vis=PRIVATE)
+    createTime=-2m35s634ms startingBgTimeout=--
+    lastActivity=-3s17ms restartTime=-2m35s634ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=6
+
+  Connection bindings to services:
+  * ConnectionRecord{4fbeddb u0 CR WPRI com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0:@47786ea}
