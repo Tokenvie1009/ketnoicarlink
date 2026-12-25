@@ -1,85 +1,64 @@
-12-25 03:35:07.655  2368  3045 E WorkSourceUtil: Could not find package: com.ttm.carlinkhelper
-12-25 03:35:08.130  1895  1906 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
-12-25 03:35:08.130  1895  1910 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
-12-25 03:35:08.130  1895  1910 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
-12-25 03:35:08.130  1895  1910 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
-12-25 03:35:08.130  1895  1910 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
-12-25 03:35:08.130  1895  1910 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
-12-25 03:35:08.506  1895  1923 I ActivityManager: Force stopping com.ttm.carlinkhelper appid=10085 user=0: pkg removed
-12-25 03:35:08.549  1895  1895 I ConditionProviders: Disallowing condition provider com.ttm.carlinkhelper
-12-25 03:35:08.570  1895  1995 D WifiConfigManager: Remove all networks for app ApplicationInfo{e569684 com.ttm.carlinkhelper}
-12-25 03:35:08.830  2024  2024 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.ttm.carlinkhelper]
-12-25 03:35:09.525  2024  3863 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
-12-25 03:35:09.534  2024  3854 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
-12-25 03:35:09.551  2137  2137 D ImsResolver: maybeAddedImsService, packageName: com.ttm.carlinkhelper
-12-25 03:35:09.799  2368  3013 E UninstallPackageIntentO: Package still installed com.ttm.carlinkhelper
-12-25 03:35:10.194  1895  1906 I ActivityManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
-12-25 03:35:10.513  1895  1912 I ActivityManager: Start proc 4010:com.ttm.carlinkhelper/u0a87 for activity com.ttm.carlinkhelper/.MainActivity
-12-25 03:35:11.222  4010  4010 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
-12-25 03:35:11.229  4010  4052 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new": /data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new (No such file or directory)
-12-25 03:35:11.229  4010  4052 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed": /data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed (No such file or directory)
-12-25 03:35:11.264  4010  4010 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
-12-25 03:35:11.303  1895  1912 I ActivityManager: Start proc 4062:com.android.chrome:sandboxed_process0/u0i1 for webview_service com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0
-12-25 03:35:12.032  2368  3959 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
-12-25 03:35:12.201  4062  4110 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
-12-25 03:35:12.224  2368  3959 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://V_Bp1yR_lNS3LHsBEekhurUXyVanCXUM_dgBGqDIZOQlJvhS7F8GfG6Ax-e1udoBQGp23QqsKrOGFSGaitr0Vw==@com.ttm.carlinkhelper/ was not found. Marking affiliation data as stale...
-12-25 03:35:12.703  1741  1971 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.ttm.carlinkhelper#0
-12-25 03:35:12.703  1741  1971 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.ttm.carlinkhelper#0
-12-25 03:35:12.751  1895  1918 I ActivityManager: Displayed com.ttm.carlinkhelper/.MainActivity: +2s237ms
-12-25 03:35:12.876  4010  4049 W cr_CrashFileManager: /data/user/0/com.ttm.carlinkhelper/cache/WebView/Crash Reports does not exist or is not a directory
-12-25 03:35:16.562  1895  1912 I ActivityManager: Start proc 4298:com.android.chrome/u0a66 for service com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService
-12-25 03:35:19.746  2024  2917 I aopq    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
-12-25 03:35:22.715  2368  3018 I Icing   : doRemovePackageData com.ttm.carlinkhelper
-12-25 03:35:27.773  1895  1910 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
-12-25 03:35:27.773  1895  1910 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
-12-25 03:35:27.774  1895  1910 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
-12-25 03:35:27.774  1895  1910 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
-12-25 03:35:28.752  1895  2030 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
-12-25 03:35:28.753  1895  1910 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
-12-25 03:35:28.753  1895  1910 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
-12-25 03:35:28.753  1895  1910 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
-12-25 03:35:28.753  1895  1910 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
-12-25 03:35:28.753  1895  1910 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
-12-25 03:35:39.785  1895  5363 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.ttm.carlinkhelper-o0Xpk-5XL9RkqHrdUDZfeQ==/base.apk pkg=com.ttm.carlinkhelper isa=x86 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/com.ttm.carlinkhelper-o0Xpk-5XL9RkqHrdUDZfeQ==/oat classLoaderContext=PCL[]
-12-25 03:35:39.786  1746  1967 V installed: DexInv: --- BEGIN '/data/app/com.ttm.carlinkhelper-o0Xpk-5XL9RkqHrdUDZfeQ==/base.apk' ---
-12-25 03:35:39.808  5397  5397 W dex2oat : /system/bin/dex2oat --zip-fd=8 --zip-location=base.apk --input-vdex-fd=-1 --output-vdex-fd=10 --oat-fd=9 --oat-location=/data/app/com.ttm.carlinkhelper-o0Xpk-5XL9RkqHrdUDZfeQ==/oat/x86/base.odex --instruction-set=x86 --instruction-set-variant=x86 --instruction-set-features=default --runtime-arg -Xms64m --runtime-arg -Xmx512m --compiler-filter=verify --swap-fd=11 --debuggable --classpath-dir=/data/app/com.ttm.carlinkhelper-o0Xpk-5XL9RkqHrdUDZfeQ== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --runtime-arg -Xtarget-sdk-version:34 --runtime-arg -Xhidden-api-checks --compilation-reason=boot
-12-25 03:35:39.808  5397  5397 I dex2oat : /system/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --compiler-filter=verify --debuggable --classpath-dir=/data/app/com.ttm.carlinkhelper-o0Xpk-5XL9RkqHrdUDZfeQ== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
-12-25 03:35:40.095  1746  1967 V installed: DexInv: --- END '/data/app/com.ttm.carlinkhelper-o0Xpk-5XL9RkqHrdUDZfeQ==/base.apk' (success) ---
-12-25 03:35:40.363  1895  5363 I BackgroundDexOptService: Pinning optimized code {com.syu.carlink, com.ttm.carlinkhelper}
-12-25 03:35:50.251  1895  2526 I MediaFocusControl: requestAudioFocus() from uid/pid 10087/4010 clientId=android.media.AudioManager@ac31991com.ttm.carlinkhelper.B@e0240f6 callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
-12-25 03:35:50.321  1895  1895 D MediaSessionService: Media button session is changed to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
-12-25 03:37:15.928  1895  4392 I MediaFocusControl: requestAudioFocus() from uid/pid 10087/4010 clientId=android.media.AudioManager@ac31991com.ttm.carlinkhelper.B@e0240f6 callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
-12-25 03:38:54.100  6614  6614 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-25 03:38:54.209  6614  6614 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-25 03:38:54.236  6614  6614 D AndroidRuntime: Shutting down VM
-12-25 03:38:54.365  2723  4690 W ziparchive: Unable to open '/data/app/com.ttm.carlinkhelper-ZVqHHMjljO_KpyQP--dvfQ==/base.apk': No such file or directory
-12-25 03:38:54.365  2723  4690 E s.nexuslaunche: Failed to open APK '/data/app/com.ttm.carlinkhelper-ZVqHHMjljO_KpyQP--dvfQ==/base.apk' I/O error
-12-25 03:38:54.365  2723  4690 E ResourcesManager: failed to add asset path /data/app/com.ttm.carlinkhelper-ZVqHHMjljO_KpyQP--dvfQ==/base.apk
-12-25 03:38:54.365  2723  4690 W PackageManager: Failure retrieving resources for com.ttm.carlinkhelper
-12-25 03:38:55.673  1741  1763 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{e95e0ff token=Token{d6a801e ActivityRecord{4c5bc59 u0 com.ttm.carlinkhelper/.MainActivity t7}}}#0
-12-25 03:38:55.727  1895  1987 I MediaFocusControl: abandonAudioFocus() from uid/pid 10087/4010 clientId=android.media.AudioManager@ac31991com.ttm.carlinkhelper.B@e0240f6
-12-25 03:38:55.826  1895  1987 W ActivityManager: Scheduling restart of crashed service com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0 in 1000ms
-12-25 03:38:56.307  1895  3117 I ActivityManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
-12-25 03:38:56.459  1895  1912 I ActivityManager: Start proc 6643:com.android.chrome:sandboxed_process1/u0i2 for webview_service com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService1
-12-25 03:38:56.767  6643  6663 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
-12-25 03:38:57.417  1741  1766 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.ttm.carlinkhelper#0
-12-25 03:38:57.417  1741  1766 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.ttm.carlinkhelper#0
-12-25 03:38:57.611  2024  3451 E SQLiteDatabase: Error inserting period=2000 target_class=com.google.android.gms.phenotype.service.sync.PhenotypeConfigurator required_network_type=0 runtime=1798169732161 required_idleness_state=0 extras={"fetchReason":{"6":0},"fetchPackage":{"org.chromium.net.cronet":4}} source=16 service_kind=0 target_package=com.google.android.gms persistence_level=1 source_version=202414000 last_runtime=0 user_id=0 job_id=-1 requires_charging=0 tag=PhenotypeSyncImmediately flex_time=1000 task_type=0 retry_strategy={"maximum_backoff_seconds":{"3600":0},"initial_backoff_seconds":{"30":0},"retry_policy":{"0":0}}
-12-25 03:38:58.153  4010  4108 I chatty  : uid=10087(com.ttm.carlinkhelper) RenderThread identical 1 line
-12-25 03:38:58.478  4010  4108 I chatty  : uid=10087(com.ttm.carlinkhelper) RenderThread identical 5 lines
-12-25 03:38:58.700  4010  4108 I chatty  : uid=10087(com.ttm.carlinkhelper) RenderThread identical 2 lines
-12-25 03:38:58.889  4010  4108 I chatty  : uid=10087(com.ttm.carlinkhelper) RenderThread identical 2 lines
-12-25 03:38:59.813  6707  6707 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-25 03:38:59.954  6707  6707 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-25 03:38:59.969  6707  6707 D AndroidRuntime: Shutting down VM
-12-25 03:39:00.075  2723  2749 W ziparchive: Unable to open '/data/app/com.ttm.carlinkhelper-ZVqHHMjljO_KpyQP--dvfQ==/base.apk': No such file or directory
-12-25 03:39:00.075  2723  2749 E s.nexuslaunche: Failed to open APK '/data/app/com.ttm.carlinkhelper-ZVqHHMjljO_KpyQP--dvfQ==/base.apk' I/O error
-12-25 03:39:00.075  2723  2749 E ResourcesManager: failed to add asset path /data/app/com.ttm.carlinkhelper-ZVqHHMjljO_KpyQP--dvfQ==/base.apk
-12-25 03:39:00.075  2723  2749 W PackageManager: Failure retrieving resources for com.ttm.carlinkhelper
-12-25 03:39:00.411  1741  1971 W SurfaceFlinger: Attempting to set client state on removed layer: com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#0
-12-25 03:39:00.412  1741  1971 W SurfaceFlinger: Attempting to destroy on removed layer: com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#0
-12-25 03:39:00.412  1741  1971 W SurfaceFlinger: Attempting to set client state on removed layer: com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#0
-12-25 03:39:00.412  1741  1971 W SurfaceFlinger: Attempting to destroy on removed layer: com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#0
-12-25 03:39:02.097  6721  6721 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-25 03:39:02.153  6721  6721 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-25 03:39:02.927  6721  6721 D AndroidRuntime: Shutting down VM
+12-25 04:02:08.886  1897  1927 I ActivityManager: Force stopping com.ttm.carlinkhelper appid=10085 user=0: pkg removed
+12-25 04:02:08.910  2038  2038 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.ttm.carlinkhelper]
+12-25 04:02:08.935  1897  1897 I ConditionProviders: Disallowing condition provider com.ttm.carlinkhelper
+12-25 04:02:08.977  1897  1997 D WifiConfigManager: Remove all networks for app ApplicationInfo{c37ccb0 com.ttm.carlinkhelper}
+12-25 04:02:10.114  2038  4057 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-25 04:02:10.116  2038  3348 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-25 04:02:10.193  2133  2133 D ImsResolver: maybeAddedImsService, packageName: com.ttm.carlinkhelper
+12-25 04:02:10.701  1897  2231 I ActivityManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
+12-25 04:02:10.834  1897  1916 I ActivityManager: Start proc 4143:com.ttm.carlinkhelper/u0a87 for activity com.ttm.carlinkhelper/.MainActivity
+12-25 04:02:11.538  4143  4177 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new": /data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new (No such file or directory)
+12-25 04:02:11.539  4143  4177 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed": /data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed (No such file or directory)
+12-25 04:02:11.544  4143  4143 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-25 04:02:11.687  4143  4143 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-25 04:02:11.709  1897  1916 I ActivityManager: Start proc 4186:com.android.chrome:sandboxed_process0/u0i1 for webview_service com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0
+12-25 04:02:12.104  4186  4204 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-25 04:02:12.392  2355  4116 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-25 04:02:12.824  1897  1922 I ActivityManager: Displayed com.ttm.carlinkhelper/.MainActivity: +2s11ms
+12-25 04:02:12.836  2355  4116 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://V_Bp1yR_lNS3LHsBEekhurUXyVanCXUM_dgBGqDIZOQlJvhS7F8GfG6Ax-e1udoBQGp23QqsKrOGFSGaitr0Vw==@com.ttm.carlinkhelper/ was not found. Marking affiliation data as stale...
+12-25 04:02:12.867  1744  2303 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.ttm.carlinkhelper#0
+12-25 04:02:12.867  1744  2303 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.ttm.carlinkhelper#0
+12-25 04:02:13.121  3990  4030 W droid.apps.map: Verification of void org.chromium.net.impl.CronetLibraryLoader.ensureInitializedFromNative() took 216.875ms
+12-25 04:02:14.570  4143  4169 W cr_CrashFileManager: /data/user/0/com.ttm.carlinkhelper/cache/WebView/Crash Reports does not exist or is not a directory
+12-25 04:02:16.450  1897  1916 I ActivityManager: Start proc 4506:com.android.chrome/u0a66 for service com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService
+12-25 04:02:23.931  2038  3134 I aopq    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-25 04:02:25.397  1897  2892 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-25 04:02:25.398  1897  1914 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-25 04:02:25.398  1897  1914 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-25 04:02:25.398  1897  1914 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-25 04:02:27.666  2355  2517 I Icing   : doRemovePackageData com.ttm.carlinkhelper
+12-25 04:02:27.881  1897  3020 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-25 04:02:27.883  1897  1914 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-25 04:02:27.883  1897  1914 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-25 04:02:27.883  1897  1914 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-25 04:02:27.883  1897  1914 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-25 04:02:27.883  1897  1914 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.ttm.carlinkhelper flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-25 04:02:37.490  1897  5448 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.ttm.carlinkhelper-N69z0XDybCSEhqeU_x-tRQ==/base.apk pkg=com.ttm.carlinkhelper isa=x86 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/com.ttm.carlinkhelper-N69z0XDybCSEhqeU_x-tRQ==/oat classLoaderContext=PCL[]
+12-25 04:02:37.490  1749  1968 V installed: DexInv: --- BEGIN '/data/app/com.ttm.carlinkhelper-N69z0XDybCSEhqeU_x-tRQ==/base.apk' ---
+12-25 04:02:37.517  5454  5454 W dex2oat : /system/bin/dex2oat --zip-fd=8 --zip-location=base.apk --input-vdex-fd=-1 --output-vdex-fd=10 --oat-fd=9 --oat-location=/data/app/com.ttm.carlinkhelper-N69z0XDybCSEhqeU_x-tRQ==/oat/x86/base.odex --instruction-set=x86 --instruction-set-variant=x86 --instruction-set-features=default --runtime-arg -Xms64m --runtime-arg -Xmx512m --compiler-filter=verify --swap-fd=11 --debuggable --classpath-dir=/data/app/com.ttm.carlinkhelper-N69z0XDybCSEhqeU_x-tRQ== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --runtime-arg -Xtarget-sdk-version:34 --runtime-arg -Xhidden-api-checks --compilation-reason=boot
+12-25 04:02:37.517  5454  5454 I dex2oat : /system/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --compiler-filter=verify --debuggable --classpath-dir=/data/app/com.ttm.carlinkhelper-N69z0XDybCSEhqeU_x-tRQ== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-25 04:02:37.614  1749  1968 V installed: DexInv: --- END '/data/app/com.ttm.carlinkhelper-N69z0XDybCSEhqeU_x-tRQ==/base.apk' (success) ---
+12-25 04:02:37.801  1897  5448 I BackgroundDexOptService: Pinning optimized code {com.syu.carlink, com.ttm.carlinkhelper}
+12-25 04:02:48.733  1897  4784 I MediaFocusControl: requestAudioFocus() from uid/pid 10087/4143 clientId=android.media.AudioManager@6d2907bcom.ttm.carlinkhelper.B@9cf2e98 callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
+12-25 04:02:48.823  1897  1897 D MediaSessionService: Media button session is changed to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
+12-25 04:04:14.409  1897  2635 I MediaFocusControl: requestAudioFocus() from uid/pid 10087/4143 clientId=android.media.AudioManager@6d2907bcom.ttm.carlinkhelper.B@9cf2e98 callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
+12-25 04:05:22.641  1897  1897 I NotificationService: Cannot find enqueued record for key: 0|com.android.providers.downloads|0|1:com.ttm.carlinkhelper|10005
+12-25 04:05:22.658  1897  1897 I NotificationService: Cannot find enqueued record for key: 0|com.android.providers.downloads|0|1:com.ttm.carlinkhelper|10005
+12-25 04:05:47.886  2650  5406 W ziparchive: Unable to open '/data/app/com.ttm.carlinkhelper-ztct6hPrVgQIGK8U7-WKvQ==/base.apk': No such file or directory
+12-25 04:05:47.886  2650  5406 E s.nexuslaunche: Failed to open APK '/data/app/com.ttm.carlinkhelper-ztct6hPrVgQIGK8U7-WKvQ==/base.apk' I/O error
+12-25 04:05:47.887  2650  5406 E ResourcesManager: failed to add asset path /data/app/com.ttm.carlinkhelper-ztct6hPrVgQIGK8U7-WKvQ==/base.apk
+12-25 04:05:47.887  2650  5406 W PackageManager: Failure retrieving resources for com.ttm.carlinkhelper
+12-25 04:05:52.673  6750  6750 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 04:05:52.719  6750  6750 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 04:05:52.726  6750  6750 D AndroidRuntime: Shutting down VM
+12-25 04:05:54.779  1897  4068 I ActivityManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
+12-25 04:05:57.893  6781  6781 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 04:05:57.940  6781  6781 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 04:05:57.959  6781  6781 D AndroidRuntime: Shutting down VM
+12-25 04:05:58.458  1744  1970 W SurfaceFlinger: Attempting to set client state on removed layer: com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#0
+12-25 04:05:58.458  1744  1970 W SurfaceFlinger: Attempting to destroy on removed layer: com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#0
+12-25 04:05:58.459  1744  1970 W SurfaceFlinger: Attempting to set client state on removed layer: com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#0
+12-25 04:05:58.459  1744  1970 W SurfaceFlinger: Attempting to destroy on removed layer: com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#0
+12-25 04:06:00.310  6800  6800 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 04:06:00.355  6800  6800 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 04:06:01.034  6800  6800 D AndroidRuntime: Shutting down VM

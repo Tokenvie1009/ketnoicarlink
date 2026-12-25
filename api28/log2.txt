@@ -1,22 +1,23 @@
-12-25 03:40:24.940  1861  1861 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
-12-25 03:40:26.641  1904  1950 W PackageParser: Unknown element under <manifest>: queries at /data/app/com.ttm.carlinkhelper-o0Xpk-5XL9RkqHrdUDZfeQ==/base.apk Binary XML file line #1
-12-25 03:40:27.653  2050  2050 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 03:41:32.827  4264  4264 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-25 03:41:32.876  4264  4264 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-25 03:41:32.888  4264  4264 D AndroidRuntime: Shutting down VM
-12-25 03:41:38.126  1904  2016 I ActivityManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
-12-25 03:41:38.218  1904  1922 I ActivityManager: Start proc 4315:com.ttm.carlinkhelper/u0a87 for activity com.ttm.carlinkhelper/.MainActivity
-12-25 03:41:38.688  4315  4337 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new": /data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new (No such file or directory)
-12-25 03:41:38.736  1904  1922 I ActivityManager: Start proc 4341:com.android.chrome:sandboxed_process0/u0i0 for webview_service com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0
-12-25 03:41:39.745  1904  1928 I ActivityManager: Displayed com.ttm.carlinkhelper/.MainActivity: +1s520ms
-12-25 03:41:39.794  1860  1976 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.ttm.carlinkhelper#0
-12-25 03:41:39.794  1860  1976 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.ttm.carlinkhelper#0
-12-25 03:41:39.836  4315  4335 W cr_CrashFileManager: /data/user/0/com.ttm.carlinkhelper/cache/WebView/Crash Reports does not exist or is not a directory
-12-25 03:41:40.066  4315  4381 I chatty  : uid=10087(com.ttm.carlinkhelper) RenderThread identical 1 line
-12-25 03:41:40.289  4315  4381 I chatty  : uid=10087(com.ttm.carlinkhelper) RenderThread identical 1 line
-12-25 03:42:07.536  4538  4538 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-25 03:42:07.616  4538  4538 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-25 03:42:07.625  4538  4538 D AndroidRuntime: Shutting down VM
-12-25 03:42:11.962  4570  4570 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-25 03:42:12.028  4570  4570 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-25 03:42:12.034  4570  4570 D AndroidRuntime: Shutting down VM
+12-25 04:07:17.830  1689  1689 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-25 04:07:22.826  1898  1898 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-25 04:07:23.467  1939  1985 W PackageParser: Unknown element under <manifest>: queries at /data/app/com.ttm.carlinkhelper-N69z0XDybCSEhqeU_x-tRQ==/base.apk Binary XML file line #1
+12-25 04:07:24.482  2070  2070 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 04:08:29.922  4275  4275 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 04:08:29.969  4275  4275 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 04:08:29.991  4275  4275 D AndroidRuntime: Shutting down VM
+12-25 04:08:35.214  1939  2573 I ActivityManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
+12-25 04:08:35.282  1939  1956 I ActivityManager: Start proc 4332:com.ttm.carlinkhelper/u0a87 for activity com.ttm.carlinkhelper/.MainActivity
+12-25 04:08:35.739  4332  4353 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new": /data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new (No such file or directory)
+12-25 04:08:35.833  1939  1956 I ActivityManager: Start proc 4357:com.android.chrome:sandboxed_process0/u0i0 for webview_service com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0
+12-25 04:08:36.888  1939  1962 I ActivityManager: Displayed com.ttm.carlinkhelper/.MainActivity: +1s622ms
+12-25 04:08:36.913  1897  1903 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.ttm.carlinkhelper#0
+12-25 04:08:36.913  1897  1903 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.ttm.carlinkhelper#0
+12-25 04:08:36.966  4332  4351 W cr_CrashFileManager: /data/user/0/com.ttm.carlinkhelper/cache/WebView/Crash Reports does not exist or is not a directory
+12-25 04:08:37.116  4332  4397 I chatty  : uid=10087(com.ttm.carlinkhelper) RenderThread identical 1 line
+12-25 04:08:37.916  4332  4397 I chatty  : uid=10087(com.ttm.carlinkhelper) RenderThread identical 9 lines
+12-25 04:09:04.622  4562  4562 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 04:09:04.683  4562  4562 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 04:09:04.688  4562  4562 D AndroidRuntime: Shutting down VM
+12-25 04:09:09.028  4593  4593 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 04:09:09.075  4593  4593 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 04:09:09.080  4593  4593 D AndroidRuntime: Shutting down VM
