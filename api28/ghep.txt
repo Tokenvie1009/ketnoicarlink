@@ -1,0 +1,93 @@
+=== thuong 4.0 1024x528 nhac 4 noi True
+cach c
+-- mo home an True 1024x528 
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mFrame=[80,84][482,138] last=[80,84][482,138]
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: isVisible=true
+f683 u0 com.android.settings/com.android.settings.Settings}: mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+f683 u0 com.android.settings/com.android.settings.Settings}: mFrame=[0,0][1024,600] last=[0,0][1024,600]
+f683 u0 com.android.settings/com.android.settings.Settings}: isVisible=true
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mFrame=[0,0][1024,552] last=[0,0][1024,552]
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: isVisible=false
+nhac [true,3799]
+thanh noi: dung -> False
+phat -> True
+am luong 4 -> 3
+bai 0 -> 1
+-- thanhnoi home an True 1024x528 
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mFrame=[80,84][482,138] last=[80,84][482,138]
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: isVisible=true
+f683 u0 com.android.settings/com.android.settings.Settings}: mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+f683 u0 com.android.settings/com.android.settings.Settings}: mFrame=[0,0][1024,600] last=[0,0][1024,600]
+f683 u0 com.android.settings/com.android.settings.Settings}: isVisible=true
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mFrame=[0,0][1024,552] last=[0,0][1024,552]
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: isVisible=false
+keo thanh [276,256]
+ve app, an = False
+-- ve home an False 1024x528 
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mFrame=[0,0][1024,552] last=[0,0][1024,552]
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: isVisible=true
+f683 u0 com.android.settings/com.android.settings.Settings}: mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+f683 u0 com.android.settings/com.android.settings.Settings}: mFrame=[0,0][1024,600] last=[0,0][1024,600]
+f683 u0 com.android.settings/com.android.settings.Settings}: isVisible=false
+=== noi 4.0 1024x528 nhac 4 noi True
+trang 1 Activities=[ActivityRecord{ec4c288 u0 com.android.settings/.Settings t12}]
+      * Hist #0: ActivityRecord{ec4c288 u0 com.android.settings/.Settings t12}
+        Run #0: ActivityRecord{ec4c288 u0 com.android.settings/.Settings t12}
+    mResumedActivity: ActivityRecord{ec4c288 u0 com.android.settings/.Settings t12}
+      Activities=[ActivityRecord{e57023a u0 com.ttm.carlinkhelper/.MainActivity t11}]
+      * Hist #0: ActivityRecord{e57023a u0 com.ttm.carlinkhelper/.MainActivity t11}
+        Run #0: ActivityRecord{e57023a u0 com.ttm.carlinkhelper/.MainActivity t11}
+    mLastPausedActivity: ActivityRecord{e57023a u0 com.ttm.carlinkhelper/.MainActivity t11}
+cach c
+-- mo home an True 1024x528 
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mFrame=[276,280][678,334] last=[276,280][678,334]
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: isVisible=true
+615c u0 com.android.settings/com.android.settings.Settings}: mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+615c u0 com.android.settings/com.android.settings.Settings}: mFrame=[0,0][1024,600] last=[0,0][1024,600]
+615c u0 com.android.settings/com.android.settings.Settings}: isVisible=true
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mFrame=[0,0][1024,552] last=[0,0][1024,552]
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: isVisible=false
+bam nhac False 0/0
+-- bamnhac home an True 1024x528 
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mFrame=[276,280][678,334] last=[276,280][678,334]
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: isVisible=true
+ngs/com.android.settings.Settings$NetworkDashboardActivity}: mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+ngs/com.android.settings.Settings$NetworkDashboardActivity}: mFrame=[0,0][1024,600] last=[0,0][1024,600]
+ngs/com.android.settings.Settings$NetworkDashboardActivity}: isVisible=true
+615c u0 com.android.settings/com.android.settings.Settings}: mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+615c u0 com.android.settings/com.android.settings.Settings}: mFrame=[0,0][1024,600] last=[0,0][1024,600]
+615c u0 com.android.settings/com.android.settings.Settings}: isVisible=false
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mFrame=[0,0][1024,552] last=[0,0][1024,552]
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: isVisible=false
+-- bams2 home an True 1024x528 
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mFrame=[276,280][678,334] last=[276,280][678,334]
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: isVisible=true
+ngs/com.android.settings.Settings$NetworkDashboardActivity}: mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+ngs/com.android.settings.Settings$NetworkDashboardActivity}: mFrame=[0,0][1024,600] last=[0,0][1024,600]
+ngs/com.android.settings.Settings$NetworkDashboardActivity}: isVisible=true
+615c u0 com.android.settings/com.android.settings.Settings}: mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+615c u0 com.android.settings/com.android.settings.Settings}: mFrame=[0,0][1024,600] last=[0,0][1024,600]
+615c u0 com.android.settings/com.android.settings.Settings}: isVisible=false
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mFrame=[0,0][1024,552] last=[0,0][1024,552]
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: isVisible=false
+-- molai home an True 1024x528 
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mFrame=[276,280][678,334] last=[276,280][678,334]
+8:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: isVisible=true
+615c u0 com.android.settings/com.android.settings.Settings}: mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+615c u0 com.android.settings/com.android.settings.Settings}: mFrame=[0,0][1024,600] last=[0,0][1024,600]
+615c u0 com.android.settings/com.android.settings.Settings}: isVisible=true
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: mFrame=[0,0][1024,552] last=[0,0][1024,552]
+0 com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}: isVisible=false
