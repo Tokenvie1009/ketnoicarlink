@@ -1,29 +1,44 @@
-12-25 01:54:08.897  1662  1662 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
-12-25 01:54:08.923  1662  1662 I AndroidRuntime: Using default boot image
-12-25 01:54:08.923  1662  1662 I AndroidRuntime: Leaving lock profiling enabled
-12-25 01:54:10.846  1885  1965 W PackageParser: Unknown element under <manifest>: queries at /data/app/com.ttm.carlinkhelper-uR-rcQvPDMWO1sBTonzauQ==/base.apk Binary XML file line #1
-12-25 01:54:10.848  1885  1885 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.ttm.carlinkhelper (protectionLevel=66 flags=0x38083e46)
-12-25 01:54:11.211  1885  1885 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.ttm.carlinkhelper (protectionLevel=66 flags=0x38883e46)
-12-25 01:54:11.346  2053  2053 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 01:55:16.375  4875  4875 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-25 01:55:16.378  4875  4875 I AndroidRuntime: Using default boot image
-12-25 01:55:16.378  4875  4875 I AndroidRuntime: Leaving lock profiling enabled
-12-25 01:55:16.448  4875  4875 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-25 01:55:16.455  4875  4875 D AndroidRuntime: Shutting down VM
-12-25 01:55:22.492  1885  4843 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
-12-25 01:55:22.520  1885  1920 I ActivityManager: Start proc 4940:com.ttm.carlinkhelper/u0a148 for activity {com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}
-12-25 01:55:22.645  4940  4940 W RenderThread: type=1400 audit(0.0:18): avc: denied { write } for name="property_service" dev="tmpfs" ino=264 scontext=u:r:untrusted_app:s0:c148,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.ttm.carlinkhelper
-12-25 01:55:22.764  1885  1920 I ActivityManager: Start proc 4973:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0ai9000 for  {com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0}
-12-25 01:55:23.028  3981  3981 V GrantPermissionsActivity: Permission grant result requestId=1917862531044078139 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_FINE_LOCATION isImplicit=false result=5
-12-25 01:55:23.032  3981  3981 V GrantPermissionsActivity: Permission grant result requestId=1917862531044078139 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_COARSE_LOCATION isImplicit=false result=5
-12-25 01:55:23.033  3981  3981 V GrantPermissionsActivity: Permission grant result requestId=1917862531044078139 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_COARSE_LOCATION isImplicit=false result=5
-12-25 01:55:23.033  3981  3981 V GrantPermissionsActivity: Permission grant result requestId=1917862531044078139 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_MEDIA_AUDIO isImplicit=false result=1
-12-25 01:55:23.190  3981  3981 V GrantPermissionsActivity: Permission grant result requestId=1917862531044078139 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
-12-25 01:55:23.291  3981  3981 V GrantPermissionsActivity: Permission grant result requestId=1917862531044078139 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.WRITE_EXTERNAL_STORAGE isImplicit=false result=5
-12-25 01:55:23.456  3981  3981 V GrantPermissionsActivity: Permission grant result requestId=1917862531044078139 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
-12-25 01:55:23.456  3981  3981 V GrantPermissionsActivity: Permission grant result requestId=1917862531044078139 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.POST_NOTIFICATIONS isImplicit=false result=1
-12-25 01:55:23.778  4940  5002 I chatty  : uid=10148(com.ttm.carlinkhelper) Chrome_InProcGp identical 2 lines
-12-25 01:55:39.719  1885  4558 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x18000000 pkg=com.ttm.carlinkhelper cmp=com.ttm.carlinkhelper/.MainActivity} from uid 10148
-12-25 01:55:40.427  1885  4558 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x18000000 pkg=com.ttm.carlinkhelper cmp=com.ttm.carlinkhelper/.MainActivity} from uid 10148
-12-25 01:55:42.178  1734  1734 E Layer   : [Surface(name=AppWindowToken{ef74ed3 token=Token{9e070c2 ActivityRecord{1b8390d u0 com.ttm.carlinkhelper/.MainActivity t12}}})/@0xee1bca6 - animation-leash#0] No local sync point found
-12-25 01:55:42.386  1885  2269 W ActivityManager: Exception when destroying service com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0
+12-25 02:03:17.720  1660  1660 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-25 02:03:17.763  1660  1660 I AndroidRuntime: Using default boot image
+12-25 02:03:17.763  1660  1660 I AndroidRuntime: Leaving lock profiling enabled
+12-25 02:03:20.018  1898  1965 W PackageParser: Unknown element under <manifest>: queries at /data/app/com.ttm.carlinkhelper-JBDJG1ijw5P2aXsjdjC8kQ==/base.apk Binary XML file line #1
+12-25 02:03:20.021  1898  1898 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.ttm.carlinkhelper (protectionLevel=66 flags=0x38083e46)
+12-25 02:03:20.465  1898  1898 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.ttm.carlinkhelper (protectionLevel=66 flags=0x38883e46)
+12-25 02:03:20.629  2050  2050 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 02:04:25.162  4927  4927 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 02:04:25.166  4927  4927 I AndroidRuntime: Using default boot image
+12-25 02:04:25.166  4927  4927 I AndroidRuntime: Leaving lock profiling enabled
+12-25 02:04:25.244  4927  4927 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 02:04:25.253  4927  4927 D AndroidRuntime: Shutting down VM
+12-25 02:04:31.495  1898  2663 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
+12-25 02:04:31.563  1898  1925 I ActivityManager: Start proc 4997:com.ttm.carlinkhelper/u0a148 for activity {com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity}
+12-25 02:04:31.669  4997  4997 W RenderThread: type=1400 audit(0.0:18): avc: denied { write } for name="property_service" dev="tmpfs" ino=6844 scontext=u:r:untrusted_app:s0:c148,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.ttm.carlinkhelper
+12-25 02:04:31.755  1898  1925 I ActivityManager: Start proc 5028:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0ai9000 for  {com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0}
+12-25 02:04:32.071  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=5164305093267519320 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_FINE_LOCATION isImplicit=false result=5
+12-25 02:04:32.074  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=5164305093267519320 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_COARSE_LOCATION isImplicit=false result=5
+12-25 02:04:32.075  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=5164305093267519320 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_COARSE_LOCATION isImplicit=false result=5
+12-25 02:04:32.075  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=5164305093267519320 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_MEDIA_AUDIO isImplicit=false result=1
+12-25 02:04:32.189  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=5164305093267519320 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
+12-25 02:04:32.366  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=5164305093267519320 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.WRITE_EXTERNAL_STORAGE isImplicit=false result=5
+12-25 02:04:32.439  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=5164305093267519320 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
+12-25 02:04:32.439  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=5164305093267519320 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.POST_NOTIFICATIONS isImplicit=false result=1
+12-25 02:04:32.999  4997  5059 I chatty  : uid=10148(com.ttm.carlinkhelper) Chrome_InProcGp identical 2 lines
+12-25 02:04:48.895  1898  1913 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x18000000 pkg=com.ttm.carlinkhelper cmp=com.ttm.carlinkhelper/.MainActivity} from uid 10148
+12-25 02:04:49.277  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=-5884061280915089952 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_FINE_LOCATION isImplicit=false result=5
+12-25 02:04:49.285  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=-5884061280915089952 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_COARSE_LOCATION isImplicit=false result=5
+12-25 02:04:49.286  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=-5884061280915089952 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.ACCESS_COARSE_LOCATION isImplicit=false result=5
+12-25 02:04:49.286  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=-5884061280915089952 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_MEDIA_AUDIO isImplicit=false result=1
+12-25 02:04:49.349  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=-5884061280915089952 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
+12-25 02:04:49.449  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=-5884061280915089952 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.WRITE_EXTERNAL_STORAGE isImplicit=false result=5
+12-25 02:04:49.564  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=-5884061280915089952 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
+12-25 02:04:49.564  3965  3965 V GrantPermissionsActivity: Permission grant result requestId=-5884061280915089952 callingUid=10148 callingPackage=com.ttm.carlinkhelper permission=android.permission.POST_NOTIFICATIONS isImplicit=false result=1
+12-25 02:05:00.173  5261  5261 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 02:05:00.174  5261  5261 I AndroidRuntime: Using default boot image
+12-25 02:05:00.174  5261  5261 I AndroidRuntime: Leaving lock profiling enabled
+12-25 02:05:00.219  5261  5261 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 02:05:00.225  5261  5261 D AndroidRuntime: Shutting down VM
+12-25 02:05:04.464  5346  5346 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 02:05:04.466  5346  5346 I AndroidRuntime: Using default boot image
+12-25 02:05:04.466  5346  5346 I AndroidRuntime: Leaving lock profiling enabled
+12-25 02:05:04.509  5346  5346 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 02:05:04.514  5346  5346 D AndroidRuntime: Shutting down VM
