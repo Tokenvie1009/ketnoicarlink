@@ -4,7 +4,7 @@ adb shell settings put system accelerometer_rotation 0; adb shell wm size 1024x6
 adb shell appops set $P SYSTEM_ALERT_WINDOW allow; adb shell am force-stop $P; adb shell am start -W -n $P/.MainActivity; sleep 10
 timeout 300 python3 kiemtra/ghep.py thuong > $O/ghep.txt 2>&1
 adb shell settings put global enable_freeform_support 1; adb shell settings put global force_resizable_activities 1; adb reboot; sleep 5; adb wait-for-device
-for i in $(seq 1 60); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ] && break; sleep 3; done; sleep 20; adb shell input keyevent 82; adb shell wm size 1024x600; adb shell wm density 160; for p in READ_EXTERNAL_STORAGE WRITE_EXTERNAL_STORAGE READ_MEDIA_AUDIO ACCESS_FINE_LOCATION ACCESS_COARSE_LOCATION POST_NOTIFICATIONS; do adb shell pm grant $P android.permission.$p 2>/dev/null; done; sleep 5
+for i in $(seq 1 60); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ] && break; sleep 3; done; sleep 60; adb shell input keyevent 82; adb shell wm size 1024x600; adb shell wm density 160; for p in READ_EXTERNAL_STORAGE WRITE_EXTERNAL_STORAGE READ_MEDIA_AUDIO ACCESS_FINE_LOCATION ACCESS_COARSE_LOCATION POST_NOTIFICATIONS; do adb shell pm grant $P android.permission.$p 2>/dev/null; done; sleep 5
 adb shell am start -W -n $P/.MainActivity; sleep 15
 timeout 300 python3 kiemtra/ghep.py noi >> $O/ghep.txt 2>&1
 adb logcat -d | grep -E "AndroidRuntime|VerifyError|carlinkhelper|FATAL|Rejecting" | tail -120 > $O/log2.txt

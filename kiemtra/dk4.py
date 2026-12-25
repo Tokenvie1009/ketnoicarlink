@@ -21,7 +21,7 @@ log('--- am luong');log(js("[VN_,VX].join()"));js("setvol(3)");time.sleep(3);log
 log('--- nhac');js("src('car');playx(0)");time.sleep(5);log(js("JSON.stringify([playing,mpos,mdur])"));js("cmd('PAUSE')")
 log('--- canh bao')
 import re
-R=js("JSON.stringify(TY.nut[3].concat(TY.nut[8]).filter(function(g){return g.length>1}).sort(function(a,b){return b.length-a.length})[0])");R=json.loads(R);js("window.LOGA=[];var s0=say;say=function(t,f){LOGA.push(t);s0(t,f)}")
+R=js("JSON.stringify(TY.nut[3].concat(TY.nut[8]).filter(function(g){return g.length>1}).sort(function(a,b){function L(g){return dist(g[0][0],g[0][1],g[g.length-1][0],g[g.length-1][1])}return L(b)-L(a)})[0])");R=json.loads(R);js("var g0=gps;gps=function(a,b,c,d,e,f){g0(a,b,c,d,e,false)};window.LOGA=[];var s0=say;say=function(t,f){LOGA.push(t);s0(t,f)}")
 for z in (R,R[::-1]):
     for a,b in zip(z,z[1:]):
         L=js('dist(%r,%r,%r,%r)'%(a[0],a[1],b[0],b[1]));k=max(1,int(L/13))
