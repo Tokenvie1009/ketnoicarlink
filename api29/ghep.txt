@@ -1,0 +1,97 @@
+=== thuong 3.14 Physical size: 1080x2280
+Override size: 1024x600 1024x522
+cach pj
+mo lop home an True 1024x522  VMON 1
+mBounds=Rect(0, 0 - 0, 0)
+    mBounds=Rect(0, 0 - 0, 0)
+    * TaskRecord{94e53f6 #9 A=com.android.settings U=0 StackId=2 sz=1}
+          frontOfTask=true task=TaskRecord{94e53f6 #9 A=com.android.settings U=0 StackId=2 sz=1}
+           mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen mDispl
+           mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen mDis
+          CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen 
+      TaskRecord{94e53f6 #9 A=com.android.settings U=0 StackId=2 sz=1}
+    mResumedActivity: ActivityRecord{c78d87a u0 com.android.settings/.Settings t9}
+  mBounds=Rect(0, 0 - 0, 0)
+    mBounds=Rect(0, 0 - 0, 0)
+    * TaskRecord{800e959 #8 A=com.ttm.carlinkhelper U=0 StackId=1 sz=4}
+          frontOfTask=false task=TaskRecord{800e959 #8 A=com.ttm.carlinkhelper U=0 StackId=1 sz=4}
+           mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen mDispl
+nhac [false,0]
+ve lop home an True 1024x522  VMON 1
+mBounds=Rect(0, 0 - 0, 0)
+    mBounds=Rect(0, 0 - 0, 0)
+    * TaskRecord{800e959 #8 A=com.ttm.carlinkhelper U=0 StackId=1 sz=4}
+          frontOfTask=false task=TaskRecord{800e959 #8 A=com.ttm.carlinkhelper U=0 StackId=1 sz=4}
+           mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen mDispl
+           mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen mDis
+          CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen 
+          frontOfTask=false task=TaskRecord{800e959 #8 A=com.ttm.carlinkhelper U=0 StackId=1 sz=4}
+           mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h385dp 160dpi nrml land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 468) mWindowingMode=fullscreen mDisp
+           mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen mDis
+          CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen 
+          frontOfTask=false task=TaskRecord{800e959 #8 A=com.ttm.carlinkhelper U=0 StackId=1 sz=4}
+           mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen mDispl
+           mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen mDis
+molai lop home an True 1024x522  VMON 1
+mBounds=Rect(0, 0 - 0, 0)
+    mBounds=Rect(0, 0 - 0, 0)
+    * TaskRecord{b53a10f #10 A=com.android.settings U=0 StackId=3 sz=1}
+          frontOfTask=true task=TaskRecord{b53a10f #10 A=com.android.settings U=0 StackId=3 sz=1}
+           mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen mDispl
+           mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen mDis
+          CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen 
+      TaskRecord{b53a10f #10 A=com.android.settings U=0 StackId=3 sz=1}
+    mResumedActivity: ActivityRecord{c7d9bb9 u0 com.android.settings/.Settings t10}
+  mBounds=Rect(0, 0 - 0, 0)
+    mBounds=Rect(0, 0 - 0, 0)
+    * TaskRecord{800e959 #8 A=com.ttm.carlinkhelper U=0 StackId=1 sz=6}
+          frontOfTask=false task=TaskRecord{800e959 #8 A=com.ttm.carlinkhelper U=0 StackId=1 sz=6}
+           mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw600dp w1024dp h522dp 160dpi lrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1024, 600) mAppBounds=Rect(0, 0 - 1024, 552) mWindowingMode=fullscreen mDispl
+=== noi 3.14 Physical size: 1080x2280 1080x2194
+cach f
+mo lop home an False 1080x2194  VMON 1
+mBounds=Rect(0, 0 - 0, 0)
+    mBounds=Rect(8, 158 - 1072, 1123)
+    * TaskRecord{64ccdbb #13 A=com.android.settings U=0 StackId=2 sz=1}
+          frontOfTask=true task=TaskRecord{64ccdbb #13 A=com.android.settings U=0 StackId=2 sz=1}
+           mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw1080dp w1080dp h2194dp 160dpi xlrg long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2224) mWindowingMode=fullscr
+           mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw965dp w1064dp h965dp 160dpi xlrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(8, 158 - 1072, 1123) mAppBounds=Rect(8, 158 - 1072, 1123) mWindowingMode=freeform
+          CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw965dp w1064dp h965dp 160dpi xlrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(8, 158 - 1072, 1123) mAppBounds=Rect(8, 158 - 1072, 1123) mWindowingMode=free
+      TaskRecord{64ccdbb #13 A=com.android.settings U=0 StackId=2 sz=1}
+    mResumedActivity: ActivityRecord{a032791 u0 com.android.settings/.Settings t13}
+  mBounds=Rect(0, 0 - 0, 0)
+    mBounds=Rect(0, 0 - 0, 0)
+    * TaskRecord{e4175f3 #12 A=com.ttm.carlinkhelper U=0 StackId=1 sz=2}
+          frontOfTask=false task=TaskRecord{e4175f3 #12 A=com.ttm.carlinkhelper U=0 StackId=1 sz=2}
+           mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw1080dp w1080dp h2194dp 160dpi xlrg long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2224) mWindowingMode=fullscr
+nhac [false,0]
+ve lop home an False 1080x2194  VMON 1
+mBounds=Rect(0, 0 - 0, 0)
+    mBounds=Rect(0, 0 - 0, 0)
+    * TaskRecord{e4175f3 #12 A=com.ttm.carlinkhelper U=0 StackId=1 sz=2}
+          frontOfTask=false task=TaskRecord{e4175f3 #12 A=com.ttm.carlinkhelper U=0 StackId=1 sz=2}
+           mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw1080dp w1080dp h2194dp 160dpi xlrg long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2224) mWindowingMode=fullscr
+           mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw1080dp w1080dp h2194dp 160dpi xlrg long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2224) mWindowingMode=fulls
+          CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw1080dp w1080dp h2194dp 160dpi xlrg long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2224) mWindowingMode=f
+          frontOfTask=true task=TaskRecord{e4175f3 #12 A=com.ttm.carlinkhelper U=0 StackId=1 sz=2}
+           mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw1080dp w1080dp h2194dp 160dpi xlrg long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2224) mWindowingMode=fullscr
+           mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw1080dp w1080dp h2194dp 160dpi xlrg long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2224) mWindowingMode=fulls
+          CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw1080dp w1080dp h2194dp 160dpi xlrg long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2224) mWindowingMode=f
+      TaskRecord{e4175f3 #12 A=com.ttm.carlinkhelper U=0 StackId=1 sz=2}
+  mBounds=Rect(0, 0 - 0, 0)
+    mBounds=Rect(8, 158 - 1072, 1123)
+molai lop home an False 1080x2194  VMON 1
+mBounds=Rect(0, 0 - 0, 0)
+    mBounds=Rect(8, 158 - 1072, 1123)
+    * TaskRecord{64ccdbb #13 A=com.android.settings U=0 StackId=2 sz=1}
+          frontOfTask=true task=TaskRecord{64ccdbb #13 A=com.android.settings U=0 StackId=2 sz=1}
+           mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw1080dp w1080dp h2194dp 160dpi xlrg long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2224) mWindowingMode=fullscr
+           mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw965dp w1064dp h965dp 160dpi xlrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(8, 158 - 1072, 1123) mAppBounds=Rect(8, 158 - 1072, 1123) mWindowingMode=freeform
+          CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw965dp w1064dp h965dp 160dpi xlrg land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(8, 158 - 1072, 1123) mAppBounds=Rect(8, 158 - 1072, 1123) mWindowingMode=free
+      TaskRecord{64ccdbb #13 A=com.android.settings U=0 StackId=2 sz=1}
+    mResumedActivity: ActivityRecord{a032791 u0 com.android.settings/.Settings t13}
+  mBounds=Rect(0, 0 - 0, 0)
+    mBounds=Rect(0, 0 - 0, 0)
+    * TaskRecord{e4175f3 #12 A=com.ttm.carlinkhelper U=0 StackId=1 sz=2}
+          frontOfTask=false task=TaskRecord{e4175f3 #12 A=com.ttm.carlinkhelper U=0 StackId=1 sz=2}
+           mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw1080dp w1080dp h2194dp 160dpi xlrg long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2280) mAppBounds=Rect(0, 0 - 1080, 2224) mWindowingMode=fullscr

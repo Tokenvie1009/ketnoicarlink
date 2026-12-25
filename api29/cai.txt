@@ -4,16 +4,9 @@ Starting: Intent { cmp=com.ttm.carlinkhelper/.MainActivity }
 Status: ok
 LaunchState: COLD
 Activity: com.ttm.carlinkhelper/.MainActivity
-TotalTime: 2293
-WaitTime: 2296
+TotalTime: 12327
+WaitTime: 6220
 Complete
-3256
 Performing Streamed Install
-Success
-Starting: Intent { cmp=com.ttm.carlinkhelper/.MainActivity }
-Status: ok
-LaunchState: COLD
-Activity: com.ttm.carlinkhelper/.MainActivity
-TotalTime: 2100
-WaitTime: 2104
-Complete
+adb: failed to install kiemtra/thu.apk: cmd: Failure calling service package: Broken pipe (32)
+
