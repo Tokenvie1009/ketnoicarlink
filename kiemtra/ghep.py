@@ -15,11 +15,26 @@ def js(e):
             r=m['result'];return r['result'].get('value') if 'exceptionDetails' not in r else 'LOI '+str(r['exceptionDetails'])[:300]
 def shot(f):open(O+f,'wb').write(subprocess.run('adb exec-out screencap -p',shell=True,capture_output=True).stdout)
 def log(*a):print(*a,flush=True)
-T=sys.argv[1];log('===',T,js('VER'),sh('adb shell wm size'),js('innerWidth+"x"+innerHeight'))
+T=sys.argv[1];log('===',T,js('VER'),js('innerWidth+"x"+innerHeight'),'nhac',js('ALL.car.length'),'noi',js('OVR'))
 def look(k):
-    log(k,'lop',js('document.body.className'),'an',js('document.hidden'),js('innerWidth+"x"+innerHeight'),js('lastErr'),'VMON',js('VMON'))
-    log(sh("adb shell dumpsys activity activities | grep -iE 'mode=|taskRecord|Task\\{|Resumed|mBounds=' | grep -iE 'settings|carlinkhelper|windowing|bounds' | cut -c1-230 | head -14"));shot('ghep-'+T+'-'+k+'.png')
-js("links([['com.android.settings','VIETMAP S2'],['com.syu.carlink','Car Link 2.0']]);page(0);window.WK='';var w0=win;win=function(k){WK+=k;w0(k)}");time.sleep(1);shot('ghep-'+T+'-0.png')
-js('openVm()');time.sleep(9);log('cach',js('WK'));look('mo')
-js("playx(0)");time.sleep(4);log('nhac',js('JSON.stringify([playing,mpos])'));js("cmd('PAUSE')")
-sh('adb shell am start -n '+P+'/.MainActivity');time.sleep(3);look('ve');js("openVm()");time.sleep(6);look('molai')
+    log('--',k,js('document.body.className'),'an',js('document.hidden'),js('innerWidth+"x"+innerHeight'),js('lastErr'))
+    x=sh("adb shell dumpsys window windows | grep -E 'Window #|mFrame=|mCurrentFocus|isVisible|isReadyForDisplay'");o=[];c=''
+    for l in x.split('\n'):
+        if 'Window #' in l:c=l.strip()[:110]
+        elif ('settings' in c or 'carlinkhelper' in c or '2038' in c):o.append(c[-60:]+' '+l.strip()[:90])
+    log('\n'.join(o[:14]));shot('ghep-'+T+'-'+k+'.png')
+js("vmA=1;links([['com.android.settings','VIETMAP S2'],['com.syu.carlink','Car Link 2.0']]);page(0);window.WK='';var w0=win;win=function(k){WK+=k;w0(k)}");time.sleep(1);shot('ghep-'+T+'-0.png')
+js("openVm()");time.sleep(9);log('cach',js('WK'));look('mo')
+W=js('innerWidth');H=js('innerHeight')
+if T=='noi':
+    sh('adb shell input tap 200 330');time.sleep(4);log('bam nhac',js('playing'));look('bamnhac');js("cmd('PAUSE')")
+    sh('adb shell input tap 800 400');time.sleep(3);look('bams2')
+    js("openVm()");time.sleep(6);look('molai')
+else:
+    sh('adb shell uiautomator dump /sdcard/u.xml')
+    js("playx(0)");time.sleep(4);log('nhac',js('JSON.stringify([playing,mpos])'));v=js('VN_')
+    d=js('devicePixelRatio');x=80;y=60
+    def tap(c):sh('adb shell input tap %d %d'%(x+c*d,y+27*d));time.sleep(2.5)
+    tap(127);log('thanh noi: dung ->',js('playing'));tap(127);log('phat ->',js('playing'));tap(243);log('am luong',v,'->',js('VN_'));i=js('mi');tap(185);log('bai',i,'->',js('mi'));look('thanhnoi')
+    sh('adb shell input swipe %d %d %d %d 600'%(x+20*d,y+27*d,x+220*d,y+227*d));time.sleep(2);log('keo thanh',js("JSON.stringify(ld('bxy',0))"));shot('ghep-'+T+'-keo.png')
+    j=js("JSON.stringify(ld('bxy',[80,60]))");x,y=json.loads(j);tap(336);time.sleep(3);log('ve app, an =',js('document.hidden'));look('ve')

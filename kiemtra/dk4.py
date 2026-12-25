@@ -1,0 +1,37 @@
+import json,subprocess,sys,time,urllib.request,websocket
+def sh(c):return subprocess.run(c,shell=True,capture_output=True,text=True).stdout.strip()
+P='com.ttm.carlinkhelper';O='ketqua/'
+for i in range(30):
+    try:
+        pid=sh('adb shell pidof '+P).split()[0];sh('adb forward tcp:9333 localabstract:webview_devtools_remote_'+pid)
+        u=[x for x in json.load(urllib.request.urlopen('http://127.0.0.1:9333/json',timeout=10)) if 'index.html' in x['url']][0]['webSocketDebuggerUrl'];break
+    except Exception as e:print('cho',type(e).__name__);time.sleep(4)
+w=websocket.create_connection(u,suppress_origin=True,timeout=30);n=0
+def js(e):
+    global n;n+=1;w.send(json.dumps({'id':n,'method':'Runtime.evaluate','params':{'expression':e,'returnByValue':True}}))
+    while 1:
+        m=json.loads(w.recv())
+        if m.get('id')==n:
+            r=m['result'];return r['result'].get('value') if 'exceptionDetails' not in r else 'LOI '+str(r['exceptionDetails'])[:300]
+def shot(f):open(O+f,'wb').write(subprocess.run('adb exec-out screencap -p',shell=True,capture_output=True).stdout)
+def log(*a):print(*a,flush=True)
+log('trang thai',js("JSON.stringify({S:S,tts:tts,VER:VER,car:ALL.car.length,bd:ld('bd',9)})"),js('innerWidth+"x"+innerHeight'));shot('1-chinh.png')
+D='/sdcard/Android/data/'+P+'/files/';sh('adb push kiemtra/nho.kmap '+D+'vietnam.kmap');a_=sh('adb shell ls '+D);js("cmd('DROP')");time.sleep(1);log('ban do cu:',a_,'-> sau khi don:',sh('adb shell ls '+D))
+log('--- am luong');log(js("[VN_,VX].join()"));js("setvol(3)");time.sleep(3);log('dat 3:',js("VN_"),'khoa',js("!$('vhm').hidden"),sh("adb shell dumpsys audio | grep -A6 'STREAM_MUSIC' | head -7"));js("volx(1)");time.sleep(2);log('cong 1:',js('VN_'))
+log('--- nhac');js("src('car');playx(0)");time.sleep(5);log(js("JSON.stringify([playing,mpos,mdur])"));js("cmd('PAUSE')")
+log('--- canh bao')
+import re
+R=js("JSON.stringify(TY.nut[3].concat(TY.nut[8]).filter(function(g){return g.length>3}).sort(function(a,b){return b.length-a.length})[0])");R=json.loads(R);js("window.LOGA=[];var s0=say;say=function(t,f){LOGA.push(t);s0(t,f)}")
+for z in (R,R[::-1]):
+    for a,b in zip(z,z[1:]):
+        L=js('dist(%r,%r,%r,%r)'%(a[0],a[1],b[0],b[1]));k=max(1,int(L/13))
+        for i in range(k):sh('adb emu geo fix %f %f'%(a[1]+(b[1]-a[1])*i/k,a[0]+(b[0]-a[0])*i/k));time.sleep(.9)
+    if js('LOGA.length'):break
+log(js('JSON.stringify(LOGA)'),'dang doc',js('speaking'),'km/h',js('P&&P.v'),js("$('rd').textContent"));shot('2-canhbao.png')
+log('--- gui sang xe');js("ROLE=0;linkUi();share_(1)");time.sleep(5);log(js("$('sip').textContent"))
+js("ROLE=1;linkUi();PH=null;ALL.phone=[];phOn=0;cmd('FIND')");time.sleep(12);log('tu tim',js('JSON.stringify([PH,PHI])'),'nhac',js('ALL.phone.length'),js('lastErr'))
+log(sh('adb shell ls -l '+D))
+js("src('phone');playx(0)");time.sleep(5);log('phat qua wifi',js("JSON.stringify([playing,mpos,mdur])"));js("cmd('SEEK:40000')");time.sleep(3);log('tua',js('mpos'));shot('8-dienthoai.png')
+js("cmd('PAUSE');ALL.car=[];copyAll()");time.sleep(12);log('chep:',js("$('gst').textContent"),js('lastErr'),sh('adb shell ls -l /sdcard/Music/TuDienThoai'));js("rescan()");time.sleep(8);log('sau chep',js('JSON.stringify(ALL.car)'))
+js("getm();cmd('USB')");time.sleep(3);log('usb:',js("$('gsu').textContent"));shot('17-laynhac.png');js("$('gp').hidden=true;share_(0);src('car');page(0)");time.sleep(1);shot('18-chinh.png')
+log('--- tu cap nhat');js("VER='1.0';urdy=0;chkUpd(1)");time.sleep(25);log(js("$('us').textContent"));js("page(4);cmd('INST')");time.sleep(5);shot('10-capnhat.png')
