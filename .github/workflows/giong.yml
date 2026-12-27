@@ -1,0 +1,26 @@
+name: Đo bộ nghe
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['giong/**', '.github/workflows/giong.yml']
+permissions:
+  contents: write
+concurrency:
+  group: giong
+  cancel-in-progress: true
+jobs:
+  do:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/cache@v4
+        with: {path: giong/d, key: "giong-${{ hashFiles('giong/tao.py') }}"}
+      - run: |
+          cd giong; sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q edge-tts
+          [ -d d/m ] || python3 tao.py > tao.txt 2>&1; ls d/v | wc -l
+          timeout 1200 node do.js > /tmp/do.txt 2>&1 || true; cat tao.txt >> /tmp/do.txt 2>/dev/null || true
+      - run: |
+          cd /tmp; git clone -q --depth 1 https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} k; cd k; git checkout -q --orphan ketqua-giong; git rm -rqf .; cp /tmp/do.txt .; git add do.txt
+          git -c user.name=may -c user.email=may@users.noreply.github.com commit -qm "$GITHUB_SHA"; git push -qf origin ketqua-giong
