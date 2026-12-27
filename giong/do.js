@@ -10,7 +10,7 @@ function scene(v,kind,snr){const pre=16000*3,o=new Float32Array(pre+v.length+160
  const g=act(v)*Math.pow(10,-snr/20)/(rms(b)+1);for(let i=0;i<o.length;i++)o[i]=b[i]*g;for(let i=0;i<v.length;i++)o[pre+i]+=v[i];return o}
 const feats=x=>{const e=new NG.Ear();e.push(x);return e};
 const lim=600;
-function run(x,TT,from){let e=new NG.Ear(),b=9,H=[];for(let i=0;i+1280<=x.length;i+=1280*0.5){e.push(x.subarray(i,i+640));if(e.n<100||e.n%2)continue;const r=e.best(TT,e.r.length,Math.max(0,(from||0)-(e.n-e.r.length)));if(r.s<b)b=r.s;H.push(r.s)}return{b,H}}
+function run(x,TT,from){let e=new NG.Ear(),b=9,H=[];for(let i=0;i+1280<=x.length;i+=1280*0.5){e.push(x.subarray(i,i+640));if(e.n<100)continue;const r=e.best(TT,e.r.length,Math.max(0,(from||0)-(e.n-e.r.length)));if(r.s<b)b=r.s;H.push(r.s)}return{b,H}}
 const q=(a,p)=>a.slice().sort((x,y)=>x-y)[Math.floor(p*(a.length-1))];
 const f2=x=>x==null?'-':x.toFixed(2);
 const sp=Object.keys(V).filter(s=>V[s].w&&V[s].w.length>=8);console.log('giọng',sp.length,'nhạc',M.length,'phút',(M.reduce((a,m)=>a+m.length,0)/16000/60).toFixed(1));
