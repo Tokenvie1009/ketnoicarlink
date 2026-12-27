@@ -1,0 +1,30 @@
+######## {"th":0.02,"lo":0.2} 5
+giọng 8 nhạc 6 phút 14.6
+đo 5
+CÓ NGHỈ  CÓ KHỬ    giọng/nhạc 5 dB tổng 64 nghe thấy 0.91 đúng 0.91 nhầm 0.00 khử -11.30 dB
+NÓI LIỀN CÓ KHỬ    giọng/nhạc 5 dB tổng 64 nghe thấy 0.36 đúng 0.34 nhầm 0.02 khử -11.20 dB
+######## {"th":0.02,"lo":0.2} 0
+giọng 8 nhạc 6 phút 14.6
+đo 0
+CÓ NGHỈ  không khử giọng/nhạc 0 dB tổng 64 nghe thấy 0.52 đúng 0.50 nhầm 0.00 khử 
+CÓ NGHỈ  CÓ KHỬ    giọng/nhạc 0 dB tổng 64 nghe thấy 0.95 đúng 0.92 nhầm 0.02 khử -14.48 dB
+NÓI LIỀN không khử giọng/nhạc 0 dB tổng 64 nghe thấy 0.14 đúng 0.11 nhầm 0.02 khử 
+NÓI LIỀN CÓ KHỬ    giọng/nhạc 0 dB tổng 64 nghe thấy 0.52 đúng 0.50 nhầm 0.02 khử -14.16 dB
+######## {"th":0.02,"lo":0.2} F
+giọng 8 nhạc 6 phút 14.6
+đo F
+BÁO NHẦM khi không khử: nhạc đánh thức 16 ra lệnh 1 trong 117 phút; câu nói thức 4 ra lệnh 0 / 768 ; máy tính mất 249 giây
+######## {"lo":0.2,"tj":0.6} F
+giọng 8 nhạc 6 phút 14.6
+đo F
+BÁO NHẦM khi không khử: nhạc đánh thức 9 ra lệnh 0 trong 117 phút; câu nói thức 3 ra lệnh 0 / 768 ; máy tính mất 221 giây
+######## {"th":0.02,"lo":0.16} 5
+giọng 8 nhạc 6 phút 14.6
+đo 5
+CÓ NGHỈ  CÓ KHỬ    giọng/nhạc 5 dB tổng 64 nghe thấy 0.91 đúng 0.91 nhầm 0.00 khử -11.30 dB
+NÓI LIỀN CÓ KHỬ    giọng/nhạc 5 dB tổng 64 nghe thấy 0.27 đúng 0.23 nhầm 0.02 khử -11.20 dB
+######## {"lo":0.2,"tj":0.6} 5
+giọng 8 nhạc 6 phút 14.6
+đo 5
+CÓ NGHỈ  CÓ KHỬ    giọng/nhạc 5 dB tổng 64 nghe thấy 0.88 đúng 0.88 nhầm 0.00 khử -11.30 dB
+NÓI LIỀN CÓ KHỬ    giọng/nhạc 5 dB tổng 64 nghe thấy 0.31 đúng 0.30 nhầm 0.02 khử -11.20 dB
