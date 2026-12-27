@@ -1,17 +1,17 @@
 {
- "date": 1798060887,
- "size": 159293630,
+ "date": 1798320081,
+ "size": 159319842,
  "nguon": "Geofabrik",
  "thongke": [
-  "duong co tag 4801721, co maxspeed 44588, so o 67602, dung luong 159.3 MB, o lon nhat 454 KB",
-  "  building 1273762",
-  "  diem 13293",
-  "  landcover 85133",
-  "  park 5113",
+  "duong co tag 4802752, co maxspeed 44776, so o 67614, dung luong 159.3 MB, o lon nhat 454 KB",
+  "  building 1274338",
+  "  diem 13309",
+  "  landcover 85032",
+  "  park 5115",
   "  place 22293",
-  "  speed_camera 43",
-  "  transportation 3686928",
-  "  water 62480",
+  "  speed_camera 45",
+  "  transportation 3687811",
+  "  water 62258",
   "  waterway 68310"
  ]
 }
