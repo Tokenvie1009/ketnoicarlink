@@ -1,23 +1,68 @@
-12-25 04:07:17.830  1689  1689 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
-12-25 04:07:22.826  1898  1898 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
-12-25 04:07:23.467  1939  1985 W PackageParser: Unknown element under <manifest>: queries at /data/app/com.ttm.carlinkhelper-N69z0XDybCSEhqeU_x-tRQ==/base.apk Binary XML file line #1
-12-25 04:07:24.482  2070  2070 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 04:08:29.922  4275  4275 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-25 04:08:29.969  4275  4275 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-25 04:08:29.991  4275  4275 D AndroidRuntime: Shutting down VM
-12-25 04:08:35.214  1939  2573 I ActivityManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
-12-25 04:08:35.282  1939  1956 I ActivityManager: Start proc 4332:com.ttm.carlinkhelper/u0a87 for activity com.ttm.carlinkhelper/.MainActivity
-12-25 04:08:35.739  4332  4353 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new": /data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new (No such file or directory)
-12-25 04:08:35.833  1939  1956 I ActivityManager: Start proc 4357:com.android.chrome:sandboxed_process0/u0i0 for webview_service com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0
-12-25 04:08:36.888  1939  1962 I ActivityManager: Displayed com.ttm.carlinkhelper/.MainActivity: +1s622ms
-12-25 04:08:36.913  1897  1903 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.ttm.carlinkhelper#0
-12-25 04:08:36.913  1897  1903 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.ttm.carlinkhelper#0
-12-25 04:08:36.966  4332  4351 W cr_CrashFileManager: /data/user/0/com.ttm.carlinkhelper/cache/WebView/Crash Reports does not exist or is not a directory
-12-25 04:08:37.116  4332  4397 I chatty  : uid=10087(com.ttm.carlinkhelper) RenderThread identical 1 line
-12-25 04:08:37.916  4332  4397 I chatty  : uid=10087(com.ttm.carlinkhelper) RenderThread identical 9 lines
-12-25 04:09:04.622  4562  4562 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-25 04:09:04.683  4562  4562 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-25 04:09:04.688  4562  4562 D AndroidRuntime: Shutting down VM
-12-25 04:09:09.028  4593  4593 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-25 04:09:09.075  4593  4593 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-25 04:09:09.080  4593  4593 D AndroidRuntime: Shutting down VM
+12-27 08:15:36.141  1696  1696 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-27 08:15:41.114  1901  1901 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-27 08:15:41.575  1940  1986 W PackageParser: Unknown element under <manifest>: queries at /data/app/com.ttm.carlinkhelper-wPXHEy5cM8reLMcRDDhECw==/base.apk Binary XML file line #1
+12-27 08:15:42.141  2071  2071 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-27 08:16:45.795  4270  4270 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 08:16:45.826  4270  4270 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 08:16:45.832  4270  4270 D AndroidRuntime: Shutting down VM
+12-27 08:16:50.965  1940  2552 I ActivityManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
+12-27 08:16:50.989  1940  1958 I ActivityManager: Start proc 4320:com.ttm.carlinkhelper/u0a87 for activity com.ttm.carlinkhelper/.MainActivity
+12-27 08:16:51.193  4320  4341 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new": /data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new (No such file or directory)
+12-27 08:16:51.352  1940  1958 I ActivityManager: Start proc 4343:com.android.chrome:sandboxed_process0/u0i0 for webview_service com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0
+12-27 08:16:52.088  1940  1964 I ActivityManager: Displayed com.ttm.carlinkhelper/.MainActivity: +1s109ms
+12-27 08:16:52.127  1898  1904 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.ttm.carlinkhelper#0
+12-27 08:16:52.127  1898  1904 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.ttm.carlinkhelper#0
+12-27 08:16:52.157  4320  4338 W cr_CrashFileManager: /data/user/0/com.ttm.carlinkhelper/cache/WebView/Crash Reports does not exist or is not a directory
+12-27 08:17:19.559  4625  4625 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 08:17:19.589  4625  4625 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 08:17:19.592  4625  4625 D AndroidRuntime: Shutting down VM
+12-27 08:17:19.608  1940  3885 I MediaFocusControl: requestAudioFocus() from uid/pid 10087/4320 clientId=android.media.AudioManager@98715b7com.ttm.carlinkhelper.B@9ac3124 callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
+12-27 08:17:19.647  1940  1940 D MediaSessionService: Media button session is changed to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
+12-27 08:17:23.856  4730  4730 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 08:17:23.903  4730  4730 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 08:17:23.905  4730  4730 D AndroidRuntime: Shutting down VM
+12-27 08:17:23.949  4486  4486 D AndroidRuntime: Shutting down VM
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: FATAL EXCEPTION: main
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: Process: com.android.settings, PID: 4486
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: java.lang.RuntimeException: Failed to call observer method
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.arch.lifecycle.ClassesInfoCache$MethodReference.invokeCallback(ClassesInfoCache.java:225)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.arch.lifecycle.ClassesInfoCache$CallbackInfo.invokeMethodsForEvent(ClassesInfoCache.java:193)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.arch.lifecycle.ClassesInfoCache$CallbackInfo.invokeCallbacks(ClassesInfoCache.java:185)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.arch.lifecycle.ReflectiveGenericLifecycleObserver.onStateChanged(ReflectiveGenericLifecycleObserver.java:36)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.arch.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.java:355)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.arch.lifecycle.LifecycleRegistry.forwardPass(LifecycleRegistry.java:293)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.arch.lifecycle.LifecycleRegistry.sync(LifecycleRegistry.java:333)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.arch.lifecycle.LifecycleRegistry.moveToState(LifecycleRegistry.java:138)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.arch.lifecycle.LifecycleRegistry.handleLifecycleEvent(LifecycleRegistry.java:124)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at com.android.settingslib.core.lifecycle.ObservablePreferenceFragment.onStart(ObservablePreferenceFragment.java:79)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at com.android.settings.dashboard.DashboardFragment.onStart(DashboardFragment.java:136)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.Fragment.performStart(Fragment.java:2548)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.FragmentManagerImpl.moveToState(FragmentManager.java:1334)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.FragmentManagerImpl.moveFragmentToExpectedState(FragmentManager.java:1576)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.FragmentManagerImpl.moveToState(FragmentManager.java:1637)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.FragmentManagerImpl.dispatchMoveToState(FragmentManager.java:3046)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.FragmentManagerImpl.dispatchStart(FragmentManager.java:3003)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.FragmentController.dispatchStart(FragmentController.java:193)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.Activity.performStart(Activity.java:7165)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.ActivityThread.handleStartActivity(ActivityThread.java:2937)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.performLifecycleSequence(TransactionExecutor.java:180)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.cycleToPath(TransactionExecutor.java:165)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeLifecycleState(TransactionExecutor.java:142)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:70)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1808)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:193)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:6669)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:493)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:858)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'void com.android.settingslib.bluetooth.LocalBluetoothManager.setForegroundActivity(android.content.Context)' on a null object reference
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at com.android.settings.bluetooth.BluetoothDeviceUpdater.registerCallback(BluetoothDeviceUpdater.java:88)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at com.android.settings.connecteddevice.AvailableMediaDeviceGroupController.onStart(AvailableMediaDeviceGroupController.java:61)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at com.android.settingslib.core.lifecycle.Lifecycle.onStart(Lifecycle.java:120)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at com.android.settingslib.core.lifecycle.Lifecycle.access$100(Lifecycle.java:54)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at com.android.settingslib.core.lifecycle.Lifecycle$LifecycleProxy.onLifecycleEvent(Lifecycle.java:218)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	at android.arch.lifecycle.ClassesInfoCache$MethodReference.invokeCallback(ClassesInfoCache.java:221)
+12-27 08:17:23.951  4486  4486 E AndroidRuntime: 	... 30 more
+12-27 08:17:24.011  1898  2795 W SurfaceFlinger: Attempting to destroy on removed layer: a034a9d Sys2038:com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#0
