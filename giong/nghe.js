@@ -2,7 +2,7 @@
 // Âm thanh 16 kHz -> mỗi 20 ms một khung 24 dải tần. So khớp bằng DTW, mẫu được trộn thêm tiếng nền đang có để chịu được nhạc.
 var NG=(function(){
 var SR=16000,NF=512,HOP=320,WIN=400,NM=24,NC=12,RB=600;
-var CF={fl:0,z:[.8,1,1.22],e:1.2};
+var CF={fl:.8,z:[1,.62,.8,1.22],e:1.2};
 var hann=[],mel=[],dct=[],cs=[],sn=[],rev=[];
 (function(){var i,k,m;for(i=0;i<WIN;i++)hann.push(.5-.5*Math.cos(2*Math.PI*i/(WIN-1)));for(i=0;i<NF/2;i++){cs.push(Math.cos(2*Math.PI*i/NF));sn.push(Math.sin(2*Math.PI*i/NF))}
 for(i=0;i<NF;i++){var r=0;for(k=0;k<9;k++)if(i>>k&1)r|=1<<(8-k);rev.push(r)}
@@ -31,13 +31,26 @@ function pcm(s){var b=atob(s),n=b.length>>1,o=new Float32Array(n);for(var i=0;i<
 function Ear(){this.r=[];this.l=[];this.n=0;this.left=new Float32Array(0)}
 Ear.prototype.push=function(x){var a=new Float32Array(this.left.length+x.length),o=0,c=0;a.set(this.left);a.set(x,this.left.length);while(o+WIN<=a.length){var f=frame(a,o);this.r.push(f);this.l.push(lev(f));o+=HOP;c++;this.n++}this.left=a.slice(o);if(this.r.length>RB){this.r.splice(0,this.r.length-RB);this.l.splice(0,this.l.length-RB)}return c};
 // tiếng nền: trung bình các khung trong khoảng 1,6 giây trước đoạn đang xét
-Ear.prototype.bg=function(e){var s=Math.max(0,e-80),n=0,o=new Float32Array(NM);for(var i=s;i<e;i++){n++;for(var m=0;m<NM;m++)o[m]+=Math.exp(this.r[i][m])}if(n<15)return null;for(m=0;m<NM;m++)o[m]=Math.log(o[m]/n);return o};
+Ear.prototype.bg=function(e,from){var s=Math.max(0,from||0,e-80),n=0,o=new Float32Array(NM);for(var i=s;i<e;i++){n++;for(var m=0;m<NM;m++)o[m]+=Math.exp(this.r[i][m])}if(n<(from?6:15))return null;for(m=0;m<NM;m++)o[m]=Math.log(o[m]/n);return o};
 // điểm tốt nhất của các mẫu TT với đoạn kết thúc ở khung end; from: không lấy khung trước đó
-Ear.prototype.best=function(TT,end,from,B0){var b=9,len=0,me=this,seen={};TT.forEach(function(T){CF.z.forEach(function(z){var n=Math.round(T.length*z),s=end-n;if(s<(from||0)||s<0)return;var B=B0||me.bg(s);if(!B)return;var W=me.r.slice(s,end);var lb=lev(B),hi=top_(me.l.slice(s,end));if(hi-lb<J)return;var v=score(W,T,B);if(v<b){b=v;len=n}})});return{s:b,n:len}};
+Ear.prototype.best=function(TT,end,from,B0){var b=9,len=0,me=this;CF.z.forEach(function(z){if(z!=1&&b>.95)return;TT.forEach(function(T){var n=Math.round(T.length*z),s=end-n;if(s<(from||0)||s<0)return;var B=B0||me.bg(s,from);if(!B)return;var W=me.r.slice(s,end);var lb=lev(B),hi=top_(me.l.slice(s,end));if(hi-lb<J)return;var v=score(W,T,B);if(v<b){b=v;len=n}})});return{s:b,n:len}};
 var J=.7;
 // ---- cắt lấy phần có tiếng trong một lần đọc mẫu
 function trim(F){var L=F.map(lev),a=L.slice().sort(function(x,y){return x-y}),lo=a[a.length>>3],hi=top_(L);if(hi-lo<1.8)return null;var th=lo+(hi-lo)*.32,s=0,e=L.length-1;while(s<e&&!(L[s]>th&&L[s+1]>th))s++;while(e>s&&!(L[e]>th&&L[e-1]>th))e--;s=Math.max(0,s-1);e=Math.min(L.length-1,e+1);var o=F.slice(s,e+1);return o.length<11||o.length>110?null:o}
 // ngưỡng riêng cho từng người: dựa vào độ lệch giữa các lần đọc của chính họ
 function self_(TT){var v=[];TT.forEach(function(a,i){TT.forEach(function(b,j){if(i!=j)v.push(score(a,b,null))})});v.sort(function(x,y){return x-y});return v.length?v[v.length>>1]:.4}
-return{CF:CF,Ear:Ear,score:score,trim:trim,self:self_,pcm:pcm,lev:lev,frame:frame,setJ:function(x){J=x}}})();
+// ---- chờ "ê em", rồi nghe một lệnh. M={w:[mẫu],c:[[mẫu lệnh 0],...]}, on(việc,số lệnh): 'day' đã thức, 'lenh', 'het' hết giờ
+function Nghe(M,on,dl){this.M=M;this.on=on;this.reset();var v=self_(M.w);this.th=Math.max(.54,Math.min(.63,.5+(v-.5)*.4+.06))+(dl||0);this.tc=.66+(dl||0)}
+Nghe.prototype.reset=function(){this.e=new Ear();this.m=0;this.b=9;this.k=0;this.c=-1;this.im=0;this.last=9};
+Nghe.prototype.push=function(x){var e=this.e,c=e.push(x),n=e.r.length;for(var i=c-1;i>=0;i-=2)this.look(n-i);if(this.m)this.t+=c;else if(this.im>0)this.im-=c;
+if(this.m&&this.t>330){this.m=0;this.im=40;this.b=9;this.on('het')}};
+Nghe.prototype.look=function(end){var e=this.e,r;if(!this.m){if(this.im>0)return;r=e.best(this.M.w,end);this.last=r.s;if(r.s<this.th&&r.s<this.b){this.b=r.s;this.k=0;return}if(this.b<9&&++this.k>=3){this.m=1;this.t=0;this.b=9;this.k=0;this.at=e.n;this.on('day')}return}
+// bỏ 0,2 giây đầu cho nhạc kịp nhỏ lại rồi mới lấy tiếng nền
+var from=this.at+10-(e.n-e.r.length);if(end-from<17)return;var a=[],me=this;this.M.c.forEach(function(T){a.push(e.best(T,end,Math.max(0,from)).s)});var i=a.indexOf(Math.min.apply(null,a)),v=a[i],g=9;a.forEach(function(y,j){if(j!=i)g=Math.min(g,y)});
+if(v<this.tc&&g-v>.03&&v<this.b){this.b=v;this.c=i;this.k=0;return}if(this.b<9&&++this.k>=5){this.m=0;this.im=40;this.b=9;this.on('lenh',this.c)}};
+// ---- dạy giọng: gom một lần đọc. push trả về null khi chưa xong, 'to' khi ồn quá, hoặc mẫu
+function Day(){this.e=new Ear();this.s=0;this.q=0}
+Day.prototype.push=function(x){var e=this.e,c=e.push(x),n=e.r.length;if(n<20)return null;var L=e.l.slice(Math.max(0,n-120)),a=L.slice().sort(function(x,y){return x-y}),lo=a[a.length>>3];for(var i=n-c;i<n;i++){if(e.l[i]>lo+2.2){this.s++;this.q=0}else if(this.s)this.q++}
+if(this.s<6&&this.q>25){this.s=this.q=0}if(this.s>=6&&this.q>=26){var T=trim(e.r.slice(Math.max(0,n-this.s-this.q-45)));this.e=new Ear();this.s=this.q=0;return T||'to'}return null};
+return{Nghe:Nghe,Day:Day,CF:CF,Ear:Ear,score:score,trim:trim,self:self_,pcm:pcm,lev:lev,frame:frame,setJ:function(x){J=x}}})();
 if(typeof module!='undefined')module.exports=NG;

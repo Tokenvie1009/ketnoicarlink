@@ -14,18 +14,19 @@ function run(x,TT,from){let e=new NG.Ear(),b=9,H=[];for(let i=0;i+1280<=x.length
 const q=(a,p)=>a.slice().sort((x,y)=>x-y)[Math.floor(p*(a.length-1))];
 const f2=x=>x==null?'-':x.toFixed(2);
 const sp=Object.keys(V).filter(s=>V[s].w&&V[s].w.length>=8);console.log('giọng',sp.length,'nhạc',M.length,'phút',(M.reduce((a,m)=>a+m.length,0)/16000/60).toFixed(1));
-const all={};const add=(k,v)=>(all[k]=all[k]||[]).push(v);
 const enr=['0_0','-12_3','14_-3','6_6'];
-for(const s of sp){const pick=(k,ps)=>ps.map(p=>V[s][k].find(f=>f==`${s}_${k}_${p}.raw`)).filter(Boolean).map(f=>rd('d/v/'+f));
- const T={};for(const k of['w','c0','c1','c2','c3'])T[k]=pick(k,enr).map(x=>{const y=new Float32Array(x.length+9600);for(let i=0;i<y.length;i++)y[i]=(rnd()-.5)*30;x.forEach((v,i)=>y[i+4800]+=v);return NG.trim(feats(y).r)}).filter(Boolean);
- const rest=['-6_-6','20_4','-18_-2','10_-8'];const line=[s,'mẫu',T.w.map(t=>t.length).join('/'),'tự lệch',f2(NG.self(T.w))];
- for(const [k,n] of [['đường',15],['nhac',15],['nhac',8],['nhac',3]]){const r=pick('w',rest).concat(pick('wc0',['0_0']),pick('wc2',['12_4'])).map(x=>run(scene(x,k,n),T.w).b);r.forEach((v,i)=>add((i<r.length-2?'gọi riêng ':'gọi liền lệnh ')+k+n,v));line.push(k+n,r.map(f2).join(' '))}
- // người khác gọi, câu nói thường
- const o=sp[(sp.indexOf(s)+1+Math.floor(rnd()*(sp.length-1)))%sp.length];const r=V[o].w.slice(0,3).map(f=>run(scene(rd('d/v/'+f),'đường',15),T.w).b);r.forEach(v=>add('người khác gọi',v));
- for(let i=0;i<12;i++){const f=V[s]['s'+i];if(f)add('câu nói của chính người đó',run(scene(rd('d/v/'+f[0]),'đường',15),T.w).b)}
- // lệnh: chọn mẫu nào giống nhất
- for(const [k,n] of [['đường',15],['nhac',10],['nhac',3]])for(const c of['c0','c1','c2','c3'])for(const x of pick(c,rest)){const y=scene(x,k,n);const z=['c0','c1','c2','c3'].map(d=>run(y,T[d]).b),m=Math.min(...z),i=z.indexOf(m);add('lệnh đúng '+k+n,i==+c[1]?1:0);add('điểm lệnh '+k+n,m);add('cách lệnh nhì '+k+n,z.slice().sort((a,b)=>a-b)[1]-m)}
- // nhạc không ai gọi
- const m=M[sp.indexOf(s)%M.length];const h=run(m.subarray(0,16000*100),T.w);let k=0,mn=9;for(const v of h.H){if(++k%75==0){add('nhạc 3 giây một',mn);mn=9}mn=Math.min(mn,v)}
- console.log(line.join(' | '))}
-for(const k in all)console.log(k.padEnd(32),'n',all[k].length,/lệnh đúng/.test(k)?'tỉ lệ '+(all[k].reduce((a,b)=>a+b,0)/all[k].length).toFixed(3):[0,.02,.1,.25,.5,.75,.9,.98,1].map(p=>f2(q(all[k],p))).join(' '));
+
+// ---- cả chuỗi: nhạc đang phát, gọi "ê em", nhạc tự nhỏ còn 12%, 0,7 giây sau nói lệnh
+for(const n of [15,8,3,0]){let day=0,ok=0,sai=0,tot=0,tre=[];for(const s of sp){const E1=(k,ps)=>ps.map(p=>V[s][k].find(f=>f==`${s}_${k}_${p}.raw`)).filter(Boolean).map(f=>rd('d/v/'+f));
+ const dayMau=x=>{const D=new NG.Day(),y=road(x.length+16000*2).map(v=>v*8);x.forEach((v,i)=>y[i+16000]+=v);let r=null;for(let i=0;i+1280<=y.length&&!r;i+=1280)r=D.push(y.subarray(i,i+1280));return r};
+ const e3=['0_0','-12_3','14_-3'];const T={w:E1('w',enr).map(dayMau),c:['c0','c1','c2','c3'].map(k=>E1(k,e3).map(dayMau))};if(T.w.concat(...T.c).some(t=>!Array.isArray(t))){console.log('dạy hỏng',s,T.w.concat(...T.c).filter(t=>!Array.isArray(t)).length);T.w=T.w.filter(Array.isArray);T.c=T.c.map(a=>a.filter(Array.isArray))}
+ for(let c=0;c<4;c++)for(const [i,x] of E1('c'+c,['-6_-6','20_4','10_-8']).entries()){const w=E1('w',['-6_-6','20_4','10_-8'])[i];if(!w)continue;tot++;
+  const a=16000*4,b=a+w.length+Math.round(16000*.7),len=b+x.length+16000*2;const m=M[Math.floor(rnd()*M.length)],o=Math.floor(rnd()*(m.length-len)),g=act(w)*Math.pow(10,-n/20)/(rms(m.subarray(o,o+len))+1);
+  let gain=1,got=null,woke=-1;const N=new NG.Nghe(T,(k,v)=>{if(k=='day'&&woke<0)woke=pos;if(k=='lenh'&&got==null)got=v});let pos=0;
+  for(;pos+1280<=len;pos+=1280){const y=new Float32Array(1280);if(woke>=0)gain=Math.max(.12,gain*.5);for(let j=0;j<1280;j++){const t=pos+j;y[j]=m[o+t]*g*gain+(rnd()-.5)*40;if(t>=a&&t<a+w.length)y[j]+=w[t-a];if(t>=b&&t<b+x.length)y[j]+=x[t-b]}N.push(y)}
+  if(woke>=a){day++;tre.push((woke-a-w.length)/16000)}if(got==c)ok++;else if(got!=null)sai++}}
+ console.log('CHUỖI nhạc '+n+' dB','tổng',tot,'thức',(day/tot).toFixed(3),'đúng lệnh',(ok/tot).toFixed(3),'nhầm lệnh',(sai/tot).toFixed(3),'trễ',f2(q(tre,.5)),f2(q(tre,.95)))}
+// ---- báo nhầm: nhạc và câu nói, có tính cả thời gian
+{let k=0,sec=0,c=0;const ms=Date.now();for(const s of sp){const w=V[s].w.filter(f=>enr.some(p=>f==`${s}_w_${p}.raw`)).map(f=>NG.trim(feats(Float32Array.from([...new Float32Array(4800),...rd('d/v/'+f),...new Float32Array(4800)]).map(v=>v+(rnd()-.5)*30)).r)).filter(Boolean);const N=new NG.Nghe({w,c:[w]},(e)=>{if(e=='day'){k++;N.m=0;N.im=40}});for(const m of M){for(let i=0;i+1280<=m.length;i+=1280)N.push(m.subarray(i,i+1280));sec+=m.length/16000}
+ for(const f of Object.keys(V[s]).filter(k=>/^s/.test(k))){for(const o of sp)if(V[o][f]){const N2=new NG.Nghe({w,c:[w]},e=>{if(e=='day')c++});N2.push(scene(rd('d/v/'+V[o][f][0]),'đường',15))}}}
+ console.log('BÁO NHẦM nhạc',k,'lần trong',(sec/60).toFixed(0),'phút; câu nói',c,'/',sp.length*sp.length*12,'; máy tính mất',((Date.now()-ms)/1000).toFixed(0),'giây')}
