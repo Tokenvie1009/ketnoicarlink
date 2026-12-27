@@ -44,7 +44,7 @@ else:
         x,y=at(id);sh('adb shell input tap %d %d'%(x*d,y*d+T0));time.sleep(2.5)
     if js('KH'):
         tap('mpl');log('bam Phat ->',js('playing'))
-        js("var np=0,n0=nghePcm;nghePcm=function(s){np++;n0(s)};MAU=[[],[],[],[],[]].map(function(){return[[0,1,2,3,4,5,6,7,8,9,10,11,12].map(function(i){return Array.apply(null,Array(24)).map(function(_,k){return 8+((i*k)%5)})})]});mkN();VO=1");time.sleep(6)
+        js("var np=0,n0=nghePcm;nghePcm=function(s,a,b,c){np++;n0(s,a,b,c)};MAU=[[],[],[],[],[]].map(function(){return[[0,1,2,3,4,5,6,7,8,9,10,11,12].map(function(i){return Array.apply(null,Array(24)).map(function(_,k){return 8+((i*k)%5)})})]});mkN();VO=1");time.sleep(6)
         js("var nr=0,n2=nghePcm;nghePcm=function(s,a,b,c){if(a)nr++;n2(s,a,b,c)}");time.sleep(6);log('kem nhac:',js('nr'),'goi/6s, tan so',js('DRr'),'khu',js('kdb'),'le',js('le'))
         js("cmd('SEEK:20000')");time.sleep(3);log('sau tua: nhac',js('nr'));js("cmd('STEP:1')");time.sleep(5);log('sau chuyen bai: nhac',js('nr'),js("$('mnw').textContent"))
         log('micro: goi',js('taiOn'),'goi/6s',js('np'),'nhac van phat',js('playing'),js('hong'),js('mic'));log(sh("adb shell dumpsys audio | grep -iE 'RecordActivity|src:|rec start' | tail -3 | cut -c1-200"))
