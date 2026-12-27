@@ -2,7 +2,7 @@
 // Âm thanh 16 kHz -> mỗi 20 ms một khung 24 dải tần. So khớp bằng DTW, mẫu được trộn thêm tiếng nền đang có để chịu được nhạc.
 var NG=(function(){
 var SR=16000,NF=512,HOP=320,WIN=400,NM=24,NC=12,RB=600;
-var CF={lien:1,fl:.8,z:[1,.62,.8,1.22],e:1.2};
+var CF={th:.02,lo:.16,lien:1,fl:.8,z:[1,.62,.8,1.22],e:1.2};
 var hann=[],mel=[],dct=[],cs=[],sn=[],rev=[];
 (function(){var i,k,m;for(i=0;i<WIN;i++)hann.push(.5-.5*Math.cos(2*Math.PI*i/(WIN-1)));for(i=0;i<NF/2;i++){cs.push(Math.cos(2*Math.PI*i/NF));sn.push(Math.sin(2*Math.PI*i/NF))}
 for(i=0;i<NF;i++){var r=0;for(k=0;k<9;k++)if(i>>k&1)r|=1<<(8-k);rev.push(r)}
