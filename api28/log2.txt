@@ -1,48 +1,44 @@
-12-27 11:30:13.857  1696  1696 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
-12-27 11:30:18.859  1898  1898 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
-12-27 11:30:19.321  1939  1985 W PackageParser: Unknown element under <manifest>: queries at /data/app/com.ttm.carlinkhelper-VZqx_ytZLmyRbt9kch4rHw==/base.apk Binary XML file line #1
-12-27 11:30:19.894  2075  2075 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-27 11:30:20.057  1939  1939 D AccessibilityManagerService: Ignoring non-encryption-aware service ComponentInfo{com.syu.carlink/com.ttm.carlinkhelper.Chia}
-12-27 11:30:20.057  1939  1939 D AccessibilityManagerService: Ignoring non-encryption-aware service ComponentInfo{com.ttm.carlinkhelper/com.ttm.carlinkhelper.Chia}
-12-27 11:30:21.848  1939  1939 D AccessibilityManagerService: Ignoring non-encryption-aware service ComponentInfo{com.syu.carlink/com.ttm.carlinkhelper.Chia}
-12-27 11:30:21.848  1939  1939 D AccessibilityManagerService: Ignoring non-encryption-aware service ComponentInfo{com.ttm.carlinkhelper/com.ttm.carlinkhelper.Chia}
-12-27 11:30:23.383  1939  1957 I ActivityManager: Start proc 2619:com.ttm.carlinkhelper/u0a87 for service com.ttm.carlinkhelper/.Chia
-12-27 11:31:22.958  4230  4230 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-27 11:31:22.990  4230  4230 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-27 11:31:22.996  4230  4230 D AndroidRuntime: Shutting down VM
-12-27 11:31:28.176  1939  4109 I ActivityManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
-12-27 11:31:28.304  2619  4289 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new": /data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new (No such file or directory)
-12-27 11:31:28.377  1939  2563 I ActivityManager: Start proc 4292:com.android.chrome:sandboxed_process0/u0i0 for webview_service com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0
-12-27 11:31:29.167  1939  1963 I ActivityManager: Displayed com.ttm.carlinkhelper/.MainActivity: +981ms
-12-27 11:31:29.178  1897  1899 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.ttm.carlinkhelper#0
-12-27 11:31:29.178  1897  1899 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.ttm.carlinkhelper#0
-12-27 11:31:29.186  1897  2499 W SurfaceFlinger: Attempting to set client state on removed layer: Surface(name=a3fda9d Splash Screen com.ttm.carlinkhelper)/@0xe9007df - animation-leash#0
-12-27 11:31:29.186  1897  2499 W SurfaceFlinger: Attempting to destroy on removed layer: Surface(name=a3fda9d Splash Screen com.ttm.carlinkhelper)/@0xe9007df - animation-leash#0
-12-27 11:31:29.192  2619  4287 W cr_CrashFileManager: /data/user/0/com.ttm.carlinkhelper/cache/WebView/Crash Reports does not exist or is not a directory
-12-27 11:31:29.810  2619  4348 I chatty  : uid=10087(com.ttm.carlinkhelper) identical 5 lines
-12-27 11:31:29.886  2619  4348 I chatty  : uid=10087(com.ttm.carlinkhelper) identical 1 line
-12-27 11:31:33.919  1897  1897 D SurfaceFlinger: duplicate layer name: changing com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity to com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#1
-12-27 11:31:34.182  1897  1897 D SurfaceFlinger: duplicate layer name: changing com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity to com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#2
-12-27 11:31:34.251  1897  2230 E BufferQueueProducer: [com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#1] cancelBuffer: BufferQueue has been abandoned
-12-27 11:31:34.648  1939  1955 W ActivityManager: Activity pause timeout for ActivityRecord{15cbe29 u0 com.ttm.carlinkhelper/.MainActivity t13}
-12-27 11:31:56.674  4596  4596 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-27 11:31:56.705  4596  4596 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-27 11:31:56.708  4596  4596 D AndroidRuntime: Shutting down VM
-12-27 11:32:00.937  4624  4624 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-27 11:32:00.966  4624  4624 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-27 11:32:00.984  4624  4624 D AndroidRuntime: Shutting down VM
-12-27 11:32:01.003  1939  3613 I MediaFocusControl: requestAudioFocus() from uid/pid 10087/2619 clientId=android.media.AudioManager@11f85ecom.ttm.carlinkhelper.B@807943f callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
-12-27 11:32:01.029  1939  1939 D MediaSessionService: Media button session is changed to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
-12-27 11:32:19.724  4675  4675 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-27 11:32:19.755  4675  4675 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-27 11:32:19.762  4675  4675 D AndroidRuntime: Shutting down VM
-12-27 11:32:20.126  1939  2245 I ActivityManager: Force stopping com.ttm.carlinkhelper appid=10087 user=0: from pid 4695
-12-27 11:32:20.126  1939  2245 I ActivityManager: Killing 2619:com.ttm.carlinkhelper/u0a87 (adj 100): stop com.ttm.carlinkhelper
-12-27 11:32:20.132  1939  2245 W ActivityManager: Scheduling restart of crashed service com.ttm.carlinkhelper/.Chia in 1000ms
-12-27 11:32:20.133  1939  2245 W ActivityManager: Scheduling restart of crashed service com.ttm.carlinkhelper/.Gui in 11000ms
-12-27 11:32:20.133  1939  2245 W ActivityManager: Scheduling restart of crashed service com.ttm.carlinkhelper/.S in 11000ms
-12-27 11:32:20.133  1939  2245 W ActivityManager: Scheduling restart of crashed service com.ttm.carlinkhelper/.B in 11000ms
-12-27 11:32:20.133  1939  2245 W ActivityManager: Force removing ActivityRecord{15cbe29 u0 com.ttm.carlinkhelper/.MainActivity t13}: app died, no saved state
-12-27 11:32:20.150  1897  1903 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{53cbf4f token=Token{323a5ae ActivityRecord{15cbe29 u0 com.ttm.carlinkhelper/.MainActivity t13}}}#0
-12-27 11:32:20.153  1939  2245 I ActivityManager:   Force stopping service ServiceRecord{cd396ff u0 com.ttm.carlinkhelper/.Chia}
-12-27 11:32:23.230  1939  1957 I ActivityManager: Start proc 4714:com.ttm.carlinkhelper/u0a87 for broadcast com.ttm.carlinkhelper/.Bt
+12-27 12:05:58.017  1695  1695 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-27 12:06:02.993  1897  1897 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-27 12:06:03.451  1938  1984 W PackageParser: Unknown element under <manifest>: queries at /data/app/com.ttm.carlinkhelper-Rud2qlODAdJvSmYaKdrQEA==/base.apk Binary XML file line #1
+12-27 12:06:04.122  2078  2078 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-27 12:06:04.220  1938  1938 D AccessibilityManagerService: Ignoring non-encryption-aware service ComponentInfo{com.syu.carlink/com.ttm.carlinkhelper.Chia}
+12-27 12:06:04.220  1938  1938 D AccessibilityManagerService: Ignoring non-encryption-aware service ComponentInfo{com.ttm.carlinkhelper/com.ttm.carlinkhelper.Chia}
+12-27 12:06:05.811  1938  1938 D AccessibilityManagerService: Ignoring non-encryption-aware service ComponentInfo{com.syu.carlink/com.ttm.carlinkhelper.Chia}
+12-27 12:06:05.811  1938  1938 D AccessibilityManagerService: Ignoring non-encryption-aware service ComponentInfo{com.ttm.carlinkhelper/com.ttm.carlinkhelper.Chia}
+12-27 12:06:07.608  1938  1956 I ActivityManager: Start proc 2625:com.ttm.carlinkhelper/u0a87 for service com.ttm.carlinkhelper/.Chia
+12-27 12:07:06.737  4353  4353 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 12:07:06.770  4353  4353 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 12:07:06.776  4353  4353 D AndroidRuntime: Shutting down VM
+12-27 12:07:11.936  1938  3844 I ActivityManager: START u0 {flg=0x10000000 cmp=com.ttm.carlinkhelper/.MainActivity} from uid 2000
+12-27 12:07:12.084  2625  4407 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new": /data/user/0/com.ttm.carlinkhelper/app_webview/variations_seed_new (No such file or directory)
+12-27 12:07:12.195  1938  1956 I ActivityManager: Start proc 4409:com.android.chrome:sandboxed_process0/u0i0 for webview_service com.ttm.carlinkhelper/org.chromium.content.app.SandboxedProcessService0
+12-27 12:07:12.970  1938  1962 I ActivityManager: Displayed com.ttm.carlinkhelper/.MainActivity: +1s22ms
+12-27 12:07:12.985  1896  1899 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.ttm.carlinkhelper#0
+12-27 12:07:12.985  1896  1899 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.ttm.carlinkhelper#0
+12-27 12:07:13.016  2625  4405 W cr_CrashFileManager: /data/user/0/com.ttm.carlinkhelper/cache/WebView/Crash Reports does not exist or is not a directory
+12-27 12:07:17.374  1896  1896 D SurfaceFlinger: duplicate layer name: changing com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity to com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#1
+12-27 12:07:18.148  1938  1954 W ActivityManager: Activity pause timeout for ActivityRecord{47bf3f4 u0 com.ttm.carlinkhelper/.MainActivity t13}
+12-27 12:07:19.534  1896  1896 D SurfaceFlinger: duplicate layer name: changing com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity to com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#2
+12-27 12:07:19.832  1896  2345 E BufferQueueProducer: [com.ttm.carlinkhelper/com.ttm.carlinkhelper.MainActivity#1] cancelBuffer: BufferQueue has been abandoned
+12-27 12:07:40.526  4716  4716 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 12:07:40.559  4716  4716 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 12:07:40.562  4716  4716 D AndroidRuntime: Shutting down VM
+12-27 12:07:44.806  4744  4744 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 12:07:44.838  4744  4744 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 12:07:44.842  4744  4744 D AndroidRuntime: Shutting down VM
+12-27 12:07:44.852  1938  3798 I MediaFocusControl: requestAudioFocus() from uid/pid 10087/2625 clientId=android.media.AudioManager@91cb83ecom.ttm.carlinkhelper.B@f51869f callingPack=com.ttm.carlinkhelper req=1 flags=0x0 sdk=34
+12-27 12:07:44.922  1938  1938 D MediaSessionService: Media button session is changed to com.ttm.carlinkhelper/KetNoiCarLink (userId=0)
+12-27 12:08:03.628  4799  4799 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-27 12:08:03.660  4799  4799 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 12:08:03.666  4799  4799 D AndroidRuntime: Shutting down VM
+12-27 12:08:03.875  1938  3495 I ActivityManager: Force stopping com.ttm.carlinkhelper appid=10087 user=0: from pid 4815
+12-27 12:08:03.875  1938  3495 I ActivityManager: Killing 2625:com.ttm.carlinkhelper/u0a87 (adj 100): stop com.ttm.carlinkhelper
+12-27 12:08:03.877  1938  3495 W ActivityManager: Scheduling restart of crashed service com.ttm.carlinkhelper/.Gui in 1000ms
+12-27 12:08:03.877  1938  3495 W ActivityManager: Scheduling restart of crashed service com.ttm.carlinkhelper/.B in 1000ms
+12-27 12:08:03.877  1938  3495 W ActivityManager: Scheduling restart of crashed service com.ttm.carlinkhelper/.Chia in 1000ms
+12-27 12:08:03.877  1938  3495 W ActivityManager: Scheduling restart of crashed service com.ttm.carlinkhelper/.S in 11000ms
+12-27 12:08:03.877  1938  3495 W ActivityManager: Force removing ActivityRecord{47bf3f4 u0 com.ttm.carlinkhelper/.MainActivity t13}: app died, no saved state
+12-27 12:08:03.943  1896  2345 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{3dbed92 token=Token{fd3671d ActivityRecord{47bf3f4 u0 com.ttm.carlinkhelper/.MainActivity t13}}}#0
+12-27 12:08:03.948  1938  3495 I ActivityManager:   Force stopping service ServiceRecord{dce0499 u0 com.ttm.carlinkhelper/.Chia}
+12-27 12:08:07.110  1938  1956 I ActivityManager: Start proc 4843:com.ttm.carlinkhelper/u0a87 for broadcast com.ttm.carlinkhelper/.Bt
