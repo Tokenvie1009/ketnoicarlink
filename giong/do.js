@@ -3,7 +3,7 @@ const rd=f=>{const b=fs.readFileSync(f);return Float32Array.from(new Int16Array(
 const V={};for(const f of fs.readdirSync('d/v')){const [s,k,r,p]=f.replace('.raw','').split('_');((V[s]=V[s]||{})[k]=V[s][k]||[]).push(f)}
 const M=fs.readdirSync('d/m').filter(f=>/raw$/.test(f)).map(f=>rd('d/m/'+f)).filter(x=>x.length>16000*20);
 const rms=x=>{let s=0;for(const v of x)s+=v*v;return Math.sqrt(s/x.length)};
-let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
+if(process.env.CF)Object.assign(NG.CF,JSON.parse(process.env.CF));let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
 function road(n){const o=new Float32Array(n);let a=0,b=0;for(let i=0;i<n;i++){const w=rnd()*2-1;a=.985*a+w;b=.6*b+.4*w;o[i]=a+.6*b}return o}
 const act=x=>{const a=[];for(let i=0;i+320<x.length;i+=320)a.push(rms(x.subarray(i,i+320)));a.sort((p,q)=>q-p);return a[a.length>>3]};
 function scene(v,kind,snr){const pre=16000*3,o=new Float32Array(pre+v.length+16000);let b;if(kind=='nhac'){const m=M[Math.floor(rnd()*M.length)],s=Math.floor(rnd()*(m.length-o.length));b=m.slice(s,s+o.length)}else b=road(o.length);
@@ -19,7 +19,7 @@ const enr=['0_0','-12_3','14_-3','6_6'];
 for(const s of sp){const pick=(k,ps)=>ps.map(p=>V[s][k].find(f=>f==`${s}_${k}_${p}.raw`)).filter(Boolean).map(f=>rd('d/v/'+f));
  const T={};for(const k of['w','c0','c1','c2','c3'])T[k]=pick(k,enr).map(x=>{const y=new Float32Array(x.length+9600);for(let i=0;i<y.length;i++)y[i]=(rnd()-.5)*30;x.forEach((v,i)=>y[i+4800]+=v);return NG.trim(feats(y).r)}).filter(Boolean);
  const rest=['-6_-6','20_4','-18_-2','10_-8'];const line=[s,'mẫu',T.w.map(t=>t.length).join('/'),'tự lệch',f2(NG.self(T.w))];
- for(const [k,n] of [['đường',15],['nhac',15],['nhac',8],['nhac',3]]){const r=pick('w',rest).concat(pick('wc0',['0_0']),pick('wc2',['12_4'])).map(x=>run(scene(x,k,n),T.w).b);r.forEach(v=>add('đúng '+k+n,v));line.push(k+n,r.map(f2).join(' '))}
+ for(const [k,n] of [['đường',15],['nhac',15],['nhac',8],['nhac',3]]){const r=pick('w',rest).concat(pick('wc0',['0_0']),pick('wc2',['12_4'])).map(x=>run(scene(x,k,n),T.w).b);r.forEach((v,i)=>add((i<r.length-2?'gọi riêng ':'gọi liền lệnh ')+k+n,v));line.push(k+n,r.map(f2).join(' '))}
  // người khác gọi, câu nói thường
  const o=sp[(sp.indexOf(s)+1+Math.floor(rnd()*(sp.length-1)))%sp.length];const r=V[o].w.slice(0,3).map(f=>run(scene(rd('d/v/'+f),'đường',15),T.w).b);r.forEach(v=>add('người khác gọi',v));
  for(let i=0;i<12;i++){const f=V[s]['s'+i];if(f)add('câu nói của chính người đó',run(scene(rd('d/v/'+f[0]),'đường',15),T.w).b)}
