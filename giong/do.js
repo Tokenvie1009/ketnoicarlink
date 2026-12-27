@@ -17,7 +17,7 @@ const sp=Object.keys(V).filter(s=>V[s].w&&V[s].w.length>=8);console.log('giọng
 const enr=['0_0','-12_3','14_-3','6_6'];
 
 
-const E1=(s,k,ps)=>ps.map(p=>(V[s][k]||[]).find(f=>f==`${s}_${k}_${p}.raw`)).filter(Boolean).map(f=>rd('d/v/'+f));
+if(process.env.N)console.log('đo',process.env.N);const E1=(s,k,ps)=>ps.map(p=>(V[s][k]||[]).find(f=>f==`${s}_${k}_${p}.raw`)).filter(Boolean).map(f=>rd('d/v/'+f));
 const dayMau=x=>{const D=new NG.Day(),y=road(x.length+16000*2).map(v=>v*8);x.forEach((v,i)=>y[i+16000]+=v);let r=null;for(let i=0;i+1280<=y.length&&!r;i+=1280)r=D.push(y.subarray(i,i+1280));return r};
 const MA={};for(const s of sp)MA[s]={w:E1(s,'w',enr).map(dayMau).filter(Array.isArray),c:['c0','c1','c2','c3'].map(k=>E1(s,k,['0_0','-12_3','14_-3']).map(dayMau).filter(Array.isArray))};
 // loa xe -> micro: trễ, dội trong cabin, bộ chỉnh âm, loa rè nhẹ
@@ -29,7 +29,7 @@ function chuoi(n,khu,lien){let day=0,ok=0,sai=0,tot=0,db=[];for(const s of sp){c
  for(;pos+1280<=len;pos+=1280){if(woke>=0)gain=Math.max(.12,gain*.5);const y=new Float32Array(1280),r=new Float32Array(1280);for(let j=0;j<1280;j++){const t=pos+j;y[j]=mic0[t]*g*gain+no[t]*gn;r[j]=ref[t]*gain;if(t>=a&&t<a+w.length)y[j]+=w[t-a];if(!lien&&t>=b&&t<b+x.length)y[j]+=x[t-b]}N.push(khu?K.run(y,r):y);if(pos==16000*8)db.push(K.db)}
  if(woke>=a||got!=null)day++;if(got==c)ok++;else if(got!=null)sai++})}}
  console.log((lien?'NÓI LIỀN ':'CÓ NGHỈ  ')+(khu?'CÓ KHỬ   ':'không khử')+' giọng/nhạc '+n+' dB','tổng',tot,'nghe thấy',(day/tot).toFixed(2),'đúng',(ok/tot).toFixed(2),'nhầm',(sai/tot).toFixed(2),'khử',khu?f2(q(db,.5))+' dB':'')}
-for(const n of [30,5,0,-5,-10]){for(const l of[0,1]){if(n<30&&n>-10)chuoi(n,0,l);chuoi(n,1,l)}}
+for(const n of (process.env.N||'30,5,0,-5,-10').split(',').map(Number)){for(const l of[0,1]){if(n==0)chuoi(n,0,l);chuoi(n,1,l)}}
 {let k=0,lx=0,sec=0,c=0,cl=0;const ms=Date.now();for(const s of sp){const N=new NG.Nghe(MA[s],e=>{if(e=='day'){k++;N.m=0;N.im=40}if(e=='lenh')lx++});for(const m of M){for(let i=0;i+1280<=m.length;i+=1280)N.push(m.subarray(i,i+1280));sec+=m.length/16000}
  for(const f of Object.keys(V[s]).filter(k=>/^s/.test(k)))for(const o of sp)if(V[o][f]){const N2=new NG.Nghe(MA[s],e=>{if(e=='day'){c++;N2.m=0;N2.im=40}if(e=='lenh')cl++});N2.push(scene(rd('d/v/'+V[o][f][0]),'đường',15))}}
  console.log('BÁO NHẦM khi không khử: nhạc đánh thức',k,'ra lệnh',lx,'trong',(sec/60).toFixed(0),'phút; câu nói thức',c,'ra lệnh',cl,'/',sp.length*sp.length*12,'; máy tính mất',((Date.now()-ms)/1000).toFixed(0),'giây')}
