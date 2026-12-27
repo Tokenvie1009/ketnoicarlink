@@ -1,4 +1,4 @@
-import json,subprocess,sys,time,urllib.request,websocket
+import os,json,subprocess,sys,time,urllib.request,websocket
 def sh(c):return subprocess.run(c,shell=True,capture_output=True,text=True).stdout.strip()
 P='com.ttm.carlinkhelper';O='ketqua/'
 for i in range(30):
@@ -34,10 +34,19 @@ if T=='noi':
     sh('adb shell input tap 800 400');time.sleep(3);look('bams2')
     js('vmGo("a")');time.sleep(6);look('molai')
 else:
-    sh('adb shell uiautomator dump /sdcard/u.xml')
-    js("playx(0)");time.sleep(4);log('nhac',js('JSON.stringify([playing,mpos])'));v=js('VN_')
-    d=js('devicePixelRatio');x=80;y=60
-    def tap(c):sh('adb shell input tap %d %d'%(x+c*d,y+27*d+30));time.sleep(2.5)
-    tap(127);log('thanh noi: dung ->',js('playing'));tap(127);log('phat ->',js('playing'));tap(243);log('am luong',v,'->',js('VN_'));i=js('mi');tap(185);log('bai',i,'->',js('mi'));look('thanhnoi')
-    sh('adb shell input swipe %d %d %d %d 600'%(x+20*d,y+27*d+30,x+220*d,y+227*d+30));time.sleep(2);log('keo thanh',js("JSON.stringify(ld('bxy',0))"));shot('ghep-'+T+'-keo.png')
-    j=js("JSON.stringify(ld('bxy',[80,60]))");x,y=json.loads(j);tap(336);time.sleep(3);log('ve app, an =',js('document.hidden'));look('ve')
+    d=js('devicePixelRatio');log('khung',js('KH'),js('HALF'),js("getComputedStyle($('pd')).display"))
+    def at(id):
+        j=json.loads(js("(function(){var r=$('%s').getBoundingClientRect();return JSON.stringify([r.left+r.width/2,r.top+r.height/2])})()"%id));return j
+    T0=int(os.environ.get('TREN','30'))
+    def tap(id):
+        x,y=at(id);sh('adb shell input tap %d %d'%(x*d,y*d+T0));time.sleep(2.5)
+    if js('KH'):
+        tap('mpl');log('bam Phat ->',js('playing'))
+        js("var np=0,n0=nghePcm;nghePcm=function(s){np++;n0(s)};MAU=[[],[],[],[],[]].map(function(){return[[0,1,2,3,4,5,6,7,8,9,10,11,12].map(function(i){return Array.apply(null,Array(24)).map(function(_,k){return 8+((i*k)%5)})})]});mkN();VO=1");time.sleep(6)
+        log('micro: goi',js('taiOn'),'goi/6s',js('np'),'nhac van phat',js('playing'),js('hong'),js('mic'));log(sh("adb shell dumpsys audio | grep -iE 'RecordActivity|src:|rec start' | tail -3 | cut -c1-200"))
+        sh('adb shell input tap 800 300');time.sleep(2);look('bams2')
+        js('kben()');time.sleep(2);shot('ghep-'+T+'-doiben.png');js('kben()');js('kthu()');time.sleep(3);look('thunho')
+        sh('adb shell input tap %d %d'%(80+336*d,60+27*d+T0));time.sleep(3);log('mo lai khung',js('KH'))
+        sh('adb shell input keyevent 3');time.sleep(3);log('phim home, khung',js('KH'),'an',js('document.hidden'),'nhac',js('playing'));shot('ghep-'+T+'-home.png')
+        js('VO=0;tai()')
+        sh('adb shell am start -n '+P+'/.MainActivity');time.sleep(3);look('ve')
