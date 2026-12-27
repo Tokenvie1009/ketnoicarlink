@@ -16,17 +16,20 @@ const f2=x=>x==null?'-':x.toFixed(2);
 const sp=Object.keys(V).filter(s=>V[s].w&&V[s].w.length>=8);console.log('giọng',sp.length,'nhạc',M.length,'phút',(M.reduce((a,m)=>a+m.length,0)/16000/60).toFixed(1));
 const enr=['0_0','-12_3','14_-3','6_6'];
 
-// ---- cả chuỗi: nhạc đang phát, gọi "ê em", nhạc tự nhỏ còn 12%, 0,7 giây sau nói lệnh
-for(const n of [15,8,3,0]){let day=0,ok=0,sai=0,tot=0,tre=[];for(const s of sp){const E1=(k,ps)=>ps.map(p=>V[s][k].find(f=>f==`${s}_${k}_${p}.raw`)).filter(Boolean).map(f=>rd('d/v/'+f));
- const dayMau=x=>{const D=new NG.Day(),y=road(x.length+16000*2).map(v=>v*8);x.forEach((v,i)=>y[i+16000]+=v);let r=null;for(let i=0;i+1280<=y.length&&!r;i+=1280)r=D.push(y.subarray(i,i+1280));return r};
- const e3=['0_0','-12_3','14_-3'];const T={w:E1('w',enr).map(dayMau),c:['c0','c1','c2','c3'].map(k=>E1(k,e3).map(dayMau))};if(T.w.concat(...T.c).some(t=>!Array.isArray(t))){console.log('dạy hỏng',s,T.w.concat(...T.c).filter(t=>!Array.isArray(t)).length);T.w=T.w.filter(Array.isArray);T.c=T.c.map(a=>a.filter(Array.isArray))}
- for(let c=0;c<4;c++)for(const [i,x] of E1('c'+c,['-6_-6','20_4','10_-8']).entries()){const w=E1('w',['-6_-6','20_4','10_-8'])[i];if(!w)continue;tot++;
-  const a=16000*4,b=a+w.length+Math.round(16000*.7),len=b+x.length+16000*2;const m=M[Math.floor(rnd()*M.length)],o=Math.floor(rnd()*(m.length-len)),g=act(w)*Math.pow(10,-n/20)/(rms(m.subarray(o,o+len))+1);
-  let gain=1,got=null,woke=-1;const N=new NG.Nghe(T,(k,v)=>{if(k=='day'&&woke<0)woke=pos;if(k=='lenh'&&got==null)got=v});let pos=0;
-  for(;pos+1280<=len;pos+=1280){const y=new Float32Array(1280);if(woke>=0)gain=Math.max(.12,gain*.5);for(let j=0;j<1280;j++){const t=pos+j;y[j]=m[o+t]*g*gain+(rnd()-.5)*40;if(t>=a&&t<a+w.length)y[j]+=w[t-a];if(t>=b&&t<b+x.length)y[j]+=x[t-b]}N.push(y)}
-  if(woke>=a){day++;tre.push((woke-a-w.length)/16000)}if(got==c)ok++;else if(got!=null)sai++}}
- console.log('CHUỖI nhạc '+n+' dB','tổng',tot,'thức',(day/tot).toFixed(3),'đúng lệnh',(ok/tot).toFixed(3),'nhầm lệnh',(sai/tot).toFixed(3),'trễ',f2(q(tre,.5)),f2(q(tre,.95)))}
-// ---- báo nhầm: nhạc và câu nói, có tính cả thời gian
-{let k=0,sec=0,c=0;const ms=Date.now();for(const s of sp){const w=V[s].w.filter(f=>enr.some(p=>f==`${s}_w_${p}.raw`)).map(f=>NG.trim(feats(Float32Array.from([...new Float32Array(4800),...rd('d/v/'+f),...new Float32Array(4800)]).map(v=>v+(rnd()-.5)*30)).r)).filter(Boolean);const N=new NG.Nghe({w,c:[w]},(e)=>{if(e=='day'){k++;N.m=0;N.im=40}});for(const m of M){for(let i=0;i+1280<=m.length;i+=1280)N.push(m.subarray(i,i+1280));sec+=m.length/16000}
- for(const f of Object.keys(V[s]).filter(k=>/^s/.test(k))){for(const o of sp)if(V[o][f]){const N2=new NG.Nghe({w,c:[w]},e=>{if(e=='day')c++});N2.push(scene(rd('d/v/'+V[o][f][0]),'đường',15))}}}
- console.log('BÁO NHẦM nhạc',k,'lần trong',(sec/60).toFixed(0),'phút; câu nói',c,'/',sp.length*sp.length*12,'; máy tính mất',((Date.now()-ms)/1000).toFixed(0),'giây')}
+
+const E1=(s,k,ps)=>ps.map(p=>(V[s][k]||[]).find(f=>f==`${s}_${k}_${p}.raw`)).filter(Boolean).map(f=>rd('d/v/'+f));
+const dayMau=x=>{const D=new NG.Day(),y=road(x.length+16000*2).map(v=>v*8);x.forEach((v,i)=>y[i+16000]+=v);let r=null;for(let i=0;i+1280<=y.length&&!r;i+=1280)r=D.push(y.subarray(i,i+1280));return r};
+const MA={};for(const s of sp)MA[s]={w:E1(s,'w',enr).map(dayMau).filter(Array.isArray),c:['c0','c1','c2','c3'].map(k=>E1(s,k,['0_0','-12_3','14_-3']).map(dayMau).filter(Array.isArray))};
+// loa xe -> micro: trễ, dội trong cabin, bộ chỉnh âm, loa rè nhẹ
+function xe(x){const de=600+Math.floor(rnd()*2500),h=new Float32Array(1600);for(let i=0;i<1600;i++)h[i]=(rnd()*2-1)*Math.exp(-i/330)*(rnd()<.35?1:.2);h[0]=1;const top=20000;const o=new Float32Array(x.length);
+ const z=new Float32Array(x.length);for(let i=0;i<x.length;i++)z[i]=Math.tanh(x[i]/top)*top;const nz=[];for(let j=0;j<1600;j++)if(Math.abs(h[j])>.03)nz.push([j,h[j]]);for(let i=0;i<x.length;i++){let s=0;for(const [j,v] of nz){const k=i-de-j;if(k>=0)s+=v*z[k]}o[i]=s}return o}
+function chuoi(n,khu,lien){let day=0,ok=0,sai=0,tot=0,db=[];for(const s of sp){const T=MA[s];for(let c=0;c<4;c++){const L=lien?E1(s,'wc'+c,['0_0','12_4']):E1(s,'c'+c,['-6_-6','10_-8']);L.forEach((x,i)=>{const w=lien?x:E1(s,'w',['-6_-6','10_-8'])[i];if(!w)return;tot++;
+ const a=16000*9,b=lien?a:a+w.length+11200,len=(lien?a+w.length:b+x.length)+16000*2,m=M[Math.floor(rnd()*M.length)],o=Math.floor(rnd()*(m.length-len)),ref=m.slice(o,o+len),mic0=xe(ref),g=act(w)*Math.pow(10,-n/20)/(rms(mic0)+1),no=road(len),gn=act(w)*Math.pow(10,-20/20)/rms(no);
+ let gain=1,got=null,woke=-1,pos=0;const K=new NG.Khu(),N=new NG.Nghe(T,(k,v)=>{if(k=='day'&&woke<0)woke=pos;if(k=='lenh'&&got==null)got=v});
+ for(;pos+1280<=len;pos+=1280){if(woke>=0)gain=Math.max(.12,gain*.5);const y=new Float32Array(1280),r=new Float32Array(1280);for(let j=0;j<1280;j++){const t=pos+j;y[j]=mic0[t]*g*gain+no[t]*gn;r[j]=ref[t]*gain;if(t>=a&&t<a+w.length)y[j]+=w[t-a];if(!lien&&t>=b&&t<b+x.length)y[j]+=x[t-b]}N.push(khu?K.run(y,r):y);if(pos==16000*8)db.push(K.db)}
+ if(woke>=a||got!=null)day++;if(got==c)ok++;else if(got!=null)sai++})}}
+ console.log((lien?'NÓI LIỀN ':'CÓ NGHỈ  ')+(khu?'CÓ KHỬ   ':'không khử')+' giọng/nhạc '+n+' dB','tổng',tot,'nghe thấy',(day/tot).toFixed(2),'đúng',(ok/tot).toFixed(2),'nhầm',(sai/tot).toFixed(2),'khử',khu?f2(q(db,.5))+' dB':'')}
+for(const n of [30,5,0,-5,-10]){for(const l of[0,1]){if(n<30&&n>-10)chuoi(n,0,l);chuoi(n,1,l)}}
+{let k=0,lx=0,sec=0,c=0,cl=0;const ms=Date.now();for(const s of sp){const N=new NG.Nghe(MA[s],e=>{if(e=='day'){k++;N.m=0;N.im=40}if(e=='lenh')lx++});for(const m of M){for(let i=0;i+1280<=m.length;i+=1280)N.push(m.subarray(i,i+1280));sec+=m.length/16000}
+ for(const f of Object.keys(V[s]).filter(k=>/^s/.test(k)))for(const o of sp)if(V[o][f]){const N2=new NG.Nghe(MA[s],e=>{if(e=='day'){c++;N2.m=0;N2.im=40}if(e=='lenh')cl++});N2.push(scene(rd('d/v/'+V[o][f][0]),'đường',15))}}
+ console.log('BÁO NHẦM khi không khử: nhạc đánh thức',k,'ra lệnh',lx,'trong',(sec/60).toFixed(0),'phút; câu nói thức',c,'ra lệnh',cl,'/',sp.length*sp.length*12,'; máy tính mất',((Date.now()-ms)/1000).toFixed(0),'giây')}
