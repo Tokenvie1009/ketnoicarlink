@@ -1,4 +1,4 @@
-package: name='com.ttm.carlinkhelper' versionCode='19' versionName='5.0'
+package: name='com.ttm.carlinkhelper' versionCode='20' versionName='5.1'
 minSdkVersion:'26'
 targetSdkVersion:'34'
 uses-permission: name='android.permission.INTERNET'
@@ -7,6 +7,10 @@ uses-permission: name='android.permission.READ_MEDIA_AUDIO'
 uses-permission: name='android.permission.FOREGROUND_SERVICE_MICROPHONE'
 uses-permission: name='android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK'
 uses-permission: name='android.permission.WAKE_LOCK'
+uses-permission: name='android.permission.CHANGE_WIFI_STATE'
+uses-permission: name='android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE'
+uses-permission: name='android.permission.BLUETOOTH' maxSdkVersion='30'
+uses-permission: name='android.permission.BLUETOOTH_CONNECT'
 uses-permission: name='android.permission.SYSTEM_ALERT_WINDOW'
 uses-permission: name='android.permission.MODIFY_AUDIO_SETTINGS'
 uses-permission: name='android.permission.REQUEST_INSTALL_PACKAGES'
@@ -24,6 +28,7 @@ application-icon-65534:'res/mipmap-anydpi/ic.xml'
 application: label='Kết Nối Car Link' icon='res/mipmap-anydpi/ic.xml'
 launchable-activity: name='com.ttm.carlinkhelper.MainActivity'  label='' icon=''
 feature-group: label=''
+  uses-feature-not-required: name='android.hardware.bluetooth'
   uses-feature-not-required: name='android.hardware.location.gps'
   uses-feature-not-required: name='android.hardware.microphone'
   uses-feature-not-required: name='android.hardware.usb.host'
@@ -31,7 +36,10 @@ feature-group: label=''
   uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
   uses-feature: name='android.hardware.location'
   uses-implied-feature: name='android.hardware.location' reason='requested android.permission.ACCESS_COARSE_LOCATION permission, and requested android.permission.ACCESS_FINE_LOCATION permission'
+  uses-feature: name='android.hardware.wifi'
+  uses-implied-feature: name='android.hardware.wifi' reason='requested android.permission.CHANGE_WIFI_STATE permission'
 main
+other-receivers
 other-services
 supports-screens: 'small' 'normal' 'large' 'xlarge'
 supports-any-density: 'true'
@@ -73,6 +81,6 @@ V2 Signer: key size (bits): 2048
 V2 Signer: public key SHA-256 digest: 1d4f1323d6302c22524b30d87d9a79121bf75056d5fec1c663d391acd6baf1df
 V2 Signer: public key SHA-1 digest: 94a1f31ca1185b2e04f6557bb67244f0b03e7b07
 V2 Signer: public key MD5 digest: 202df0ab79ee25c6e1038d0620151521
-  267092 assets/index.html (OK - compressed)
+  276772 assets/index.html (OK - compressed)
 Verification successful
 dex-ok
