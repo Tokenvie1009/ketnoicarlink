@@ -13,6 +13,7 @@ timeout 300 python3 kiemtra/ghep.py noi >> $O/ghep.txt 2>&1
 # bắt Bluetooth với xe khi app đang đóng hẳn: phần gửi nhạc phải tự chạy
 adb root; sleep 8; adb wait-for-device; adb shell input keyevent 3; adb shell am kill $P; adb shell am force-stop $P; sleep 3; echo "=== bluetooth, tien trinh truoc: [$(adb shell pidof $P)]" >> $O/ghep.txt
 adb shell am broadcast -f 0x20 -a android.bluetooth.device.action.ACL_CONNECTED -n $P/.Bt >> $O/ghep.txt; sleep 6
-adb shell dumpsys activity services $P | grep "ServiceRecord\|isForeground" >> $O/ghep.txt; adb forward tcp:18765 tcp:8765; curl -s -m 5 http://127.0.0.1:18765/info >> $O/ghep.txt; echo >> $O/ghep.txt; adb shell dumpsys notification --noredact | grep "android.title" | head -4 >> $O/ghep.txt
+adb shell dumpsys activity services $P | grep "ServiceRecord\|isForeground" >> $O/ghep.txt; IP=$(adb shell ip -4 addr | grep -oE "inet (10|192)[.0-9]+" | head -1 | cut -c6-); echo "ip $IP" >> $O/ghep.txt
+for u in info songs; do adb shell "(printf 'GET /$u HTTP/1.1\r\n\r\n'; sleep 3) | nc $IP 8765" | tail -c 300 | cut -c1-300 >> $O/ghep.txt; echo >> $O/ghep.txt; done; adb shell dumpsys notification --noredact | grep "android.title" | head -4 >> $O/ghep.txt
 adb logcat -d | grep -E "AndroidRuntime|VerifyError|carlinkhelper|FATAL|Rejecting" | tail -120 > $O/log2.txt
 true
