@@ -30,6 +30,6 @@ function chuoi(n,khu,lien){let day=0,ok=0,sai=0,tot=0,db=[];for(const s of sp){c
  if(woke>=a||got!=null)day++;if(got==c)ok++;else if(got!=null)sai++})}}
  console.log((lien?'NÓI LIỀN ':'CÓ NGHỈ  ')+(khu?'CÓ KHỬ   ':'không khử')+' giọng/nhạc '+n+' dB','tổng',tot,'nghe thấy',(day/tot).toFixed(2),'đúng',(ok/tot).toFixed(2),'nhầm',(sai/tot).toFixed(2),'khử',khu?f2(q(db,.5))+' dB':'')}
 for(const n of (process.env.N||'30,5,0,-5,-10').split(',').map(Number)){for(const l of[0,1]){if(n==0)chuoi(n,0,l);chuoi(n,1,l)}}
-{let k=0,lx=0,sec=0,c=0,cl=0;const ms=Date.now();for(const s of sp){const N=new NG.Nghe(MA[s],e=>{if(e=='day'){k++;N.m=0;N.im=40}if(e=='lenh')lx++});for(const m of M){for(let i=0;i+1280<=m.length;i+=1280)N.push(m.subarray(i,i+1280));sec+=m.length/16000}
+if(process.env.N=='0'){let k=0,lx=0,sec=0,c=0,cl=0;const ms=Date.now();for(const s of sp){const N=new NG.Nghe(MA[s],e=>{if(e=='day'){k++;N.m=0;N.im=40}if(e=='lenh')lx++});for(const m of M){for(let i=0;i+1280<=m.length;i+=1280)N.push(m.subarray(i,i+1280));sec+=m.length/16000}
  for(const f of Object.keys(V[s]).filter(k=>/^s/.test(k)))for(const o of sp)if(V[o][f]){const N2=new NG.Nghe(MA[s],e=>{if(e=='day'){c++;N2.m=0;N2.im=40}if(e=='lenh')cl++});N2.push(scene(rd('d/v/'+V[o][f][0]),'đường',15))}}
  console.log('BÁO NHẦM khi không khử: nhạc đánh thức',k,'ra lệnh',lx,'trong',(sec/60).toFixed(0),'phút; câu nói thức',c,'ra lệnh',cl,'/',sp.length*sp.length*12,'; máy tính mất',((Date.now()-ms)/1000).toFixed(0),'giây')}

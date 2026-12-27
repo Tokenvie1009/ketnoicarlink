@@ -63,7 +63,7 @@ function trim(F){var L=F.map(lev),a=L.slice().sort(function(x,y){return x-y}),lo
 // ngưỡng riêng cho từng người: dựa vào độ lệch giữa các lần đọc của chính họ
 function self_(TT){var v=[];TT.forEach(function(a,i){TT.forEach(function(b,j){if(i!=j)v.push(score(a,b,null))})});v.sort(function(x,y){return x-y});return v.length?v[v.length>>1]:.4}
 // ---- chờ "ê em", rồi nghe một lệnh. M={w:[mẫu],c:[[mẫu lệnh 0],...]}, on(việc,số lệnh): 'day' đã thức, 'lenh', 'het' hết giờ
-function Nghe(M,on,dl){this.M=M;this.on=on;this.reset();var v=self_(M.w);this.j=[];var me=this;M.c.forEach(function(C){var o=[];M.w.slice(0,2).forEach(function(w,i){C.slice(0,3).forEach(function(c,j){if(i==0&&j<2||i==1&&j==2||C.length<2)o.push(w.concat(c))})});me.j.push(o)});this.tj=.6+(dl||0);this.hb=9;this.hi=-1;this.hk=0;this.th=Math.max(.54,Math.min(.63,.5+(v-.5)*.4+.06))+(dl||0)+(CF.th||0);this.tc=.66+(dl||0)}
+function Nghe(M,on,dl){this.M=M;this.on=on;this.reset();var v=self_(M.w);this.j=[];var me=this;M.c.forEach(function(C){var o=[];M.w.slice(0,2).forEach(function(w,i){C.slice(0,3).forEach(function(c,j){if(i==0&&j<2||i==1&&j==2||C.length<2)o.push(w.concat(c))})});me.j.push(o)});this.tj=.58+(dl||0);this.hb=9;this.hi=-1;this.hk=0;this.th=Math.max(.54,Math.min(.63,.5+(v-.5)*.4+.06))+(dl||0)+(CF.th||0);this.tc=.66+(dl||0)}
 Nghe.prototype.reset=function(){this.e=new Ear();this.m=0;this.b=9;this.k=0;this.c=-1;this.im=0;this.last=9;this.wh=[];this.hb=9;this.hk=0};
 Nghe.prototype.push=function(x){var e=this.e,c=e.push(x),n=e.r.length;for(var i=c-1;i>=0;i-=2)this.look(n-i);if(this.m)this.t+=c;else if(this.im>0)this.im-=c;
 if(this.m&&this.t>330){this.m=0;this.im=40;this.b=9;this.on('het')}};
@@ -71,7 +71,7 @@ Nghe.prototype.look=function(end){var e=this.e,r;if(!this.m){if(this.im>0)return
 // bỏ 0,2 giây đầu cho nhạc kịp nhỏ lại rồi mới lấy tiếng nền
 var from=this.at+10-(e.n-e.r.length);if(end-from<17)return;var a=[],me=this;this.M.c.forEach(function(T){a.push(e.best(T,end,Math.max(0,from)).s)});var i=a.indexOf(Math.min.apply(null,a)),v=a[i],g=9;a.forEach(function(y,j){if(j!=i)g=Math.min(g,y)});
 if(v<this.tc&&g-v>.03&&v<this.b){this.b=v;this.c=i;this.k=0;return}if(this.b<9&&++this.k>=5){this.m=0;this.im=40;this.b=9;this.on('lenh',this.c)}};
-Nghe.prototype.lien=function(end){var e=this.e,L=e.l,a=Math.max(L[end-1],L[end-2],L[end-3]),p=0;for(var i=Math.max(0,end-45);i<end-4;i++)p=Math.max(p,L[i]);if(this.hb==9){if(p-a<1||end<130)return false;var q=e.n-(L.length-end),lo=9;this.wh.forEach(function(w){var d=q-w[0];if(d>22&&d<75&&w[1]<lo)lo=w[1]});if(lo>this.th+.2)return false}var S=[],me=this;if(this.hb==9||this.hk<4)this.j.forEach(function(T){S.push(e.best(T,end).s)});
+Nghe.prototype.lien=function(end){var e=this.e,L=e.l,a=Math.max(L[end-1],L[end-2],L[end-3]),p=0;for(var i=Math.max(0,end-45);i<end-4;i++)p=Math.max(p,L[i]);if(this.hb==9){if(p-a<1||end<130)return false;var q=e.n-(L.length-end),lo=9;this.wh.forEach(function(w){var d=q-w[0];if(d>22&&d<75&&w[1]<lo)lo=w[1]});if(lo>this.th+.12)return false}var S=[],me=this;if(this.hb==9||this.hk<4)this.j.forEach(function(T){S.push(e.best(T,end).s)});
 if(S.length){var i=S.indexOf(Math.min.apply(null,S)),v=S[i],g=9;S.forEach(function(y,j){if(j!=i)g=Math.min(g,y)});if(v<this.tj&&g-v>.03&&v<this.hb){this.hb=v;this.hi=i;this.hk=0;return true}}
 if(this.hb<9&&++this.hk>=4){this.hb=9;this.im=40;this.b=9;this.on('lenh',this.hi);return true}return false};
 // ---- dạy giọng: gom một lần đọc. push trả về null khi chưa xong, 'to' khi ồn quá, hoặc mẫu
