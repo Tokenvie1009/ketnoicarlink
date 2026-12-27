@@ -23,13 +23,15 @@ def look(k):
         if 'Window #' in l:c=l.strip()[:110]
         elif ('settings' in c or 'carlinkhelper' in c or '2038' in c):o.append(c[-60:]+' '+l.strip()[:90])
     log('\n'.join(o[:14]));shot('ghep-'+T+'-'+k+'.png')
-js("vmA=1;sv('vmp','com.android.settings');links([['com.android.settings','VIETMAP S2'],['com.syu.carlink','Car Link 2.0']]);page(0);window.WK='';var w0=win;win=function(k){WK+=k;w0(k)}");time.sleep(1);shot('ghep-'+T+'-0.png')
+js("sv('dc',1);vmA=1;sv('vmp','com.android.settings');links([['com.android.settings','VIETMAP S2'],['com.syu.carlink','Car Link 2.0']]);page(0);window.WK='';var w0=win;win=function(k){WK+=k;w0(k)}");time.sleep(1);shot('ghep-'+T+'-0.png')
 js("openVm()");time.sleep(10)
 if T=='noi':
     w.close();u=[x for x in json.load(urllib.request.urlopen('http://127.0.0.1:9333/json',timeout=10)) if 'index.html' in x['url']];log('trang',len(u),sh("adb shell dumpsys activity activities | grep -E 'ActivityRecord|mResumed' | head -8"));w=websocket.create_connection(u[0]['webSocketDebuggerUrl'],suppress_origin=True,timeout=30)
 time.sleep(1);log('cach',js('window.WK'));look('mo')
 W=js('innerWidth');H=js('innerHeight')
-if T=='noi':
+if T=='chia':
+    log('CHIA',js('CHIA'),js('XE'),'cach',js('window.WK'));x=sh('adb shell dumpsys activity activities | grep -iE "split-screen" | head -4');log(x[:300]);sh('adb shell input tap 230 100');time.sleep(3);look('bam');js('openVm()');time.sleep(5);look('molai')
+elif T=='noi':
     sh('adb shell input tap 205 367');time.sleep(4);log('bam nhac',js('playing'),js('screenY+"/"+screenX'));look('bamnhac');js("cmd('PAUSE')")
     sh('adb shell input tap 800 400');time.sleep(3);look('bams2')
     js('vmGo("a")');time.sleep(6);look('molai')
@@ -43,6 +45,8 @@ else:
     if js('KH'):
         tap('mpl');log('bam Phat ->',js('playing'))
         js("var np=0,n0=nghePcm;nghePcm=function(s){np++;n0(s)};MAU=[[],[],[],[],[]].map(function(){return[[0,1,2,3,4,5,6,7,8,9,10,11,12].map(function(i){return Array.apply(null,Array(24)).map(function(_,k){return 8+((i*k)%5)})})]});mkN();VO=1");time.sleep(6)
+        js("var nr=0,n2=nghePcm;nghePcm=function(s,a,b,c){if(a)nr++;n2(s,a,b,c)}");time.sleep(6);log('kem nhac:',js('nr'),'goi/6s, tan so',js('DRr'),'khu',js('kdb'),'le',js('le'))
+        js("cmd('SEEK:20000')");time.sleep(3);log('sau tua: nhac',js('nr'));js("cmd('STEP:1')");time.sleep(5);log('sau chuyen bai: nhac',js('nr'),js("$('mnw').textContent"))
         log('micro: goi',js('taiOn'),'goi/6s',js('np'),'nhac van phat',js('playing'),js('hong'),js('mic'));log(sh("adb shell dumpsys audio | grep -iE 'RecordActivity|src:|rec start' | tail -3 | cut -c1-200"))
         sh('adb shell input tap 800 300');time.sleep(2);look('bams2')
         js('kben()');time.sleep(2);shot('ghep-'+T+'-doiben.png');js('kben()');js('kthu()');time.sleep(3);look('thunho')

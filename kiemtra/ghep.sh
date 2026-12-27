@@ -3,6 +3,9 @@ O=ketqua; P=com.ttm.carlinkhelper
 adb shell settings put system accelerometer_rotation 0; adb shell wm size 1024x600; adb shell wm density 160; sleep 8
 adb shell appops set $P SYSTEM_ALERT_WINDOW allow; adb shell am force-stop $P; adb shell am start -W -n $P/.MainActivity; sleep 10
 timeout 300 python3 kiemtra/ghep.py thuong > $O/ghep.txt 2>&1
+adb shell am force-stop $P; adb shell settings put secure enabled_accessibility_services $P/$P.Chia; adb shell settings put secure accessibility_enabled 1; sleep 3; adb shell am start -W -n $P/.MainActivity; sleep 12
+timeout 200 python3 kiemtra/ghep.py chia >> $O/ghep.txt 2>&1
+adb shell settings delete secure enabled_accessibility_services; adb shell settings put secure accessibility_enabled 0
 adb shell settings put global enable_freeform_support 1; adb shell settings put global force_resizable_activities 1; adb reboot; sleep 5; adb wait-for-device
 for i in $(seq 1 60); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ] && break; sleep 3; done; sleep 60; adb shell input keyevent 82; adb shell wm size 1024x600; adb shell wm density 160; for p in READ_EXTERNAL_STORAGE WRITE_EXTERNAL_STORAGE READ_MEDIA_AUDIO ACCESS_FINE_LOCATION ACCESS_COARSE_LOCATION POST_NOTIFICATIONS; do adb shell pm grant $P android.permission.$p 2>/dev/null; done; sleep 5
 adb shell am start -W -n $P/.MainActivity; sleep 15
